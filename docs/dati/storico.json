@@ -1,5 +1,14 @@
 [
   {
+    "quando": "2026-11-30_1342",
+    "tipo": "monitoraggio",
+    "esito": "0 determine trovate in 26 comuni, 0 allegati. 26 albi da controllare a mano. 26 siti hanno rifiutato la connessione: li riprovo da soli con un altro server.",
+    "excel": "risultati/determine_2026-11-30_1342.xlsx",
+    "zip": "",
+    "dati": "controlli/2026-11-30_1342.json",
+    "n": 0
+  },
+  {
     "quando": "2026-11-30_1221",
     "tipo": "monitoraggio",
     "esito": "28 determine trovate in 260 comuni, 0 allegati. 69 albi da controllare a mano. 26 siti hanno rifiutato la connessione: li riprovo da soli con un altro server.",
@@ -529,14 +538,5 @@
     "zip": "https://github.com/DenMenti/monitor-albi/releases/download/run-2026-10-24_0006/allegati_2026-10-24_0006.zip",
     "dati": "controlli/2026-10-24_0006.json",
     "n": 19
-  },
-  {
-    "quando": "2026-10-23_2357",
-    "tipo": "monitoraggio",
-    "esito": "11 determine trovate in 1 comuni, 61 allegati.",
-    "excel": "risultati/determine_2026-10-23_2357.xlsx",
-    "zip": "https://github.com/DenMenti/monitor-albi/releases/download/run-2026-10-23_2357/allegati_2026-10-23_2357.zip",
-    "dati": "controlli/2026-10-23_2357.json",
-    "n": 11
   }
 ]
