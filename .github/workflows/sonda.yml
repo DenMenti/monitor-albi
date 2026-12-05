@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       nomi: {description: "Comuni separati da ;", required: true}
+permissions:
+  contents: write
 jobs:
   sonda:
     runs-on: ubuntu-latest
@@ -14,5 +16,9 @@ jobs:
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: python sonda.py
         env: {NOMI: "${{ inputs.nomi }}"}
-      - uses: actions/upload-artifact@v4
-        with: {name: sonda, path: _sonda, retention-days: 3}
+      - name: Salva nel ramo sonda
+        run: |
+          mkdir /tmp/out && cp -r _sonda/. /tmp/out/ && cd /tmp/out && git init -q -b sonda
+          git -c user.name=sonda -c user.email=noreply@github.com add -A
+          git -c user.name=sonda -c user.email=noreply@github.com commit -qm "sonda"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" sonda
