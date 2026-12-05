@@ -81,7 +81,7 @@ JS_RIGHE = r"""() => {
     }
   }
   if (out.length < 2) {
-    const sel = 'article, .card, li, .list-group-item, .item, [class*="atto"], [class*="pubblicazion"], [class*="documento"]';
+    const sel = 'article, .card, .panel, li, .list-group-item, .item, [class*="atto"], [class*="pubblicazion"], [class*="documento"]';
     for (const c of document.querySelectorAll(sel)) {
       const t = txt(c);
       if (t.length < 20 || t.length > 3000) continue;
@@ -818,6 +818,12 @@ class Motore:
                 pass
         return righe
 
+    def _ha_elenco(self, page):
+        """C'è un elenco di atti? (righe con delle date: le tabelle di impaginazione dei menu non contano)"""
+        righe = self._righe_pagina(page)
+        con_data = sum(1 for r in righe if re.search(r"\d{1,2}[/.\-]\d{1,2}[/.\-]\d{2,4}", r.get("text", "")))
+        return con_data >= 1 and (con_data >= 2 or len(righe) <= 2)
+
     def _successiva(self, page):
         for frame in page.frames:
             try:
@@ -840,7 +846,7 @@ class Motore:
     def _vai_alla_lista(self, page, solo_determine, salti=2):
         """Se la pagina è un menu (nessun elenco), segue la voce che porta all'elenco degli atti. Ritorna True se trova righe."""
         for _ in range(salti):
-            if self._righe_pagina(page):
+            if self._ha_elenco(page):
                 return True
             candidati = []
             for fi, fr in enumerate(page.frames):
@@ -866,6 +872,8 @@ class Motore:
                         sc += 8
                     if re.search(r"vai al servizio|consulta|accedi al servizio", t):
                         sc += 3
+                    if sc and re.search(r"\(\d+\)$", t):
+                        sc += 4     # voce di un indice con il numero di atti (es. Urbi: «Determinazioni (51)»)
                     if re.search(r"papca|dettaglio-albo|mc_p_ricerca|albopretorioconsultazione|ricercaalbo", h):
                         sc += 6
                     if sc >= 6:
@@ -901,7 +909,7 @@ class Motore:
                 if self._righe_pagina(page):
                     break
                 page.wait_for_timeout(1500)
-        if not self._righe_pagina(page):
+        if not self._ha_elenco(page):
             if self._vai_alla_lista(page, solo_determine):
                 self.url_lista = page.url
         atti, visti, pagine, firma_prec = [], set(), 0, None

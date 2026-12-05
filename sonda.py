@@ -13,7 +13,7 @@ with sync_playwright() as p:
     for n in nomi:
         c = comuni.get(n)
         if not c: print("manca", n); continue
-        urls = [c.get("albo_lista") or c["albo"]] + [u for u in c.get("altri", [])[:1]]
+        urls = [] if os.environ.get("LEGGI") else [c.get("albo_lista") or c["albo"]] + [u for u in c.get("altri", [])[:1]]
         for i, u in enumerate(dict.fromkeys(urls)):
             ctx = m._contesto(b); pg = ctx.new_page(); base = f"{OUT}/{slug(n)}_{i}"
             info = {"comune": n, "url": u}
@@ -34,3 +34,18 @@ with sync_playwright() as p:
                 info["errore"] = str(e).splitlines()[0][:300]
             json.dump(info, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print(n, i, info.get("stato"), info.get("errore", "")[:100]); ctx.close()
+        if os.environ.get("LEGGI"):
+            # lettura vera, come nel controllo (senza aprire i dettagli)
+            ctx = m._contesto(b); pg = ctx.new_page(); out = {"comune": n}
+            try:
+                import datetime as dt
+                atti, pagine = m._leggi_albo(pg, c.get("albo_lista") or c["albo"], dt.date.today() - dt.timedelta(days=20),
+                                             solo_determine=True)
+                out.update(pagine=pagine, n=len(atti), url_lista=getattr(m, "url_lista", None),
+                           atti=[[str(a["data"]), a["oggetto"][:110]] for a in atti[:8]],
+                           con_data=sum(1 for a in atti if a["data"]))
+                pg.screenshot(path=f"{OUT}/{slug(n)}_letto.jpg", quality=50, type="jpeg")
+            except Exception as e:
+                out["errore"] = str(e).splitlines()[0][:300]
+            json.dump(out, open(f"{OUT}/{slug(n)}_letto.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("LETTO", n, out.get("n"), out.get("con_data"), out.get("errore", "")); ctx.close()

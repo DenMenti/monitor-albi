@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       nomi: {description: "Comuni separati da ;", required: true}
+      leggi: {description: "1 = lettura vera dell'albo", required: false, default: ""}
 permissions:
   contents: write
 jobs:
@@ -15,7 +16,7 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - run: python sonda.py
-        env: {NOMI: "${{ inputs.nomi }}"}
+        env: {NOMI: "${{ inputs.nomi }}", LEGGI: "${{ inputs.leggi }}"}
       - name: Salva nel ramo sonda
         run: |
           mkdir /tmp/out && cp -r _sonda/. /tmp/out/ && cd /tmp/out && git init -q -b sonda
