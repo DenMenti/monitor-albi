@@ -9076,5 +9076,34 @@
       "quando": "2026-12-05_1543",
       "_trovato": "2026-12-05_1543"
     }
+  },
+  "BL|Comelico Superiore|2026-12-02|658|DETERMINA N. Sett.222 DEL 30/11/2026 - AREA TECNICA - N. Gen.: 338/2026: O.C.D.P": {
+    "stato": "fissato",
+    "quando": "2026-12-06T16:20:26.399Z",
+    "atto": {
+      "id": "BL|Comelico Superiore|2026-12-02|658|DETERMINA N. Sett.222 DEL 30/11/2026 - AREA TECNICA - N. Gen.: 338/2026: O.C.D.P",
+      "comune": "Comelico Superiore",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-02",
+      "tipo": "DETERMINAZIONI",
+      "numero": "658",
+      "oggetto": "DETERMINA N. Sett.222 DEL 30/11/2026 - AREA TECNICA - N. Gen.: 338/2026: O.C.D.P.C. N. 1025 DEL 26/09/2023 DECRETO MINISTERO INTERNO DEL 09/05/2025.INTERVENTO N. 22 - BONIFICA VERSANTI E RIPRISTINO DRENAGGI, CON RICOMPOSIZIONE AMBIENTALE, DELLA STRADA DELLA VAL DIGON.CUP D37H24004840001. CIG BE06647C95AFFIDAMENTO INCARICO PROFESSIONALE PER REDAZIONE DEGLI ELABORATI PROGETTUALI DI LIVELLO ESECUTIVO E DEL COORDINAMENTO DELLA SICUREZZA NELLE FASI DI PROGETTAZIONE ED ESECUZIONE E DIREZIONE LAVORI.",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "esecutivo",
+        "intervento",
+        "strad",
+        "lavor",
+        "progett",
+        "ripristin"
+      ],
+      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscomelicosup/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-12-05_1543",
+      "_trovato": "2026-12-05_1543"
+    }
   }
 }
