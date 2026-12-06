@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-06_1533",
-  "esito": "74 determine trovate in 260 comuni, 0 allegati. 54 albi da controllare a mano. 28 siti hanno rifiutato la connessione: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-06_1533.xlsx",
+  "quando": "2026-12-06_1704",
+  "esito": "80 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 6 determine trovate in 28 comuni, 0 allegati. 1 albi da controllare a mano.",
+  "excel": "risultati/determine_2026-12-06_1704.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -1260,39 +1260,112 @@
       ],
       "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5828659?p_auth=YP7NJ1nr&p_p_state=pop_up",
       "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-11-30||Numero pubblicazione 762 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-30",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 762 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto Servizio di sicurezza e salute sui luoghi di lavoro (D.Lgs. 81/2008) - Chiusura indagine di mercato avviata con Determinazione n. 13/2026 senza espletamento di procedura negoziata. Numero atto 53 Data atto 26/11/2026 Data inizio 30/11/2026 Data fine 15/12/2026",
+      "parole": [
+        "procedura negoziata",
+        "lavor"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15706",
+      "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-12-02||Numero pubblicazione 769 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-02",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 769 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto AFFIDAMENTO DEL SERVIZIO DI NOLEGGIO TRANSENNE PER LA MANIFESTAZIONE DEL 07/12/2026 NELL'AMBITO DEL PROGETTO \"EVENTI TURISTICI PER TUTTE LE STAGIONI NEL PARCO ALTO GARDA BRESCIANO\" - BANDO \"ITINERARI ED EVENTI INLOMBARDIA 2026\" - ASSUNZIONE IMPEGNO D Numero atto 42 Data atto 02/12/2026 Data inizio 04/12/2026 Data fine 19/12/2026",
+      "parole": [
+        "affidamento",
+        "manifestazione",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15713",
+      "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-12-03||Numero pubblicazione 771 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-03",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 771 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto AFFIDAMENTO DEL SERVIZIO DI SICUREZZA ANTINCENDIO PER LA MANIFESTAZIONE DEL 07/12/2026 NELL'AMBITO DEL PROGETTO \"EVENTI TURISTICI PER TUTTE LE STAGIONI NEL PARCO ALTO GARDA BRESCIANO\" - BANDO \"ITINERARI ED EVENTI INLOMBARDIA 2026\" - ASSUNZIONE IMPEGN Numero atto 44 Data atto 03/12/2026 Data inizio 04/12/2026 Data fine 19/12/2026",
+      "parole": [
+        "affidamento",
+        "manifestazione",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15715",
+      "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-12-04||Numero pubblicazione 777 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-04",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 777 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto AFFIDAMENTO DI PRESTAZIONI TECNICHE PROFESSIONALI PER LA REDAZIONE DELLA DOCUMENTAZIONE TECNICA IN MATERIA DI SICUREZZA E LA PREDISPOSIZIONE DEL PIANO DI EVACUAZIONE E DI EMERGENZA NELL'AMBITO DEL PROGETTO \"EVENTI TURISTICI PER TUTTE LE STAGIONI NEL Numero atto 50 Data atto 03/12/2026 Data inizio 04/12/2026 Data fine 19/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15721",
+      "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-12-04||Numero pubblicazione 776 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-04",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 776 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto AFFIDAMENTO DEL SERVIZIO DI REALIZZAZIONE DELLO SPETTACOLO ARTISTICO IN OCCASIONE DELLA FESTA DELLA POLENTA 2026 NELL'AMBITO DEL PROGETTO \"EVENTI TURISTICI PER TUTTE LE STAGIONI NEL PARCO ALTO GARDA BRESCIANO\" - BANDO \"ITINERARI ED EVENTI INLOMBARDIA Numero atto 49 Data atto 03/12/2026 Data inizio 04/12/2026 Data fine 19/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15720",
+      "allegati": []
+    },
+    {
+      "id": "BS|Tremosine sul Garda|2026-12-04||Numero pubblicazione 775 Mittente Comune di Tremosine sul Garda Tipo Determinazi",
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-04",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 775 Mittente Comune di Tremosine sul Garda Tipo Determinazioni Oggetto AFFIDAMENTO DEL SERVIZIO DI PROMOZIONE E COMUNICAZIONE DELLA FESTA DELLA POLENTA 2026 NELL'AMBITO DEL PROGETTO \"EVENTI TURISTICI PER TUTTE LE STAGIONI NEL PARCO ALTO GARDA BRESCIANO\" - BANDO \"ITINERARI ED EVENTI INLOMBARDIA 2026\" - ASSUNZIONE IMPEGNO Numero atto 48 Data atto 03/12/2026 Data inizio 04/12/2026 Data fine 19/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017189/mc/mc_p_dettaglio.php?id_pubbl=15719",
+      "allegati": []
     }
   ],
   "riepilogo": [
-    {
-      "comune": "Acquafredda",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-acquafredda.jpg"
-    },
-    {
-      "comune": "Adro",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-06",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-adro.jpg"
-    },
     {
       "comune": "Agnosine",
       "sigla": "BS",
@@ -1448,21 +1521,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Berzo Inferiore",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-berzo-inferiore.jpg"
-    },
-    {
       "comune": "Bienno",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -1560,21 +1618,6 @@
       "letti": 2,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Braone",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-braone.jpg"
     },
     {
       "comune": "Breno",
@@ -1739,21 +1782,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Castenedolo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-castenedolo.jpg"
-    },
-    {
       "comune": "Casto",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -1796,21 +1824,6 @@
       "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Cellatica",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cellatica.jpg"
     },
     {
       "comune": "Cerveno",
@@ -1857,36 +1870,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Cigole",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cigole.jpg"
-    },
-    {
-      "comune": "Cimbergo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cimbergo.jpg"
-    },
-    {
       "comune": "Cividate Camuno",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -1907,21 +1890,6 @@
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Collebeato",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-collebeato.jpg"
     },
     {
       "comune": "Collio",
@@ -1946,21 +1914,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Comezzano-Cizzago",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
-      "dal": "2026-11-06",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-comezzano-cizzago.jpg"
-    },
-    {
       "comune": "Concesio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -1970,21 +1923,6 @@
       "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Corte Franca",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-corte-franca.jpg"
     },
     {
       "comune": "Corteno Golgi",
@@ -2079,21 +2017,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Fiesse",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-fiesse.jpg"
-    },
-    {
       "comune": "Flero",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2116,21 +2039,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Gardone Riviera",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gardone-riviera.jpg"
-    },
-    {
       "comune": "Gardone Val Trompia",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2142,21 +2050,6 @@
       "esito": "OK – 2 trovati"
     },
     {
-      "comune": "Gargnano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gargnano.jpg"
-    },
-    {
       "comune": "Gavardo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2166,36 +2059,6 @@
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Ghedi",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ghedi.jpg"
-    },
-    {
-      "comune": "Gianico",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gianico.jpg"
     },
     {
       "comune": "Gottolengo",
@@ -2255,21 +2118,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-irma.jpg"
-    },
-    {
-      "comune": "Iseo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-iseo.jpg"
     },
     {
       "comune": "Isorella",
@@ -2377,21 +2225,6 @@
       "letti": 4,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Lozio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lozio.jpg"
     },
     {
       "comune": "Lumezzane",
@@ -2741,21 +2574,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Ospitaletto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ospitaletto.jpg"
-    },
-    {
       "comune": "Ossimo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2809,66 +2627,6 @@
       "letti": 29,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Palazzolo sull'Oglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-palazzolo-sull-oglio.jpg"
-    },
-    {
-      "comune": "Paratico",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paratico.jpg"
-    },
-    {
-      "comune": "Paspardo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paspardo.jpg"
-    },
-    {
-      "comune": "Passirano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-passirano.jpg"
     },
     {
       "comune": "Pavone del Mella",
@@ -3001,21 +2759,6 @@
       "letti": 10,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Pontoglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-pontoglio.jpg"
     },
     {
       "comune": "Pozzolengo",
@@ -3266,21 +3009,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "San Zeno Naviglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-san-zeno-naviglio.jpg"
-    },
-    {
       "comune": "Sarezzo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -3402,21 +3130,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Tignale",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tignale.jpg"
-    },
-    {
       "comune": "Torbole Casaglia",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -3448,21 +3161,6 @@
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Tremosine sul Garda",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
-      "dal": "2026-11-06",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tremosine-sul-garda.jpg"
     },
     {
       "comune": "Trenzano",
@@ -3512,21 +3210,6 @@
       "letti": 22,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Valvestino",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
-      "dal": "2026-12-05",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-valvestino.jpg"
     },
     {
       "comune": "Verolanuova",
@@ -4343,6 +4026,318 @@
       "dal": "2026-12-05",
       "pagine": 1,
       "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Acquafredda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Adro",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
+      "dal": "2026-11-06",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-adro.jpg"
+    },
+    {
+      "comune": "Berzo Inferiore",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Braone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Castenedolo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 8,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Cellatica",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Cigole",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Cimbergo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Collebeato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Comezzano-Cizzago",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
+      "dal": "2026-11-06",
+      "pagine": 2,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Fiesse",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Gardone Riviera",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Gargnano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Gianico",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Lozio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Ospitaletto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Palazzolo sull'Oglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 2,
+      "letti": 14,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Paratico",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Paspardo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 5,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 49,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Pontoglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 10,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "San Zeno Naviglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Tignale",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 7,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
+      "dal": "2026-11-06",
+      "pagine": 5,
+      "letti": 73,
+      "trovati": 6,
+      "esito": "OK – 6 trovati"
+    },
+    {
+      "comune": "Valvestino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
+      "dal": "2026-12-05",
+      "pagine": 1,
+      "letti": 4,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     }
