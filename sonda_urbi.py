@@ -19,9 +19,16 @@ with sync_playwright() as p:
             a.click(timeout=8000)
         except Exception as e:
             log.append("CLIC ERR " + str(e)[:200])
-        for t in (3, 8, 20):
-            pg.wait_for_timeout(t * 1000 - (0 if t == 3 else 0))
-            pg.screenshot(path=f"{OUT}/urbi_{n}_{t}s.jpg", quality=50, type="jpeg", full_page=True)
-            open(f"{OUT}/urbi_{n}_{t}s.html", "w", encoding="utf-8").write(pg.content())
-            log.append(f"T{t} url={pg.url} frames={[f.url for f in pg.frames]} righe={len(m._righe_pagina(pg))} elenco={m._ha_elenco(pg)}")
+        pg.wait_for_timeout(5000)
+        f0 = "|".join(r["text"][:60] for r in m._righe_pagina(pg)[:2])
+        idx = pg.evaluate(motore.JS_SUCCESSIVA, "a, button, [role=button]")
+        log.append(f"SUCC idx={idx}")
+        if idx >= 0:
+            log.append("SUCC html=" + pg.evaluate("([s,i]) => document.querySelectorAll(s)[i].outerHTML.slice(0,400)", ["a, button, [role=button]", idx]))
+        ok = m._successiva(pg)
+        for t in (2, 6, 15):
+            pg.wait_for_timeout(t * 1000)
+            f1 = "|".join(r["text"][:60] for r in m._righe_pagina(pg)[:2])
+            log.append(f"dopo {t}s ok={ok} cambiato={f1 != f0} url={pg.url} prima={f0[:70]} ora={f1[:70]}")
+        pg.screenshot(path=f"{OUT}/urbi_{n}_succ.jpg", quality=50, type="jpeg", full_page=True)
         json.dump(log, open(f"{OUT}/urbi_{n}.json", "w"), indent=1); ctx.close()
