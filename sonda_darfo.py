@@ -11,12 +11,16 @@ with sync_playwright() as p:
     pg.on("console", lambda msg: log.append("CONSOLE " + msg.type + " " + msg.text[:300]))
     def risp(r):
         if r.request.resource_type in ("xhr", "fetch", "document"):
-            try: corpo = r.text()[:600] if "json" in (r.headers.get("content-type") or "") else ""
+            try:
+                corpo = r.text()[:600] if "json" in (r.headers.get("content-type") or "") else ""
+                if "/api/v1/atti" in r.url:
+                    open(f"{OUT}/darfo_atti_{len(log)}.json", "w").write(r.text())
+                    log.append("POSTDATA " + str(r.request.post_data)[:800])
             except Exception: corpo = ""
             log.append(f"RISP {r.status} {r.request.method} {r.url[:220]} {corpo}")
     pg.on("response", risp)
     pg.on("requestfailed", lambda r: log.append("FALLITA " + r.url[:200] + " " + str(r.failure)))
-    for u in [c.get("albo_lista") or c["albo"]] + c.get("altri", [])[:2]:
+    for u in [c.get("albo_lista") or c["albo"]]:
         log.append("=== " + u)
         try:
             pg.goto(u, wait_until="domcontentloaded", timeout=45000); pg.wait_for_timeout(15000); m._chiudi_cookie(pg); pg.wait_for_timeout(5000)
