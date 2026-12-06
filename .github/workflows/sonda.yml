@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       nomi: {description: "Comuni separati da ;", required: true}
+      script: {description: "script da eseguire", required: false, default: "sonda.py"}
       leggi: {description: "1 = lettura vera dell'albo", required: false, default: ""}
 permissions:
   contents: write
@@ -15,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: python sonda.py
+      - run: python ${{ inputs.script || 'sonda.py' }}
         env: {NOMI: "${{ inputs.nomi }}", LEGGI: "${{ inputs.leggi }}"}
       - name: Salva nel ramo sonda
         run: |
