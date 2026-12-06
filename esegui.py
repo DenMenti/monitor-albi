@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import shutil
 import sys
 import threading
@@ -221,7 +222,8 @@ def cmd_monitora(args):
     rimasti = sum(1 for r in riepilogo if r["esito"].startswith("Non controllato"))
     # siti (soprattutto Halley) che rifiutano alcuni server di GitHub ma non altri: un nuovo giro parte su un altro
     # server, quindi li riprovo da soli fino a 6 volte
-    respinti = [r for r in riepilogo if "rifiuta la connessione" in (r.get("diagnosi") or "")]
+    # (anche i siti che non rispondono o restano vuoti: spesso è lo stesso blocco, oppure un intoppo passeggero)
+    respinti = [r for r in riepilogo if re.search(r"rifiuta la connessione|non risponde|pagina vuota", r.get("diagnosi") or "")]
     riprova = bool(respinti) and args.continua and int(os.environ.get("CATENA") or 0) < 6
     da_controllare = sum(1 for r in riepilogo if not r["esito"].startswith("OK") and not r["esito"].startswith("Non controllato"))
     esito = (f"{len(risultati)} determine trovate in {len(riepilogo)} comuni, {n_allegati} allegati."
@@ -229,7 +231,7 @@ def cmd_monitora(args):
              + ((f" {rimasti} comuni rimasti: il controllo prosegue da solo con un nuovo giro." if args.continua
                  else f" ATTENZIONE: {rimasti} comuni non controllati per raggiunto tempo massimo: rilancia il controllo"
                       f" \"dall'ultimo controllo\" per completarli.") if rimasti else "")
-             + (f" {len(respinti)} siti hanno rifiutato la connessione: li riprovo da soli con un altro server." if riprova else ""))
+             + (f" {len(respinti)} siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server." if riprova else ""))
 
     ris_json = [{**r, "data": r["data"].isoformat() if r["data"] else ""} for r in risultati]
     rie_json = [{**r, "dal": r["dal"].isoformat() if r["dal"] else ""} for r in riepilogo]
