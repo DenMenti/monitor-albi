@@ -884,7 +884,9 @@ class Motore:
             candidati.sort(key=lambda c: -c["score"])
             top = candidati[0]
             self.log(f"  la pagina è un menu: seguo «{top['text'][:50]}»")
-            if L.href_utile(top["href"]) and not top["href"].startswith("#"):
+            # «#» o la stessa pagina con «#»: è una voce gestita da JavaScript, va cliccata (non aperta)
+            stessa = "#" in top["href"] and urldefrag(top["href"])[0] == urldefrag(page.url)[0]
+            if L.href_utile(top["href"]) and not top["href"].startswith("#") and not stessa:
                 self._apri(page, urljoin(page.url, top["href"]))
             else:
                 try:
