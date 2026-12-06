@@ -9000,5 +9000,29 @@
       "quando": "2026-11-19_1104",
       "_trovato": "2026-11-19_1104"
     }
+  },
+  "BL|Vodo Cadore|2026-11-25|2026/523|CUP: C94J23001400001 – CIG: BDD300B519 – INVITO A PROCEDURA EX ART. 50, CO. 1, L": {
+    "stato": "fissato",
+    "quando": "2026-12-06T15:57:38.516Z",
+    "atto": {
+      "id": "BL|Vodo Cadore|2026-11-25|2026/523|CUP: C94J23001400001 – CIG: BDD300B519 – INVITO A PROCEDURA EX ART. 50, CO. 1, L",
+      "comune": "Vodo Cadore",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-11-25",
+      "tipo": "DETERMINE / DETERMINA",
+      "numero": "2026/523",
+      "oggetto": "CUP: C94J23001400001 – CIG: BDD300B519 – INVITO A PROCEDURA EX ART. 50, CO. 1, LETT. A), DEL D. LGS. N. 36/2023 PER L’ESECUZIONE DEI LAVORI DI “EFFICIENTAMENTO ENERGETICO E ALTRI INTERVENTI EDIFICIO MUNICIPALE SEDE AMMINISTRATIVA DEL COMUNE DI VODO DI CADORE (BL)” – AGGIUDICAZIONE DEI LAVORI DI ISOLAMENTO TERMICO DELL’INVOLUCRO MEDIANTE REALIZZAZIONE DI CAPPOTTO INTERNO AD ISOLAMENTO SULLA PARETE NORD/EST DEL FABBRICATO E DEI SOFFITTI DEL VANO SCALA OLTRE CHE DEGLI UFFICI COLLOCATI AL PIANO PRIMO DELLO STABILE COMUNALE, AI SENSI DELL’ART. 17 COMMA 5 DEL D.LGS. 36/2023 ALLA DITTA EUROGESSI ITALIA S.R.L.",
+      "parole": [
+        "aggiudicazione",
+        "edificio",
+        "lavor"
+      ],
+      "link": "https://vodo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1471823?p_p_state=pop_up",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-12-05_1543",
+      "_trovato": "2026-12-05_1543"
+    }
   }
 }
