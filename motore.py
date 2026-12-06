@@ -936,7 +936,7 @@ class Motore:
                 self.log("  tempo massimo per questo comune raggiunto: passo al successivo")
                 break
             righe = self._righe_pagina(page)
-            firma = "|".join(r["text"][:80] for r in righe[:3])
+            firma = "|".join(r["text"] for r in righe[:3])
             if not righe or firma == firma_prec:
                 break
             firma_prec = firma
@@ -990,7 +990,7 @@ class Motore:
                 break
             # alcune piattaforme (es. Urbi) aggiornano l'elenco qualche secondo dopo il clic: aspetto che cambi
             for _ in range(16):
-                if "|".join(r["text"][:80] for r in self._righe_pagina(page)[:3]) != firma:
+                if "|".join(r["text"] for r in self._righe_pagina(page)[:3]) != firma:
                     break
                 page.wait_for_timeout(500)
         return atti, pagine
