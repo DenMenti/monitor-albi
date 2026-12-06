@@ -979,6 +979,11 @@ class Motore:
                 break
             if not self._successiva(page):
                 break
+            # alcune piattaforme (es. Urbi) aggiornano l'elenco qualche secondo dopo il clic: aspetto che cambi
+            for _ in range(16):
+                if "|".join(r["text"][:80] for r in self._righe_pagina(page)[:3]) != firma:
+                    break
+                page.wait_for_timeout(500)
         return atti, pagine
 
     def _ritrova_riga(self, page, r, tentativi=6):
