@@ -832,7 +832,16 @@ class Motore:
                 continue
             if i >= 0:
                 try:
-                    frame.locator("a, button, [role=button]").nth(i).click(timeout=5000)
+                    # ritrovo il pulsante dal suo testo (la posizione può sfasare tra JavaScript e Playwright)
+                    t = frame.evaluate("([sel, i]) => (document.querySelectorAll(sel)[i].innerText || '').trim()",
+                                       ["a, button, [role=button]", i])
+                    el = None
+                    if t:
+                        el = frame.locator("a, button, [role=button]").filter(
+                            has_text=re.compile(r"^\s*" + re.escape(t) + r"\s*$")).first
+                        if not el.count() or not el.is_visible():
+                            el = None
+                    (el or frame.locator("a, button, [role=button]").nth(i)).click(timeout=5000)
                     try:
                         page.wait_for_load_state("networkidle", timeout=10000)
                     except PWTimeout:
