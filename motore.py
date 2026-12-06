@@ -910,11 +910,11 @@ class Motore:
         """Legge le pagine dell'albo; per ogni atto nuovo chiama gestisci() finché la riga è ancora sulla pagina."""
         self._apri(page, url, cortese=True)
         self.url_lista = None
-        if not self._righe_pagina(page):
+        if not self._ha_elenco(page):
             # l'elenco può comparire qualche secondo dopo (caricato dal server): aspetto prima di arrendermi
             self._attendi_pronta(page, secondi=15)
             for _ in range(6):
-                if self._righe_pagina(page):
+                if self._ha_elenco(page):
                     break
                 page.wait_for_timeout(1500)
         if not self._ha_elenco(page):
