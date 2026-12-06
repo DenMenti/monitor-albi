@@ -1,5 +1,14 @@
 [
   {
+    "quando": "2026-12-06_2032",
+    "tipo": "monitoraggio",
+    "esito": "8 determine trovate in 1 comuni, 0 allegati.",
+    "excel": "risultati/determine_2026-12-06_2032.xlsx",
+    "zip": "",
+    "dati": "controlli/2026-12-06_2032.json",
+    "n": 8
+  },
+  {
     "quando": "2026-12-06_1704",
     "tipo": "monitoraggio",
     "esito": "6 determine trovate in 28 comuni, 0 allegati. 1 albi da controllare a mano.",
@@ -529,14 +538,5 @@
     "zip": "",
     "dati": "controlli/2026-11-08_2155.json",
     "n": 351
-  },
-  {
-    "quando": "2026-11-07_0935",
-    "tipo": "monitoraggio",
-    "esito": "26 determine trovate in 260 comuni, 0 allegati. 91 albi da controllare a mano.",
-    "excel": "risultati/determine_2026-11-07_0935.xlsx",
-    "zip": "",
-    "dati": "controlli/2026-11-07_0935.json",
-    "n": 26
   }
 ]
