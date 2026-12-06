@@ -888,7 +888,13 @@ class Motore:
                 self._apri(page, urljoin(page.url, top["href"]))
             else:
                 try:
-                    page.frames[top["frame"]].locator("a, button, [role=link], [role=button]").nth(top["i"]).click(timeout=5000)
+                    fr = page.frames[top["frame"]]
+                    # clic per testo (più sicuro della posizione: su alcune pagine il conteggio degli elementi sfasa)
+                    el = fr.locator("a, button, [role=link], [role=button]").filter(
+                        has_text=re.compile(r"^\s*" + re.escape(top["text"].strip()) + r"\s*$")).first
+                    if not el.count():
+                        el = fr.locator("a, button, [role=link], [role=button]").nth(top["i"])
+                    el.click(timeout=8000)
                     try:
                         page.wait_for_load_state("networkidle", timeout=10000)
                     except PWTimeout:
