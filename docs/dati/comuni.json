@@ -2084,12 +2084,13 @@
     "provincia": "Brescia",
     "sigla": "BS",
     "sito": "https://www.comune.quinzanodoglio.bs.it/",
-    "albo": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg173&freeze=1&P=",
+    "albo": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL",
     "altri": [
       "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg173&freeze=1&P="
     ],
     "piattaforma": "",
-    "note": "link ottenuto cliccando"
+    "note": "link ottenuto cliccando",
+    "albo_lista": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL"
   },
   {
     "nome": "Remedello",
