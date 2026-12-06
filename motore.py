@@ -915,17 +915,78 @@ class Motore:
                     return False
         return bool(self._righe_pagina(page))
 
+    def _leggi_maggioli(self, page, richiesta, dal, gestisci=None):
+        """Albo Maggioli «cloud»: chiedo gli atti allo stesso servizio che usa la pagina, 50 alla volta."""
+        self.log("  albo Maggioli: leggo l'elenco dal servizio dell'albo")
+        try:
+            corpo = json.loads(richiesta.get("corpo") or "{}")
+        except Exception:
+            corpo = {}
+        atti, pagine = [], 0
+        while pagine < MAX_PAGINE:
+            self._controlla_stop()
+            corpo.update(pagina=pagine + 1, elementiPerPagina=50)
+            dati = page.evaluate("""async ([u, c]) => {
+                const r = await fetch(u, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: c});
+                return r.ok ? await r.json() : {errore: r.status};
+            }""", [richiesta["url"], json.dumps(corpo)])
+            items = (dati or {}).get("items") or []
+            if not items:
+                if (dati or {}).get("errore"):
+                    self.log(f"  il servizio dell'albo ha risposto {dati['errore']}")
+                break
+            pagine += 1
+            nuovi = []
+            for it in items:
+                try:
+                    data = dt.date.fromisoformat((it.get("dataInizioPubblicazione") or "")[:10])
+                except Exception:
+                    data = None
+                fine = (it.get("dataFinePubblicazione") or "")[:10]
+                testo = " ".join(str(x) for x in [it.get("tipoAtto"), it.get("tipoDocumento"), it.get("ufficio"),
+                                                  "n.", it.get("numeroAtto"), it.get("oggetto"),
+                                                  "pubblicato dal", data, "al", fine] if x)
+                a = {"data": data, "oggetto": re.sub(r"\s+", " ", it.get("oggetto") or "").strip(),
+                     "tipo": it.get("tipoAtto") or "", "numero": str(it.get("numeroAtto") or it.get("numeroRegistro") or ""),
+                     "testo": testo, "links": []}
+                atti.append(a)
+                nuovi.append(a)
+                if gestisci:
+                    try:
+                        gestisci(page, page.main_frame, {"text": testo, "frame": 0, "id": None, "cells": [], "links": []}, a)
+                    except Annullato:
+                        raise
+                    except Exception as e:
+                        self.log(f"  atto non elaborato ({type(e).__name__}: {str(e)[:80]})")
+            date = [a["data"] for a in nuovi if a["data"]]
+            if (date and max(date) < dal) or len(items) < 50:
+                break
+        return atti, pagine
+
     def _leggi_albo(self, page, url, dal, gestisci=None, solo_determine=True):
         """Legge le pagine dell'albo; per ogni atto nuovo chiama gestisci() finché la riga è ancora sulla pagina."""
+        maggioli = {}
+        def _spia(req):
+            # albi Maggioli «cloud»: l'elenco arriva da un servizio a parte e viene disegnato dove la lettura normale
+            # non arriva; mi segno la richiesta per poterla rifare io
+            if "albo.maggioli.cloud/api/v1/atti" in req.url and req.method == "POST" and "url" not in maggioli:
+                maggioli.update(url=req.url, corpo=req.post_data)
+        page.on("request", _spia)
         self._apri(page, url, cortese=True)
         self.url_lista = None
         if not self._ha_elenco(page):
             # l'elenco può comparire qualche secondo dopo (caricato dal server): aspetto prima di arrendermi
             self._attendi_pronta(page, secondi=15)
             for _ in range(6):
-                if self._ha_elenco(page):
+                if self._ha_elenco(page) or maggioli.get("url"):
                     break
                 page.wait_for_timeout(1500)
+        try:
+            page.remove_listener("request", _spia)
+        except Exception:
+            pass
+        if not self._ha_elenco(page) and maggioli.get("url"):
+            return self._leggi_maggioli(page, maggioli, dal, gestisci)
         if not self._ha_elenco(page):
             if self._vai_alla_lista(page, solo_determine):
                 self.url_lista = page.url
