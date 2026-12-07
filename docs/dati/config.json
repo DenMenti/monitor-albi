@@ -16,7 +16,9 @@
   "esclusioni": [
     "impegno di spesa",
     "subappalto",
-    "liquidazione"
+    "liquidazione",
+    "sgombero neve",
+    "salgemma"
   ],
   "solo_determine": true,
   "scarica": false,
