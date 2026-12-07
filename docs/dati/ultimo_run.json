@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-07_1135",
-  "esito": "324 determine trovate in 200 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 33 comuni, 0 allegati. 33 albi da controllare a mano. 33 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-07_1135.xlsx",
+  "quando": "2026-12-07_1150",
+  "esito": "327 determine trovate in 200 comuni, 0 allegati (più giri consecutivi). Questo giro: 3 determine trovate in 33 comuni, 0 allegati. 32 albi da controllare a mano. 32 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-07_1150.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -5491,6 +5491,57 @@
       ],
       "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=447619&pg=0",
       "allegati": []
+    },
+    {
+      "id": "BS|Lavenone|2026-11-23|2026/274|AFFIDAMENTO DIRETTO PER LA FORNITURA E/O INSTALLAZIONE DI MATERIALE ELETTRICO NE",
+      "comune": "Lavenone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-23",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/274",
+      "oggetto": "AFFIDAMENTO DIRETTO PER LA FORNITURA E/O INSTALLAZIONE DI MATERIALE ELETTRICO NELL'AMBITO DEL PROGETTO DI INVESTIMENTO PER IL POTENZIAMENTO DEI SERVIZI LOCALI, CON CREAZIONE E AVVIAMENTO DI SPAZI COMUNI POLIFUNZIONALI E DI COWORKING",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1470154?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Lavenone|2026-11-23|2026/272|AFFIDAMENTO DIRETTO PER LA FORNITURA E/O INSTALLAZIONE DI SERRAEMTNI INTERNI NEL",
+      "comune": "Lavenone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-23",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/272",
+      "oggetto": "AFFIDAMENTO DIRETTO PER LA FORNITURA E/O INSTALLAZIONE DI SERRAEMTNI INTERNI NELL'AMBITO DEL PROGETTO DI INVESTIMENTO PER IL POTENZIAMENTO DEI SERVIZI LOCALI, CON CREAZIONE E AVVIAMENTO DI SPAZI COMUNI POLIFUNZIONALI E DI COWORKING",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1469873?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Lavenone|2026-11-23|2026/271|DETERMINAZIONE A CONTRARRE ED AFFIDAMENTO RELATIVAMENTE AI “LAVORI PER IL CONSOL",
+      "comune": "Lavenone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-23",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/271",
+      "oggetto": "DETERMINAZIONE A CONTRARRE ED AFFIDAMENTO RELATIVAMENTE AI “LAVORI PER IL CONSOLIDAMENTO DEI DISSESTI IDROGEOLOGICI IN ATTO SUI VERSANTI A VALLE DELLA STRADA INTERCOMUNALE LAVENONE – PRESEGNO – ONO DEGNO DAL KM 11+500 AL KM 11+700 “ – C.SSA 77/2026",
+      "parole": [
+        "affidamento",
+        "strad",
+        "lavor"
+      ],
+      "link": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1469871?p_p_state=pop_up",
+      "allegati": []
     }
   ],
   "riepilogo": [
@@ -7649,8 +7700,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-irma.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Iseo",
@@ -7673,14 +7723,10 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/albolavenone",
       "dal": "2026-11-18",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1284",
-      "screenshot": "BS-lavenone.jpg"
+      "pagine": 1,
+      "letti": 20,
+      "trovati": 3,
+      "esito": "OK – 3 trovati"
     },
     {
       "comune": "Lograto",
@@ -7769,8 +7815,7 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-palazzolo-sull-oglio.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Paratico",
