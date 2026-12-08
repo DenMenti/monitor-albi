@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-08_1515",
-  "esito": "15 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 18 comuni, 0 allegati. 16 albi da controllare a mano. 16 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-08_1515.xlsx",
+  "quando": "2026-12-08_1548",
+  "esito": "15 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 16 comuni, 0 allegati. 15 albi da controllare a mano. 14 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-08_1548.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -2958,6 +2958,28 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Muscoline",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albomuscoline",
+      "dal": "2026-12-07",
+      "pagine": 1,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-07",
+      "pagine": 2,
+      "letti": 30,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Adro",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2966,10 +2988,10 @@
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "esito": "Errore: pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
+      "diagnosi": "pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
       "diag_stato": null,
-      "diag_url": "",
+      "diag_url": "chrome-error://chromewebdata/",
       "screenshot": "BS-adro.jpg"
     },
     {
@@ -3033,39 +3055,13 @@
       "screenshot": "BS-marmentino.jpg"
     },
     {
-      "comune": "Muscoline",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albomuscoline",
-      "dal": "2026-12-07",
-      "pagine": 1,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "Provaglio Val Sabbia",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://bit.ly/alboprovagliovs",
       "dal": "2026-12-07",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://provagliovalsabbia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2684",
-      "screenshot": "BS-provaglio-val-sabbia.jpg"
-    },
-    {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-07",
-      "pagine": 2,
-      "letti": 30,
+      "pagine": 1,
+      "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
