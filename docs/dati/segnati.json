@@ -9078,5 +9078,32 @@
       "quando": "2026-11-23_1133",
       "_trovato": "2026-11-23_1133"
     }
+  },
+  "BS|Tignale|2026-11-23||Numero pubblicazione 475 Mittente COMUNE DI TIGNALE Tipo Determinazione Oggetto ": {
+    "stato": "fissato",
+    "quando": "2026-12-08T18:17:25.598Z",
+    "atto": {
+      "id": "BS|Tignale|2026-11-23||Numero pubblicazione 475 Mittente COMUNE DI TIGNALE Tipo Determinazione Oggetto ",
+      "comune": "Tignale",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-23",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 475 Mittente COMUNE DI TIGNALE Tipo Determinazione Oggetto Affidamento incarico professionale per servizi di ingegneria e architettura e attività di predisposizione PFTE, progetto esecutivo, direzione lavori, contabilità, cre, coordinamento sicurezza in fase di progettazione ed esecuzione opere di \"Riqualificazione centro sportivo di Tignale a servizio delle scuole e dei residenti\" - Presa d'atto costituzione RTP, CUP: H28E26000090006 N.Registro generale 251 Data registro generale 11/11/2026 Data inizio 23/11/2026 Data fine 08/12/2026",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "progetto",
+        "esecutivo",
+        "lavor",
+        "progett"
+      ],
+      "link": "http://www.halleyweb.com/c017185/mc/mc_p_dettaglio.php?id_pubbl=6092",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-11-24_1432",
+      "_trovato": "2026-11-24_1432"
+    }
   }
 }
