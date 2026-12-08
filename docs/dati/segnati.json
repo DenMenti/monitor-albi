@@ -9026,5 +9026,28 @@
       "quando": "2026-11-21_1028",
       "_trovato": "2026-11-21_1028"
     }
+  },
+  "BS|Ossimo|2026-11-21|2026/364|INCARICO DI PROGETTAZIONE DI FATTIBILITÀ TECNICO-ECONOMICA RELATIVO ALLE PRESTAZ": {
+    "stato": "fissato",
+    "quando": "2026-12-08T18:14:50.870Z",
+    "atto": {
+      "id": "BS|Ossimo|2026-11-21|2026/364|INCARICO DI PROGETTAZIONE DI FATTIBILITÀ TECNICO-ECONOMICA RELATIVO ALLE PRESTAZ",
+      "comune": "Ossimo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-21",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINE",
+      "numero": "2026/364",
+      "oggetto": "INCARICO DI PROGETTAZIONE DI FATTIBILITÀ TECNICO-ECONOMICA RELATIVO ALLE PRESTAZIONI PROFESSIONALI PER REALIZZAZIONE AMPLIAMENTO STRUTTURA POLIFUNZIONALE E MERCATALE DI PIAZZA SAN DAMIANO - CIG: BDB3BBB623.",
+      "parole": [
+        "incarico",
+        "progett"
+      ],
+      "link": "https://ossimo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5807785?p_auth=TG1fhfPQ&p_p_state=pop_up",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-11-23_1133",
+      "_trovato": "2026-11-23_1133"
+    }
   }
 }
