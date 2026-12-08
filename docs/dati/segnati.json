@@ -9105,5 +9105,32 @@
       "quando": "2026-11-24_1432",
       "_trovato": "2026-11-24_1432"
     }
+  },
+  "BS|Desenzano del Garda|2026-11-24|2026/3014|AFFIDAMENTO INCARICO PER PROGETTO ESECUTIVO, DIREZIONE LAVORI E CONTABILITA' E C": {
+    "stato": "fissato",
+    "quando": "2026-12-08T18:41:55.896Z",
+    "atto": {
+      "id": "BS|Desenzano del Garda|2026-11-24|2026/3014|AFFIDAMENTO INCARICO PER PROGETTO ESECUTIVO, DIREZIONE LAVORI E CONTABILITA' E C",
+      "comune": "Desenzano del Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-24",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
+      "numero": "2026/3014",
+      "oggetto": "AFFIDAMENTO INCARICO PER PROGETTO ESECUTIVO, DIREZIONE LAVORI E CONTABILITA' E CERTIFICATO DI REGOLARE ESECUZIONE (CRE) INERENTE I LAVORI DI RESTAURO DELLE FACCIATE DELLA CASERMA \"DON GIUSEPPE GABANA\" - STUDIO TECNICO ASSOCIATO ARCHETTI E QUARANTINI ARCHITETTI - CUP I19B26000060004 - CIG BDD155F275",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "progetto",
+        "esecutivo",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://desenzano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2832754?p_p_state=pop_up",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-12-07_1017",
+      "_trovato": "2026-12-07_1017"
+    }
   }
 }
