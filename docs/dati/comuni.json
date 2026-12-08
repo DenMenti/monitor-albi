@@ -617,7 +617,8 @@
     "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200468&w3cbt=S",
     "altri": [],
     "piattaforma": "WordPress",
-    "note": "link corretto a mano (dicembre 2026)"
+    "note": "link corretto a mano (dicembre 2026)",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200468&w3cbt=S"
   },
   {
     "nome": "Cedegolo",
@@ -990,7 +991,8 @@
     "albo": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373",
     "altri": [],
     "piattaforma": "",
-    "note": ""
+    "note": "",
+    "albo_lista": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373"
   },
   {
     "nome": "Gargnano",
@@ -1150,7 +1152,8 @@
       "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio"
     ],
     "piattaforma": "Gazzetta Amministrativa",
-    "note": "presente archivio storico"
+    "note": "presente archivio storico",
+    "albo_lista": "https://lavenone.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1284"
   },
   {
     "nome": "Leno",
@@ -2865,7 +2868,8 @@
     "note": "",
     "regione": "Veneto",
     "provincia": "Belluno",
-    "sigla": "BL"
+    "sigla": "BL",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200471&w3cbt=S"
   },
   {
     "nome": "Chies d'Alpago",
@@ -3292,7 +3296,8 @@
     "note": "",
     "regione": "Veneto",
     "provincia": "Belluno",
-    "sigla": "BL"
+    "sigla": "BL",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201705&w3cbt=S"
   },
   {
     "nome": "Selva di Cadore",
@@ -3330,7 +3335,8 @@
     "note": "",
     "regione": "Veneto",
     "provincia": "Belluno",
-    "sigla": "BL"
+    "sigla": "BL",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1241647&w3cbt=S"
   },
   {
     "nome": "Sospirolo",
@@ -3370,7 +3376,8 @@
     "note": "",
     "regione": "Veneto",
     "provincia": "Belluno",
-    "sigla": "BL"
+    "sigla": "BL",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200475&w3cbt=S"
   },
   {
     "nome": "Taibon Agordino",
