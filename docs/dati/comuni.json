@@ -1342,7 +1342,8 @@
     "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200775",
     "altri": [],
     "piattaforma": "",
-    "note": ""
+    "note": "",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200775"
   },
   {
     "nome": "Manerbio",
@@ -3129,7 +3130,8 @@
     "note": "",
     "regione": "Veneto",
     "provincia": "Belluno",
-    "sigla": "BL"
+    "sigla": "BL",
+    "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200469"
   },
   {
     "nome": "Perarolo di Cadore",
