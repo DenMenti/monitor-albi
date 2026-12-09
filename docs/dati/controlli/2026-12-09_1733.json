@@ -1,0 +1,91 @@
+{
+  "quando": "2026-12-09_1733",
+  "esito": "5 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-09_1733.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Castenedolo|2026-12-09||Numero pubblicazione 1496 Mittente POLIZIA LOCALE Tipo Determina Oggetto manuten",
+      "comune": "Castenedolo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-09",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1496 Mittente POLIZIA LOCALE Tipo Determina Oggetto manutenzione straordinaria sistema di videosorveglianza urbana, affidamento diretto ai sensi dell'art.50, comma 1, lett.b), D.Lgs.36/2023, CIG:BE1AB20F35 N.Registro generale 920 Data registro generale 09/12/2026 Data inizio 09/12/2026 Data fine 24/12/2026",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://halleyweb.com/c017043/mc/mc_p_dettaglio.php?id_pubbl=29551",
+      "allegati": []
+    },
+    {
+      "id": "BS|Cellatica|2026-12-09||Numero pubblicazione 728 Mittente Comune di Cellatica Tipo Determinazione Oggett",
+      "comune": "Cellatica",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-09",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 728 Mittente Comune di Cellatica Tipo Determinazione Oggetto INTERVENTI DI MANUTENZIONE DEL TETTO AL SERVIZIO DEGLI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA UBICATI IN VIA TROMBETTA E VIA MANZONI - CUP J92D26000040004 - DECISIONE A CONTRARRE, AI SENSI DELL'ART. 17 DEL DLGS. N. 36 DEL 2023 - APPROVAZIONE ATTI DI GARA N.Registro generale 371 Data registro generale 01/12/2026 Data inizio 09/12/2026 Data fine 24/12/2026",
+      "parole": [
+        "gara",
+        "manutenzione",
+        "edilizia"
+      ],
+      "link": "https://www.halleyweb.com/c017048/mc/mc_p_dettaglio.php?id_pubbl=8468",
+      "allegati": []
+    },
+    {
+      "id": "BS|Cellatica|2026-12-09||Numero pubblicazione 710 Mittente Comune di Cellatica Tipo Determinazione Oggett",
+      "comune": "Cellatica",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-09",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 710 Mittente Comune di Cellatica Tipo Determinazione Oggetto LAVORI DI MANUTENZIONE STRAORDINARIA ALL'EX BAR PRESSO L'AREA FESTE DEL CENTRO SPORTIVO - AGGIUDICAZIONE DEFINITIVA ALLA DITTA GETA 2 S.R.L. - CUP J92H26001510004 - CIG BDF8BF52B5 N.Registro generale 349 Data registro generale 25/11/2026 Data inizio 09/12/2026 Data fine 24/12/2026",
+      "parole": [
+        "aggiudicazione",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://www.halleyweb.com/c017048/mc/mc_p_dettaglio.php?id_pubbl=8450",
+      "allegati": []
+    },
+    {
+      "id": "BS|Cellatica|2026-12-09||Numero pubblicazione 709 Mittente Comune di Cellatica Tipo Determinazione Oggett",
+      "comune": "Cellatica",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-09",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 709 Mittente Comune di Cellatica Tipo Determinazione Oggetto LAVORI DI ASFALTATURA DI UN TRATTO DI STRADA VICINALE DELLE MARZE - AGGIUDICAZIONE DEFINITIVA ALLA DITTA FERRARI ASFALTI S.R.L. - CIG BDF89C221B N.Registro generale 348 Data registro generale 25/11/2026 Data inizio 09/12/2026 Data fine 24/12/2026",
+      "parole": [
+        "aggiudicazione",
+        "strad",
+        "lavor"
+      ],
+      "link": "https://www.halleyweb.com/c017048/mc/mc_p_dettaglio.php?id_pubbl=8449",
+      "allegati": []
+    },
+    {
+      "id": "BS|Passirano|2026-12-09||BONARDI ANDREINO - AFFIDAMENTO DIRETTO DEI LAVORI PER LA REALIZZAZIONE DI PARETE",
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-09",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "BONARDI ANDREINO - AFFIDAMENTO DIRETTO DEI LAVORI PER LA REALIZZAZIONE DI PARETE IN CARTONGESSO PRESSO L'ASILO NIDO DI CAMIGNONE - CIG: BE0457570A",
+      "parole": [
+        "affidamento",
+        "lavor"
+      ],
+      "link": "http://www.halleyweb.com/c017136/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc017136%2Fhh%2Findex.php",
+      "allegati": []
+    }
+  ]
+}
