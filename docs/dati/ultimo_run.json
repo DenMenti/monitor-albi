@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-09_1916",
-  "esito": "26 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-09_1916.xlsx",
+  "quando": "2026-12-09_1949",
+  "esito": "26 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano.",
+  "excel": "risultati/determine_2026-12-09_1949.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3188,8 +3188,8 @@
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "esito": "Errore: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-adro.jpg"
@@ -3356,7 +3356,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-ospitale-di-cadore.jpg"
     },
     {
       "comune": "Ponte nelle Alpi",
