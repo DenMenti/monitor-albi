@@ -1,5 +1,14 @@
 [
   {
+    "quando": "2026-12-10_2131",
+    "tipo": "monitoraggio",
+    "esito": "0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+    "excel": "risultati/determine_2026-12-10_2131.xlsx",
+    "zip": "",
+    "dati": "controlli/2026-12-10_2131.json",
+    "n": 0
+  },
+  {
     "quando": "2026-12-10_2056",
     "tipo": "monitoraggio",
     "esito": "0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
@@ -529,14 +538,5 @@
     "zip": "",
     "dati": "controlli/2026-11-24_1432.json",
     "n": 35
-  },
-  {
-    "quando": "2026-11-24_1314",
-    "tipo": "monitoraggio",
-    "esito": "55 determine trovate in 260 comuni, 0 allegati. 74 albi da controllare a mano. 26 siti hanno rifiutato la connessione: li riprovo da soli con un altro server.",
-    "excel": "risultati/determine_2026-11-24_1314.xlsx",
-    "zip": "",
-    "dati": "controlli/2026-11-24_1314.json",
-    "n": 55
   }
 ]
