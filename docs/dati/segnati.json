@@ -8975,5 +8975,29 @@
       "quando": "2026-11-20_1052",
       "_trovato": "2026-11-20_1052"
     }
+  },
+  "BS|Calcinato|2026-11-20|2026/1011|AGGIUDICAZIONE DEFINITIVA AI SENSI DELL'ART. 17 DEL VIGENTE D.LGS. N. 36/2023 - ": {
+    "stato": "fissato",
+    "quando": "2026-12-10T20:03:12.632Z",
+    "atto": {
+      "id": "BS|Calcinato|2026-11-20|2026/1011|AGGIUDICAZIONE DEFINITIVA AI SENSI DELL'ART. 17 DEL VIGENTE D.LGS. N. 36/2023 - ",
+      "comune": "Calcinato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-11-20",
+      "tipo": "DETERMINAZIONE / DETERMINAZIONI",
+      "numero": "2026/1011",
+      "oggetto": "AGGIUDICAZIONE DEFINITIVA AI SENSI DELL'ART. 17 DEL VIGENTE D.LGS. N. 36/2023 - LAVORI DI \"RIFACIMENTO DELLA COPERTURA DEL PALAZZETTO DELLO SPORT DEL CENTRO SPORTIVO COMUNALE 'V. BIANCHI \"- CUP: B22H26004640004 - CIG: BD8491FCF3.",
+      "parole": [
+        "aggiudicazione",
+        "rifacimento",
+        "lavor"
+      ],
+      "link": "https://calcinato.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8517509?p_p_state=pop_up",
+      "allegati": [],
+      "zip": "",
+      "quando": "2026-11-21_1028",
+      "_trovato": "2026-11-21_1028"
+    }
   }
 }
