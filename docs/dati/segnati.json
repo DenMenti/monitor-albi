@@ -8999,32 +8999,5 @@
       "quando": "2026-11-21_1028",
       "_trovato": "2026-11-21_1028"
     }
-  },
-  "BS|Ceto|2026-11-20|571|DETERMINA N.282 DEL 20/11/2026 - SETTORE TECNICO INFRASTRUTTURE: AFFIDAMENTO INC": {
-    "stato": "fissato",
-    "quando": "2026-12-08T18:09:51.952Z",
-    "atto": {
-      "id": "BS|Ceto|2026-11-20|571|DETERMINA N.282 DEL 20/11/2026 - SETTORE TECNICO INFRASTRUTTURE: AFFIDAMENTO INC",
-      "comune": "Ceto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-11-20",
-      "tipo": "Determinazioni",
-      "numero": "571",
-      "oggetto": "DETERMINA N.282 DEL 20/11/2026 - SETTORE TECNICO INFRASTRUTTURE: AFFIDAMENTO INCARICO PER LA REDAZIONE DEL PFTE, PROGETTO ESECUTIVO, DIREZIONE E CONTABILITA' DEI LAVORI, ACCERTAMENTO DELLA REGOLARE ESECUZIONE E COORDINAMENTO PER LA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE RELATIVAMENTE AL PROGETTO DENOMINATO RIQUALIFICAZIONE DELLO SPAZIO FESTE DEL COMUNE DI CETO CON REALIZZAZIONE SALA POLIVALENTE, CAMPO DA CALCIO A 5 GIOCATORI E CAMPO DI PALLAVOLO.LOTTO 1: REALIZZAZIONE SALA POLIVALENTE (CUP: C25B25000400001 - CIG: BDDAD46D03).",
-      "parole": [
-        "affidamento",
-        "incarico",
-        "progetto",
-        "esecutivo",
-        "lavor",
-        "progett"
-      ],
-      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmsceto/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "allegati": [],
-      "zip": "",
-      "quando": "2026-11-21_1028",
-      "_trovato": "2026-11-21_1028"
-    }
   }
 }
