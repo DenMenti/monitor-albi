@@ -1,0 +1,14 @@
+{
+ "comune": "Caino",
+ "sigla": "BS",
+ "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/listaservizi.aspx?U=1&S=200",
+ "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+ "diagnosi": "il sito non risponde (timeout)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
+}
