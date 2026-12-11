@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-11_2110",
-  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 1 determine trovate in 52 comuni, 0 allegati. 43 albi da controllare a mano. 43 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-11_2110.xlsx",
+  "quando": "2026-12-11_2152",
+  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 43 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-11_2152.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3995,36 +3995,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Acquafredda",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
-      "dal": "2026-12-10",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-acquafredda.jpg"
-    },
-    {
-      "comune": "Adro",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-11",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-adro.jpg"
-    },
-    {
       "comune": "Barbariga",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4036,21 +4006,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Berzo Inferiore",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
-      "dal": "2026-12-10",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-berzo-inferiore.jpg"
-    },
-    {
       "comune": "Bovegno",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4060,21 +4015,6 @@
       "letti": 1,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Braone",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
-      "dal": "2026-12-10",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-braone.jpg"
     },
     {
       "comune": "Caino",
@@ -4110,6 +4050,110 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Ceto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsceto/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "dal": "2026-12-10",
+      "pagine": 2,
+      "letti": 18,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Provaglio Val Sabbia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboprovagliovs",
+      "dal": "2026-12-10",
+      "pagine": 2,
+      "letti": 22,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Roè Volciano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboroevolciano",
+      "dal": "2026-12-10",
+      "pagine": 2,
+      "letti": 40,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
+    },
+    {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-10",
+      "pagine": 2,
+      "letti": 35,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Acquafredda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
+      "dal": "2026-12-10",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-acquafredda.jpg"
+    },
+    {
+      "comune": "Adro",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
+      "dal": "2026-11-11",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-adro.jpg"
+    },
+    {
+      "comune": "Berzo Inferiore",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
+      "dal": "2026-12-10",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-berzo-inferiore.jpg"
+    },
+    {
+      "comune": "Braone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
+      "dal": "2026-12-10",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-braone.jpg"
+    },
+    {
       "comune": "Castenedolo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4138,17 +4182,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-cellatica.jpg"
-    },
-    {
-      "comune": "Ceto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsceto/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-10",
-      "pagine": 2,
-      "letti": 18,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cigole",
@@ -4372,7 +4405,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BS-magasa.jpg"
     },
     {
       "comune": "Marmentino",
@@ -4480,50 +4514,13 @@
       "screenshot": "BS-pontoglio.jpg"
     },
     {
-      "comune": "Provaglio Val Sabbia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboprovagliovs",
-      "dal": "2026-12-10",
-      "pagine": 2,
-      "letti": 22,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "Rezzato",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://bit.ly/alborezzato",
       "dal": "2026-12-10",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://rezzato.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24088",
-      "screenshot": "BS-rezzato.jpg"
-    },
-    {
-      "comune": "Roè Volciano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboroevolciano",
-      "dal": "2026-12-10",
-      "pagine": 2,
-      "letti": 40,
-      "trovati": 1,
-      "esito": "OK – 1 trovati"
-    },
-    {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-10",
-      "pagine": 2,
-      "letti": 35,
+      "pagine": 3,
+      "letti": 60,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
