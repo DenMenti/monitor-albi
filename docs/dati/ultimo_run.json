@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-11_2152",
-  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 43 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-11_2152.xlsx",
+  "quando": "2026-12-11_2231",
+  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-11_2231.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4094,6 +4094,17 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Rezzato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alborezzato",
+      "dal": "2026-12-10",
+      "pagine": 3,
+      "letti": 60,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Acquafredda",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4512,17 +4523,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-pontoglio.jpg"
-    },
-    {
-      "comune": "Rezzato",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alborezzato",
-      "dal": "2026-12-10",
-      "pagine": 3,
-      "letti": 60,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
     },
     {
       "comune": "San Zeno Naviglio",
