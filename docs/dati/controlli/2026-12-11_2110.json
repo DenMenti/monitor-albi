@@ -1,0 +1,25 @@
+{
+  "quando": "2026-12-11_2110",
+  "esito": "1 determine trovate in 52 comuni, 0 allegati. 43 albi da controllare a mano. 43 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-11_2110.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Roè Volciano|2026-12-10|2026/737|CIG BE2CAB1DE1. AFFIDAMENTO EX ART. 50 C. 1 LETT. B) DEL D.LGS. N. 36/2023 DI PR",
+      "comune": "Roè Volciano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-10",
+      "tipo": "DETERMINAZIONI / DETERMINAZIONE",
+      "numero": "2026/737",
+      "oggetto": "CIG BE2CAB1DE1. AFFIDAMENTO EX ART. 50 C. 1 LETT. B) DEL D.LGS. N. 36/2023 DI PROGETTAZIONE STRUTTURALE, DIREZIONE LAVORI E CRE RELATIVI ALLA REALIZZAZIONE DI \"PIASTRA POLIFUNZIONALE\" PRESSO IL CENTRO SPORTIVO COMUNALE. AFFIDAMENTO A FAVORE DELL'ARCH. ANGELO BONIZZARDI.",
+      "parole": [
+        "affidamento",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://roevolciano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1480460?p_p_state=pop_up",
+      "allegati": []
+    }
+  ]
+}
