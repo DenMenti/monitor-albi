@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-11_2347",
-  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-11_2347.xlsx",
+  "quando": "2026-12-12_0025",
+  "esito": "99 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano.",
+  "excel": "risultati/determine_2026-12-12_0025.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4124,7 +4124,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -4341,15 +4341,14 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gianico.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Irma",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://albo.studiok.it/irma/albo/index.php",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -4379,7 +4378,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://albo.apkappa.it/lograto/albo/index.php",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -4409,7 +4408,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -4424,7 +4423,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -4626,7 +4625,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-chies-d-alpago.jpg"
     },
     {
       "comune": "Fonzaso",
@@ -4670,8 +4670,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-lamon.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Ospitale di Cadore",
@@ -4715,15 +4714,14 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-tambre.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Val di Zoldo",
       "sigla": "BL",
       "provincia": "Belluno",
       "albo": "https://servizi.comune.valdizoldo.bl.it/ServiziOnLine/Istanze/landingIstanza?Id=22",
-      "dal": "2026-11-11",
+      "dal": "2026-11-12",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
