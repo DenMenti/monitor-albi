@@ -1,0 +1,14 @@
+{
+ "comune": "Roncadelle",
+ "sigla": "BS",
+ "albo": "http://roncadelle.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio-1",
+ "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+ "diagnosi": "il sito non risponde (timeout)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
+}
