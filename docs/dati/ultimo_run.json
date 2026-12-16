@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-16_1803",
-  "esito": "55 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 14 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-16_1803.xlsx",
+  "quando": "2026-12-16_1835",
+  "esito": "55 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 14 comuni, 0 allegati. 14 albi da controllare a mano.",
+  "excel": "risultati/determine_2026-12-16_1835.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3796,7 +3796,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-arsie.jpg"
     },
     {
       "comune": "Chies d'Alpago",
@@ -3825,8 +3826,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-fonzaso.jpg"
+      "diag_url": ""
     },
     {
       "comune": "La Valle Agordina",
