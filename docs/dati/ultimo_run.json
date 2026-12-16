@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-16_0548",
-  "esito": "147 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 4 determine trovate in 16 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-16_0548.xlsx",
+  "quando": "2026-12-16_0621",
+  "esito": "147 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano.",
+  "excel": "risultati/determine_2026-12-16_0621.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -5249,6 +5249,18 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Rezzato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alborezzato",
+      "dal": "2026-12-14",
+      "pagine": 3,
+      "letti": 60,
+      "trovati": 4,
+      "esito": "OK – 4 trovati",
+      "albo_lista": "https://rezzato.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24088"
+    },
+    {
       "comune": "Adro",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -5322,18 +5334,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-marmentino.jpg"
-    },
-    {
-      "comune": "Rezzato",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alborezzato",
-      "dal": "2026-12-14",
-      "pagine": 3,
-      "letti": 60,
-      "trovati": 4,
-      "esito": "OK – 4 trovati",
-      "albo_lista": "https://rezzato.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24088"
     },
     {
       "comune": "Alpago",
