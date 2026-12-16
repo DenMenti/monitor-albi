@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-16_0408",
-  "esito": "143 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 18 comuni, 0 allegati. 17 albi da controllare a mano. 17 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-16_0408.xlsx",
+  "quando": "2026-12-16_0441",
+  "esito": "143 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 17 comuni, 0 allegati. 16 albi da controllare a mano. 16 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-16_0441.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -5158,6 +5158,17 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Treviso Bresciano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albotrevisobs",
+      "dal": "2026-12-14",
+      "pagine": 1,
+      "letti": 3,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Adro",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -5238,14 +5249,10 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/albomuscoline",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://muscoline.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14185",
-      "screenshot": "BS-muscoline.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Rezzato",
@@ -5261,17 +5268,6 @@
       "diag_stato": 200,
       "diag_url": "https://rezzato.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24088",
       "screenshot": "BS-rezzato.jpg"
-    },
-    {
-      "comune": "Treviso Bresciano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albotrevisobs",
-      "dal": "2026-12-14",
-      "pagine": 1,
-      "letti": 3,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
@@ -5345,7 +5341,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-la-valle-agordina.jpg"
     },
     {
       "comune": "Lamon",
@@ -5389,8 +5386,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-ponte-nelle-alpi.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Tambre",
