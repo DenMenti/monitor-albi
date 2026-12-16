@@ -3,12 +3,12 @@
  "sigla": "BS",
  "albo": "https://www.comune.incudine.bs.it/Pages/Albo/",
  "motivo": "nessuna riga letta",
- "diagnosi": "il sito risponde con errore 500",
- "stato_http": 500,
+ "diagnosi": "il sito risponde con errore 503",
+ "stato_http": 503,
  "url": "https://www.comune.incudine.bs.it/Pages/Albo/",
- "titolo": "Comune di Incudine",
- "testo": "Vai al contenuto principale Comune di Incudine Regione Lombardia (apre in un'altra scheda). Accedi all'area personale Comune di Incudine Unione dei Comuni dell'Alta Valle Camonica Seguici su Cerca Amministrazione Novità Servizi Vivere Incudine Tutti gli argomenti... Si è verificato un errore durante l'esecuzione della richiesta. Quanto sono chiare le informazioni su questa pagina? Valuta da 1 a 5 stelle la pagina Valuta 5 stelle su 5 Valuta 4 stelle su 5 Valuta 3 stelle su 5 Valuta 2 stelle su 5 Valuta 1 stelle su 5 Comune di Incudine Unione dei Comuni dell'Alta Valle Camonica AMMINISTRAZIONE Organi di governo Aree amministrative Uffici Politici Personale amministrativo Documenti e dati NOVITÀ Notizie Avvisi SERVIZI Agricoltura e pesca Ambiente Anagrafe e stato civile Appalti pubblici Autorizzazioni Catasto e urbanistica Cultura e tempo libero Educazione e formazione Giustizia e sicurezza pubblica Imprese e commercio Mobilità e trasporti Salute, benessere e assistenza Tributi, finanze e contravvenzioni Turismo Vita lavorativa VIVERE INCUDINE Luoghi Eventi Amministrazione Trasparente Sezione istituita ai sensi del D.lgs. 33/2013. I dati personali pubblicati sono riutilizzabili solo alle condizioni previste dalla normativa vigente Albo pretorio Sezione dedicata alla consultazione degli atti amministrativi per i quali è previsto l'obbligo di pubblicità legale (Legge 69/2009) Trasparenza rifiuti Sezione dedicata alla consultazione dei documenti per i quali è previsto l'obbligo di trasparenza sul servizio rifiuti (Delibera Arera 444/2019) Whistleblowing Procedura per le segnalazioni di illeciti CONTATTI Via Sandro Pertini, 40 - 25040 - Incudine (BS) (apre in un'altra scheda). Telefono: 0364/71368 Fax: 0364/73003 P. IVA: 00592460984 Codice fiscale: 00963460175 info@comune.incudine.bs.it protocollo@pec.comune.incudine.bs.it Servizio Idrico Integrato Sezione dedicata ai contatti per la segnalazione di guasti, emergenze e problematiche tecnico-commerciali relative al servizio idrico. Rpd - Responsabile della protezione dei dati SEGUICI SU Note legali Privacy policy Dichiarazione di accessibilità (apre in un'altra scheda). Leggi le FAQ Segnalazione disservizio Prenotazione appuntamento Piano di miglioramento del sito Comune di Incudine - Via Sandro Pertini, 40 - 25040 - Incudine (BS) - P.IVA: 00592460984 - C.F.: 00963460175",
+ "titolo": "Manutenzione in corso",
+ "testo": "Manutenzione programmata dei sistemi in corso Stiamo effettuando dei test programmati per garantire la sicurezza, la protezione e la resilienza dei sistemi. Ci scusiamo per l'inconveniente e ti invitiamo a riprovare piÃ¹ tardi. Grazie per la pazienza.",
  "tabelle": 0,
- "link": 94,
+ "link": 0,
  "frame": []
 }
