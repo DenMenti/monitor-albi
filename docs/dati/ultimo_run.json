@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-17_1117",
-  "esito": "76 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-17_1117.xlsx",
+  "quando": "2026-12-17_1155",
+  "esito": "76 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-17_1155.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3713,14 +3713,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-acquafredda.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Adro",
@@ -3731,8 +3727,8 @@
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "esito": "Errore: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-adro.jpg"
@@ -3743,14 +3739,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-berzo-inferiore.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Braone",
@@ -3758,14 +3750,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-braone.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Castenedolo",
@@ -3773,14 +3761,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 6,
+      "letti": 48,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-castenedolo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cellatica",
@@ -3788,14 +3772,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cellatica.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cigole",
@@ -3803,14 +3783,10 @@
       "provincia": "Brescia",
       "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 17,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cigole.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cimbergo",
@@ -3818,14 +3794,10 @@
       "provincia": "Brescia",
       "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cimbergo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Collebeato",
@@ -3833,14 +3805,10 @@
       "provincia": "Brescia",
       "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 4,
+      "letti": 28,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-collebeato.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Comezzano-Cizzago",
@@ -3848,14 +3816,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-comezzano-cizzago.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Corte Franca",
@@ -3863,14 +3827,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-corte-franca.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Fiesse",
@@ -3878,14 +3838,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-fiesse.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Gardone Riviera",
@@ -3893,14 +3849,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 4,
+      "letti": 28,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gardone-riviera.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Gargnano",
@@ -3908,14 +3860,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gargnano.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Ghedi",
@@ -3923,14 +3871,10 @@
       "provincia": "Brescia",
       "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ghedi.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Gianico",
@@ -3938,14 +3882,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gianico.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Irma",
@@ -3968,14 +3908,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-iseo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Lograto",
@@ -3998,14 +3934,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 4,
+      "letti": 28,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lozio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Magasa",
@@ -4043,14 +3975,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 4,
+      "letti": 28,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ospitaletto.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Palazzolo sull'Oglio",
@@ -4058,14 +3986,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-palazzolo-sull-oglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Paratico",
@@ -4073,14 +3997,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paratico.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Paspardo",
@@ -4088,14 +4008,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 3,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paspardo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Passirano",
@@ -4103,14 +4019,10 @@
       "provincia": "Brescia",
       "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 49,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-passirano.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Pontoglio",
@@ -4118,14 +4030,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 30,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-pontoglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "San Zeno Naviglio",
@@ -4133,14 +4041,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 7,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-san-zeno-naviglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Tignale",
@@ -4148,14 +4052,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tignale.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Tremosine sul Garda",
@@ -4163,14 +4063,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tremosine-sul-garda.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Valvestino",
@@ -4178,14 +4074,10 @@
       "provincia": "Brescia",
       "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
       "dal": "2026-12-16",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 2,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-valvestino.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
