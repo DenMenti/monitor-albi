@@ -1,10 +1,95 @@
 {
-  "quando": "2026-12-16_1835",
-  "esito": "55 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 14 comuni, 0 allegati. 14 albi da controllare a mano.",
-  "excel": "risultati/determine_2026-12-16_1835.xlsx",
+  "quando": "2026-12-17_0914",
+  "esito": "76 determine trovate in 260 comuni, 0 allegati. 50 albi da controllare a mano. 44 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-17_0914.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
+    {
+      "id": "BL|Auronzo di Cadore|2026-12-17|2026/1234|DETERMINAZIONE MOTIVATA DI CONCLUSIONE NEGATIVA DELLA CONFERENZA DI SERVIZI DECI",
+      "comune": "Auronzo di Cadore",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-17",
+      "tipo": "DETERMINE / DETERMINA",
+      "numero": "2026/1234",
+      "oggetto": "DETERMINAZIONE MOTIVATA DI CONCLUSIONE NEGATIVA DELLA CONFERENZA DI SERVIZI DECISORIA, PER I PROVVEDIMENTI AUTORIZZATORI AL PROGETTO DI FATTIBILITÀ TECNICO ECONOMICA DEL COMPLETAMENTO DELLA RETE PRIMARIA CICLABILE E INTEGRAZIONE DI SISTEMI DI MOBILITÀ SOSTENIBILE RELATIVO AL TRATTO MISURINA-CARBONIN, CONVOCATA AI SENSI DELL’ART. 14, COMMA 2, DELLA L.241/1990",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://auronzo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1486328?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BL|Belluno|2026-12-17||Registrazione Albo n. 2755/2026 Oggetto: D.LGS. 09.04.2008 N. 81 E SS.MM. - SERV",
+      "comune": "Belluno",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Registrazione Albo n. 2755/2026 Oggetto: D.LGS. 09.04.2008 N. 81 E SS.MM. - SERVIZIO DI SICUREZZA SUI LUOGHI DI LAVORO: INCARICO DI RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE (RSPP) PER IL QUINQUENNIO DAL 1 GENNAIO 2027 AL 31 DICEMBRE 2031 Documento in Pubblicazione dal 17/12/2026 al 01/01/2027 Atto di Riferimento: REGISTRO DELLE DETERMINE 1123/2026 Data Esecutivita': 16/12/2026 Tipo pubblicazione: DETERMINA Settore Proponente: SICUREZZA SUL LAVORO E GESTIONE DEL VOLONTARIATO Visualizza dettaglio",
+      "parole": [
+        "incarico",
+        "lavor"
+      ],
+      "link": "https://alboonline.comune.belluno.it/AlboOnline/dettaglioAlbo/13420051",
+      "allegati": []
+    },
+    {
+      "id": "BL|Belluno|2026-12-17||Registrazione Albo n. 2747/2026 Oggetto: DIGITALIZZAZIONE, CLASSIFICAZIONE DEL R",
+      "comune": "Belluno",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Registrazione Albo n. 2747/2026 Oggetto: DIGITALIZZAZIONE, CLASSIFICAZIONE DEL RISCHIO, VALUTAZIONE DELLA SICUREZZA E MONITORAGGIO DEI PONTI ESISTENTI SECONDO LE LINEE GUIDA PONTI E VIADOTTI EX D.M. 204/2022 - CIG N. B6747C39BB: ESTENSIONE INCARICO ALLA DITTA TECNOINDGINI SRL. PER AFFIDAMENTO ULTERIORI PRESTAZIONI E ASSUNZIONE NUOVI IMPEGNI DI SPESA SU ANNUALITA' 2026 E 2027 Documento in Pubblicazione dal 17/12/2026 al 01/01/2027 Atto di Riferimento: REGISTRO DELLE DETERMINE 1131/2026 Data Esecutivita': 16/12/2026 Tipo pubblicazione: DETERMINA Settore Proponente: MANUTENZIONE STRADE E VERDE PUBBLICO Visualizza dettaglio",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "strad",
+        "manutenzione"
+      ],
+      "link": "https://alboonline.comune.belluno.it/AlboOnline/dettaglioAlbo/13420026",
+      "allegati": []
+    },
+    {
+      "id": "BL|Belluno|2026-12-17||Registrazione Albo n. 2745/2026 Oggetto: INTERVENTO DI SANIFICAZIONE E SISTEMAZI",
+      "comune": "Belluno",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Registrazione Albo n. 2745/2026 Oggetto: INTERVENTO DI SANIFICAZIONE E SISTEMAZIONE, PRESSO LA NUOVA SEDE, DEGLI ARREDI DELLA EX SCUOLA \"ROMOLO DAL MAS\" - APPROVAZIONE OFFERTA - AFFIDAMENTO DITTA LA PULISPLENDOR S.A.S. - C.I.G: BE4A3CEACB Documento in Pubblicazione dal 17/12/2026 al 01/01/2027 Atto di Riferimento: REGISTRO DELLE DETERMINE 1133/2026 Data Esecutivita': 16/12/2026 Tipo pubblicazione: DETERMINA Settore Proponente: MANUTENZIONE FABBRICATI E IMPIANTI Visualizza dettaglio",
+      "parole": [
+        "affidamento",
+        "intervento",
+        "manutenzione"
+      ],
+      "link": "https://alboonline.comune.belluno.it/AlboOnline/dettaglioAlbo/13420021",
+      "allegati": []
+    },
+    {
+      "id": "BL|Belluno|2026-12-17||Registrazione Albo n. 2744/2026 Oggetto: FORNITURA ALIMENTATORI E ARMATURE STRAD",
+      "comune": "Belluno",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Registrazione Albo n. 2744/2026 Oggetto: FORNITURA ALIMENTATORI E ARMATURE STRADALI PER RIPRISTINI DEI DANNEGGIAMENTI DA SOVRATENSIONI - APPROVAZIONE OFFERTA E AFFIDAMENTO ALLA DITTA EDISON NEXT GOVERNMENT SRL - CIG:BE25A21A2B Documento in Pubblicazione dal 17/12/2026 al 01/01/2027 Atto di Riferimento: REGISTRO DELLE DETERMINE 1134/2026 Data Esecutivita': 16/12/2026 Tipo pubblicazione: DETERMINA Settore Proponente: MANUTENZIONE FABBRICATI E IMPIANTI Visualizza dettaglio",
+      "parole": [
+        "affidamento",
+        "strad",
+        "manutenzione",
+        "ripristin"
+      ],
+      "link": "https://alboonline.comune.belluno.it/AlboOnline/dettaglioAlbo/13420013",
+      "allegati": []
+    },
     {
       "id": "BL|Calalzo di Cadore|2026-12-16|2026/559|CONFERENZA DI SERVIZI DECISORIA SEMPLIFICATA E ASINCRONA AI SENSI DEGLI ART. 14 ",
       "comune": "Calalzo di Cadore",
@@ -19,6 +104,22 @@
         "progett"
       ],
       "link": "https://calalzo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1485816?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BL|Limana|2026-12-16|2026/1035|ADESIONE AL PROGETTO “UNICO PER L’IMPRESA” DEL CENTRO STUDI DELLA MARCA TREVIGIA",
+      "comune": "Limana",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-16",
+      "tipo": "DETERMINAZIONI / DETERMINAZIONE",
+      "numero": "2026/1035",
+      "oggetto": "ADESIONE AL PROGETTO “UNICO PER L’IMPRESA” DEL CENTRO STUDI DELLA MARCA TREVIGIANA – ANNO 2027.",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://limana.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3264159?p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -54,18 +155,19 @@
       "allegati": []
     },
     {
-      "id": "BS|Bagnolo Mella|2026-12-15||PUBBLICAZIONE N. 1397 GRASSO LORENZO - DETERMINA SEMPLIFICATA A CONTRARRE DI AFF",
+      "id": "BS|Bagnolo Mella|2026-12-16||PUBBLICAZIONE N. 1424 MORO DI MORO FRANCESCO & C. SNC - DETERMINA SEMPLIFICATA A",
       "comune": "Bagnolo Mella",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "tipo": "",
       "numero": "",
-      "oggetto": "PUBBLICAZIONE N. 1397 GRASSO LORENZO - DETERMINA SEMPLIFICATA A CONTRARRE DI AFFIDAMENTO DIRETTO PER IL LAVORO DI TINTEGGIATURA E RIPRISTINO DELLE SUPERFICI MURARIE Mittente: COMUNE DI BAGNOLO MELLA Tipo: DETERMINAZIONI SETTORE TECNICO Atto n. 207 del 14-12-2026 Registro generale n. 850 del 14-12-2026 Pubblicazione dal 15-12-2026 al 30-12-2026",
+      "oggetto": "PUBBLICAZIONE N. 1424 MORO DI MORO FRANCESCO & C. SNC - DETERMINA SEMPLIFICATA A CONTRARRE DI AFFIDAMENTO DIRETTO PER IL LAVORO DI MANUTENZIONE STRAORDINARIA STRADALE IN VIA PEDROCCA E ROTONDA INCROCIO SS45BIS E VIA PADRE OTTORINO MARCOLINI Mittente: COMUNE DI BAGNOLO MELLA Tipo: DETERMINAZIONI SETTORE TECNICO Atto n. 211 del 16-12-2026 Registro generale n. 860 del 16-12-2026 Pubblicazione dal 16-12-2026 al 31-12-2026",
       "parole": [
         "affidamento",
-        "lavor",
-        "ripristin"
+        "strad",
+        "manutenzione",
+        "lavor"
       ],
       "link": "https://www.comune.bagnolomella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg701&freeze=1&P=",
       "allegati": []
@@ -104,6 +206,22 @@
       "allegati": []
     },
     {
+      "id": "BS|Borno|2026-12-16|2026/744|SERVIZIO DI MANUTENZIONE ORDINARIA DEGLI IMPIANTI FOTOVOLTAICI INSTALLATI SUGLI ",
+      "comune": "Borno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "DETERMINAZIONI / DETERMINAZIONE",
+      "numero": "2026/744",
+      "oggetto": "SERVIZIO DI MANUTENZIONE ORDINARIA DEGLI IMPIANTI FOTOVOLTAICI INSTALLATI SUGLI EDIFICI COMUNALI – QUINQUENNIO 2027-2031 – AFFIDAMENTO DIRETTO ALLA DITTA CANOBBIO GROUP S.R.L. – CIG: BE370A50CD",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://borno.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2131395?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
       "id": "BS|Borno|2026-12-16|2026/741|AGGIUDICAZIONE ACCORDO QUADRO CON UNICO OPERATORE DEL SERVIZIO DI MANUTENZIONE E",
       "comune": "Borno",
       "sigla": "BS",
@@ -139,119 +257,38 @@
       "allegati": []
     },
     {
-      "id": "BS|Brescia|2026-12-15|2026/9319|PROGETTO “LONGOBARDS IN ITALY – HERITAGE FOR ALL. CYCLING THROUGH ART AND HISTOR",
+      "id": "BS|Brescia|2026-12-16|2026/9384|INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLA COPERTURA DELL’EDIFICIO ADIBITO A",
       "comune": "Brescia",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9319",
-      "oggetto": "PROGETTO “LONGOBARDS IN ITALY – HERITAGE FOR ALL. CYCLING THROUGH ART AND HISTORY” CUP: C37H22002330005 - AVVISO PUBBLICO MINISTERO DEL TURISMO 4.3.2022 E S.M.I.: IMPEGNI DI SPESA PER TRASFERIMENTI AI COMUNI DI BENEVENTO, CAMPELLO SUL CLITUNNO, MONTE S. ANGELO, SPOLETO E A FONDAZIONE BRESCIA MUSEI DELLA QUOTA DI CONTRIBUTO PREVISTA DAL BUDGET DI PROGETTO",
+      "numero": "2026/9384",
+      "oggetto": "INTERVENTO DI MANUTENZIONE STRAORDINARIA DELLA COPERTURA DELL’EDIFICIO ADIBITO A DEPOSITO SITUATO IN VIA ROSE N. 12, BRESCIA - CUP C82H25000710004 – CIG BE347C55A1. PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 COMMA 1, LETTERA C) DEL D.LGS. N. 36/2023 E SS.MM.II.",
       "parole": [
-        "progetto",
-        "progett"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2863097",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9317|BO 321/2026 - AFFIDAMENTO DIRETTO DEL SERVIZIO DI SUPPORTO TECNICO-SPECIALISTICO",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9317",
-      "oggetto": "BO 321/2026 - AFFIDAMENTO DIRETTO DEL SERVIZIO DI SUPPORTO TECNICO-SPECIALISTICO AL PROGETTO URBANISTICO DI SVILUPPO DEL COMPARTO PEEP SAN POLINO - ANALISI DELLE COMPONENTI AMBIENTALI, NATURALISTICHE E PAESAGGISTICHE - CIG BE1CBF6811 – G13233 - ALL’OPERATORE ECONOMICO SIGNORINI GLORIA",
-      "parole": [
-        "affidamento",
-        "progetto",
-        "progett"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2863093",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9316|BO N. 93/2026 - AFFIDAMENTO DIRETTO SERVIZIO DI AGGIORNAMENTO, ASSISTENZA E MANU",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9316",
-      "oggetto": "BO N. 93/2026 - AFFIDAMENTO DIRETTO SERVIZIO DI AGGIORNAMENTO, ASSISTENZA E MANUTENZIONE DEL SOFTWARE “TEAMSYSTEM CONSTRUCTION CPM” PER IL PERIODO DAL 01/01/2027 AL 31/12/2027 - CIG BE1C5BE64F - ALL’OPERATORE ECONOMICO TEAMSYSTEM S.P.A.",
-      "parole": [
-        "affidamento",
-        "manutenzione"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2862791",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9313|ADESIONE AL CONTRATTO QUADRO CONSIP SGM2 - ID 2648, LOTTO 2, AVENTE AD OGGETTO I",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9313",
-      "oggetto": "ADESIONE AL CONTRATTO QUADRO CONSIP SGM2 - ID 2648, LOTTO 2, AVENTE AD OGGETTO I SERVIZI DI GESTIONE E MANUTENZIONE DI SISTEMI IP E POSTAZIONI DI LAVORO PER LE PUBBLICHE AMMINISTRAZIONI, CIG MASTER A03C884F5E, PER LO SVOLGIMENTO DEI SERVIZI DI MANUTENZIONE LEGATI ALLA REALIZZAZIONE DEL PROGETTO DI GESTIONE DEL SISTEMA UNIFICATO DI COMUNICAZIONE DEL COMUNE DI BRESCIA PER IL PERIODO 2027 – 2029",
-      "parole": [
-        "progetto",
+        "procedura negoziata",
+        "intervento",
         "manutenzione",
+        "edificio"
+      ],
+      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2866190",
+      "allegati": []
+    },
+    {
+      "id": "BS|Brescia|2026-12-16|2026/9376|CO-PROGETTAZIONE “FAR CENTRO - FAMIGLIE E RIFUGIATI AL CENTRO” – PROG-352 CUP C8",
+      "comune": "Brescia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
+      "numero": "2026/9376",
+      "oggetto": "CO-PROGETTAZIONE “FAR CENTRO - FAMIGLIE E RIFUGIATI AL CENTRO” – PROG-352 CUP C81H25001580006 CIG B8934FADD4 - A VALERE SULL’AVVISO PUBBLICO FONDO FAMI 2021/27- CLUSTER III OBIETTIVO SPECIFICO 1. ASILO – MISURA DI ATTUAZIONE 1.B) – AMBITO DI APPLICAZIONE 1.D) – INTERVENTO F) “PROMOZIONE DELL’AUTONOMIA SOCIALE ED ECONOMICA DEI RIFUGIATI”. INTEGRAZIONE DELLA COPROGETTAZIONE MEDIANTE FINANZIAMENTO “ABITARE L’INCLUSIONE” CUP C89G25001420001 RICONOSCIUTO DAL MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI – FONDO NAZIONALE POLITICHE MIGRATORIE",
+      "parole": [
+        "intervento",
         "lavor",
         "progett"
       ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2862677",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9308|AFFIDAMENTO DIRETTO DEL SERVIZIO DI ARCHITETTURA ED INGEGNERIA PER ATTIVITÀ DI C",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9308",
-      "oggetto": "AFFIDAMENTO DIRETTO DEL SERVIZIO DI ARCHITETTURA ED INGEGNERIA PER ATTIVITÀ DI COLLAUDO STATICO DELLE STRUTTURE NELL'AMBITO DELLE OPERE DI ADEGUAMENTO SISMICO E NORMATIVO, RIQUALIFICAZIONE IMPIANTISTICA E FUNZIONALE ED EFFICIENTAMENTO ENERGETICO DELLA SCUOLA UNGARETTI IN VIALE PIAVE N.44 A BRESCIA – CIG BE143A4953 - CUP C83C24000340004 AFFIDAMENTO ALL’OPERATORE ECONOMICO MSC ASSOCIATI S.R.L.",
-      "parole": [
-        "affidamento",
-        "impiantistica"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2862277",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9306|MANUTENZIONE STRAORDINARIA PER IL RECUPERO DI ALLOGGI SFITTI NEL COMPLESSO EDILI",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9306",
-      "oggetto": "MANUTENZIONE STRAORDINARIA PER IL RECUPERO DI ALLOGGI SFITTI NEL COMPLESSO EDILIZIO DI RESIDENZA PUBBLICA DI VIA SANT'ORSOLA N. 168 - BRESCIA - CUP C82D25000310004 CIG BDD1753F0E CODICE GARA G13101 PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 COMMA 1, LETTERA C) DEL D.LGS. N. 36/2023 E SS.MM.II.",
-      "parole": [
-        "gara",
-        "procedura negoziata",
-        "manutenzione"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2862273",
-      "allegati": []
-    },
-    {
-      "id": "BS|Brescia|2026-12-15|2026/9301|OPERE DI “REALIZZAZIONE DI BAGNI PUBBLICI NEL CENTRO STORICO – STRALCIO 1 - OPER",
-      "comune": "Brescia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
-      "numero": "2026/9301",
-      "oggetto": "OPERE DI “REALIZZAZIONE DI BAGNI PUBBLICI NEL CENTRO STORICO – STRALCIO 1 - OPERE DI MANUTENZIONE STRAORDINARIA PER L’INSERIMENTO DI UN NUOVO BLOCCO BAGNI PUBBLICI ALL’INTERNO DEL PIANO TERRA DI CONTRADA DEL CARMINE 11C” CUP C87B25000270004 – CIG BE0B8C608C. PROCEDURA NEGOZIATA AI SENSI DELL’ART. 50 COMMA 1, LETTERA C) DEL D.LGS. N. 36/2023 E SS.MM.II.",
-      "parole": [
-        "procedura negoziata",
-        "manutenzione"
-      ],
-      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2862263",
+      "link": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/-/papca/display/2865890",
       "allegati": []
     },
     {
@@ -288,7 +325,7 @@
         "aggiudicazione",
         "lavor"
       ],
-      "link": "https://carpenedolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878132?p_auth=JX9ZkJR8",
+      "link": "https://carpenedolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878132?p_auth=zry1nYrF",
       "allegati": []
     },
     {
@@ -326,14 +363,14 @@
       "allegati": []
     },
     {
-      "id": "BS|Cazzago San Martino|2026-12-15||Ente Mittente COMUNE DI CAZZAGO SAN MARTINO Tipologia Atto Catalogo Documenti/DE",
+      "id": "BS|Cazzago San Martino|2026-12-16||Ente Mittente COMUNE DI CAZZAGO SAN MARTINO Tipologia Atto Catalogo Documenti/DE",
       "comune": "Cazzago San Martino",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "tipo": "",
       "numero": "",
-      "oggetto": "Ente Mittente COMUNE DI CAZZAGO SAN MARTINO Tipologia Atto Catalogo Documenti/DETERMINAZIONI AFFIDAMENTO SERVIZIO DI MANUTENZIONE DEI VEICOLI COMUNALI – MECCANICO ED ELETTRAUTO – ANNO 2027. CIG. BE347CCB66 (DETERMINA/2026/664/14-12-2026) in pubblicazione dal 15-12-2026 al 30-12-2026 (reg. 1307/2026)",
+      "oggetto": "Ente Mittente COMUNE DI CAZZAGO SAN MARTINO Tipologia Atto Catalogo Documenti/DETERMINAZIONI AFFIDAMENTO SERVIZIO DI MANUTENZIONE OPERE DA MARMISTA ANNO 2027 – CIG BE454AFFD5 (DETERMINA/2026/676/15-12-2026) in pubblicazione dal 16-12-2026 al 31-12-2026 (reg. 1337/2026)",
       "parole": [
         "affidamento",
         "manutenzione"
@@ -422,14 +459,130 @@
       "allegati": []
     },
     {
-      "id": "BS|Darfo Boario Terme|2026-12-15|811|CIG BE3A01130B - AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. A), ",
+      "id": "BS|Coccaglio|2026-12-16|2026/1246|AFFIDAMENTO DEL SERVIZIO DI TAGLIANDO DI MANUTENZIONE AUTOCARRO MAN TARGATO GJ79",
+      "comune": "Coccaglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/1246",
+      "oggetto": "AFFIDAMENTO DEL SERVIZIO DI TAGLIANDO DI MANUTENZIONE AUTOCARRO MAN TARGATO GJ792GM IN DOTAZIONE AL GRUPPO COMUNALE DI PROTEZIONE CIVILE. CIG:BE2FD1EABA.",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://coccaglio.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4879276?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Cologne|2026-12-16|2026/1056|EROGAZIONE CONTRIBUTO ECONOMICO STRAORDINARIO ALL'ASSOCIAZIONE ABC BAMBINI CRI D",
+      "comune": "Cologne",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "ATTI / DETERMINAZIONE",
+      "numero": "2026/1056",
+      "oggetto": "EROGAZIONE CONTRIBUTO ECONOMICO STRAORDINARIO ALL'ASSOCIAZIONE ABC BAMBINI CRI DU CHAT ONLUS PER PROGETTO “LUIGI MAYER EDUCAZIONE E TERAPIA” 2026-2027",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://cologne.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/10724205?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corzano|2026-12-16|396|DETERMINA N.230 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: LAVORI EDILI PER LA",
+      "comune": "Corzano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "Determinazioni",
+      "numero": "396",
+      "oggetto": "DETERMINA N.230 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: LAVORI EDILI PER LA MANUTENZIONE STRAORDINARIA DEL TERRITORIO COMUNALE - DE-TERMINA A CONTRARRE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. A) DEL DLGS N.36/2023. CIG: BE12ED5D57.",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscorzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corzano|2026-12-16|395|DETERMINA N.229 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: LAVORI DI MANUTENZI",
+      "comune": "Corzano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "Determinazioni",
+      "numero": "395",
+      "oggetto": "DETERMINA N.229 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: LAVORI DI MANUTENZIONE IMPIANTO IDRAULICO DEGLI IMMOBILI COMUNALI INTEGRAZIONE IMPEGNO - DETERMINA A CONTRARRE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. A) DEL DLGS N.36/2023. CIG: BE12F9B0C0",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscorzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corzano|2026-12-16|393|DETERMINA N.227 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: AFFIDAMENTO FORNITU",
+      "comune": "Corzano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "Determinazioni",
+      "numero": "393",
+      "oggetto": "DETERMINA N.227 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: AFFIDAMENTO FORNITURA SEGNALETICA STRADALE. DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL DLGS N.36/2023. CIG: BE411E956E",
+      "parole": [
+        "affidamento",
+        "strad"
+      ],
+      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscorzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corzano|2026-12-16|387|DETERMINA N.223 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: AFFIDAMENTO DIRETTO",
+      "comune": "Corzano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "Determinazioni",
+      "numero": "387",
+      "oggetto": "DETERMINA N.223 DEL 16/12/2026 - AREA ECONOMICO FINANZIARIA: AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023, PER I LAVORI DI TRASLOCO MOBILIO PRESSO NUOVA SEDE MUNICIPALE. CIG: BE2C3B5A61.",
+      "parole": [
+        "affidamento",
+        "lavor"
+      ],
+      "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmscorzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "allegati": []
+    },
+    {
+      "id": "BS|Darfo Boario Terme|2026-12-16|825|DETERMINAZIONE A CONTRARRE PER L’AFFIDAMENTO DEL SERVIZIO DI PULIZIA, SANIFICAZI",
       "comune": "Darfo Boario Terme",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "tipo": "DETERMINAZIONE",
-      "numero": "811",
-      "oggetto": "CIG BE3A01130B - AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. A), DEL D.LGS. 36/2023, DEI LAVORI DI ADEGUAMENTO DEGLI IMPIANTI ELETTRICI A SERVIZIO DELLA CENTRALE TERMICA DELLA SCUOLA PRIMARIA DI VIA GHISLANDI",
+      "numero": "825",
+      "oggetto": "DETERMINAZIONE A CONTRARRE PER L’AFFIDAMENTO DEL SERVIZIO DI PULIZIA, SANIFICAZIONE E FORNITURA DI MATERIALE IGIENICO-SANITARIO PRESSO GLI IMMOBILI COMUNALI PER LA DURATA DI 5 ANNI (60 MESI), CON OPZIONE DI PROROGA FINO A 9 MESI, MEDIANTE PROCEDURA APERTA SOPRA SOGLIA COMUNITARIA RISERVATA AI SENSI DELL’ART. 61 DEL D.LGS.N.36/2023 APPROVAZIONE PROGETTO DI SERVIZIO, QUADRO ECONOMICO E ATTI DI GARA.",
+      "parole": [
+        "affidamento",
+        "gara",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.comune.darfoboarioterme.bs.it/it/page/albo-pretorio?albo-target-code=AP",
+      "allegati": []
+    },
+    {
+      "id": "BS|Darfo Boario Terme|2026-12-16|821|AFFIDAMENTO DIRETTO LAVORI ELETTRICI DI COLLEGAMENTO UTENZE PRESSO LOCALI “JOB C",
+      "comune": "Darfo Boario Terme",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "DETERMINAZIONE",
+      "numero": "821",
+      "oggetto": "AFFIDAMENTO DIRETTO LAVORI ELETTRICI DI COLLEGAMENTO UTENZE PRESSO LOCALI “JOB CAFFE’” CIG BE4CF750B5",
       "parole": [
         "affidamento",
         "lavor"
@@ -438,16 +591,36 @@
       "allegati": []
     },
     {
-      "id": "BS|Darfo Boario Terme|2026-12-15|815|CONCLUSIONE DELLA CONFERENZA DEI SERVIZI DECISORIAAI SENSI DELL’ART. 14 L.241/90",
+      "id": "BS|Darfo Boario Terme|2026-12-16|818|AFFIDAMENTO DIRETTO DELLA FORNITURA E POSA IN OPERA DI SERRAMENTI IN LEGNO PER R",
       "comune": "Darfo Boario Terme",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "tipo": "DETERMINAZIONE",
-      "numero": "815",
-      "oggetto": "CONCLUSIONE DELLA CONFERENZA DEI SERVIZI DECISORIAAI SENSI DELL’ART. 14 L.241/90 - INTERRAMENTO RETI TECNOLOGICHE -URBANIZZAZIONE PRIMARIA LAVORI DI ESTENSIONE RETE FOGNARIA E LINEA ELETTRICA INTERRATA A COMPLETAMENTO DELL’INTERVENTO TRATTO DI VIA LAGO MORO – DARFO BOARIO TERME -ANGOLO TERME.",
+      "numero": "818",
+      "oggetto": "AFFIDAMENTO DIRETTO DELLA FORNITURA E POSA IN OPERA DI SERRAMENTI IN LEGNO PER REALIZZAZIONE NUOVO INGRESSO BIBLIOTECA COMUNALE PRESSO EDIFICIO COMUNALE “EX CONVENTO” IN VIA QUARTERONI – CIG BE4F66C854",
       "parole": [
+        "affidamento",
+        "edificio",
+        "lavor"
+      ],
+      "link": "https://www.comune.darfoboarioterme.bs.it/it/page/albo-pretorio?albo-target-code=AP",
+      "allegati": []
+    },
+    {
+      "id": "BS|Darfo Boario Terme|2026-12-16|817|AFFIDAMENTO DIRETTO INTERVENTO DI MANUTENZIONE ORDINARIA SU PORZIONE DI COPERTUR",
+      "comune": "Darfo Boario Terme",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "DETERMINAZIONE",
+      "numero": "817",
+      "oggetto": "AFFIDAMENTO DIRETTO INTERVENTO DI MANUTENZIONE ORDINARIA SU PORZIONE DI COPERTURA EDIFICIO COMUNALE “EX CONVENTO” CIG BE4FAB8415",
+      "parole": [
+        "affidamento",
         "intervento",
+        "manutenzione",
+        "edificio",
         "lavor"
       ],
       "link": "https://www.comune.darfoboarioterme.bs.it/it/page/albo-pretorio?albo-target-code=AP",
@@ -560,6 +733,121 @@
       "allegati": []
     },
     {
+      "id": "BS|Malonno|2026-12-15||EMERGENZA VAL RABBIA ED ESONDAZIONE FIUME OGLIO - ACCERTAMENTO DEL CONTRIBUITO C",
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "EMERGENZA VAL RABBIA ED ESONDAZIONE FIUME OGLIO - ACCERTAMENTO DEL CONTRIBUITO CONCESSO DA “ASSOCIAZIONE COMUNI BRESCIANI” (ACB) ED AFFIDAMENTO, EX ART. 50, COMMA 1 LETT B), DEL D.LGS N.36/2023, DELLA FORNITURA DI MATERIALI ED ATTREZZATURE PER GARANZIA DELLA SICUREZZA E RIPRISTINO DELLA VIABILITÀ ALTERNATIVA. CIG BDDF57A281. Determinazioni dirigenziali EMITTENTE: Ufficio LL.PP./Edil.Privata/Urbanistica NUMERO ATTO/DOCUMENTO: n.290/26 DET ST / 2026 del 10/12/2026 NUMERO DI PUBBLICAZIONE: 556 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "gara",
+        "ripristin"
+      ],
+      "link": "https://www.comune.malonno.bs.it/Pages/Albo/?Id=448141&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Malonno|2026-12-15||LAVORI DI «SISTEMAZIONE VERSANTE IN FRANA A MONTE DELL’ABITATO DI LAVA E DELLA L",
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "LAVORI DI «SISTEMAZIONE VERSANTE IN FRANA A MONTE DELL’ABITATO DI LAVA E DELLA LINEA FERROVIARIA IN COMUNE DI MALONNO» – CUP D88H24002220002 – DETERMINA A CONTRARRE EX ART. 17 DEL D.LGS. 36/2023 PER L’AFFIDAMENTO DEI LAVORI E DELEGA DELLA PROCEDURA DI GARA ALLA CENTRALE UNICA DI COMMITTENZA DELLA COMUNITÀ MONTANA DI VALLE CAMONICA. Determinazioni dirigenziali EMITTENTE: Ufficio LL.PP./Edil.Privata/Urbanistica NUMERO ATTO/DOCUMENTO: n.288/26 DET ST / 2026 del 10/12/2026 NUMERO DI PUBBLICAZIONE: 555 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "gara",
+        "lavor"
+      ],
+      "link": "https://www.comune.malonno.bs.it/Pages/Albo/?Id=448140&pg=1",
+      "allegati": []
+    },
+    {
+      "id": "BS|Malonno|2026-12-17||FORNITURA DI BENI E PRESTAZIONI DI SERVIZIO A CARATTERE CONTINUATIVO PER IL FUNZ",
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "FORNITURA DI BENI E PRESTAZIONI DI SERVIZIO A CARATTERE CONTINUATIVO PER IL FUNZIONAMENTO E LA MANUTENZIONE ORDINARIA UFFICI ED ATTREZZATURE RELATIVI ALLE ATTIVITA' IN CAPO ALL'AREA SERVIZI AMMINISTRATIVI. DETERMINAZIONE A CONTRATTARE (D.LGS. 267/2000 ART.192 E D.LGS 36/2023 ART. 17 COMMA 2). INDIZIONE DI AFFIDAMENTO DIRETTO. IMPORTI FINO AD EURO 140.000,00 AI SENSI DELL’ART. 50 DEL D.LGS.36 DEL 31.03.2023. ANNO 2027 E PLURIENNALI. Determinazioni dirigenziali EMITTENTE: Ufficio Ragioneria NUMERO ATTO/DOCUMENTO: n.274/S.A. / 2026 del 30/11/2026 NUMERO DI PUBBLICAZIONE: 564 PERIODO DI PUBBLICAZIONE: dal 17/12/2026 al 01/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://www.comune.malonno.bs.it/Pages/Albo/?Id=448164&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Malonno|2026-12-17||CIG BDB9A0449F – AFFIDAMENTO DIRETTO SERVIZIO DI MANUTENZIONE ATTREZZATURE E IMP",
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "CIG BDB9A0449F – AFFIDAMENTO DIRETTO SERVIZIO DI MANUTENZIONE ATTREZZATURE E IMPIANTI ANTINCENDIO ANNO 2027. PREAN S.r.l. – SAN PAOLO D’ARGON (BG). Determinazioni dirigenziali EMITTENTE: Ufficio LL.PP./Edil.Privata/Urbanistica NUMERO ATTO/DOCUMENTO: n.240/26 DET ST / 2026 del 10/11/2026 NUMERO DI PUBBLICAZIONE: 563 PERIODO DI PUBBLICAZIONE: dal 17/12/2026 al 01/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://www.comune.malonno.bs.it/Pages/Albo/?Id=448163&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Malonno|2026-12-17||FORNITURA DI BENI E PRESTAZIONI DI SERVIZIO A CARATTERE CONTINUATIVO PER IL FUNZ",
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "FORNITURA DI BENI E PRESTAZIONI DI SERVIZIO A CARATTERE CONTINUATIVO PER IL FUNZIONAMENTO E LA MANUTENZIONE ORDINARIA UFFICI ED ATTREZZATURE RELATIVI ALLE ATTIVITA' IN CAPO ALL'AREA SERVIZI AMMINISTRATIVI. DETERMINAZIONE A CONTRATTARE (D.LGS. 267/2000 ART.192 E D.LGS 36/2023 ART. 17 COMMA 2). INDIZIONE DI AFFIDAMENTO DIRETTO. IMPORTI FINO AD EURO 140.000,00 AI SENSI DELL’ART. 50 DEL D.LGS.36 DEL 31.03.2023. ANNO 2027 E PLURIENNALI. Determinazioni dirigenziali EMITTENTE: Ufficio Segreteria/Personale/Ammin.vo NUMERO ATTO/DOCUMENTO: n.274/S.A. / 2026 del 30/11/2026 NUMERO DI PUBBLICAZIONE: 562 PERIODO DI PUBBLICAZIONE: dal 17/12/2026 al 01/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://www.comune.malonno.bs.it/Pages/Albo/?Id=448162&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Mazzano|2026-12-17|2026/1429|CIG: BE456AD4B6 - DETERMINAZIONE A CONTRATTARE PER AFFIDAMENTO DIRETTO, AI SENSI",
+      "comune": "Mazzano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINE",
+      "numero": "2026/1429",
+      "oggetto": "CIG: BE456AD4B6 - DETERMINAZIONE A CONTRATTARE PER AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. B) DEL D.LGS 31.03.2023, N. 36, DELL'APPALTO DEL SERVIZIO DI MANUTENZIONE E ASSISTENZA DELL’APPLICATIVO PER LA GESTIONE DEI SERVIZI CIMITERIALI “CRUX 10” PER IL TRIENNO 2027-2029 (AFFIDAMENTO DI IMPORTO INFERIORE A 5000,00 EURO).",
+      "parole": [
+        "affidamento",
+        "appalto",
+        "manutenzione"
+      ],
+      "link": "https://mazzano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/10725317",
+      "allegati": []
+    },
+    {
+      "id": "BS|Orzinuovi|2026-12-16|2026/1598|\"BANDO A FAVORE DEI DISTRETTI DEL COMMERCIO 2026\" (CODICE CAR 35710) – DISTRETTO",
+      "comune": "Orzinuovi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINA",
+      "numero": "2026/1598",
+      "oggetto": "\"BANDO A FAVORE DEI DISTRETTI DEL COMMERCIO 2026\" (CODICE CAR 35710) – DISTRETTO DEL COMMERCIO DID \"OGLIO NORD\" (ID DOMANDA 8112784). ACCERTAMENTO DEL CONTRIBUTO REGIONALE DI PARTE CORRENTE CONCESSO CON D.D.U.O. N. 16024 DEL 23/11/2026 (PROGETTO DI ECCELLENZA) E CONTESTUALE IMPEGNO DELLA QUOTA DI TRASFERIMENTO SPETTANTE AI COMUNI PARTNER ADERENTI CUP: E55C26000530006.",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://orzinuovi.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio/-/papca/display/8585802",
+      "allegati": []
+    },
+    {
       "id": "BS|Orzinuovi|2026-12-16|2026/1595|APPROVAZIONE VERBALE ESITO DELLA MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA ",
       "comune": "Orzinuovi",
       "sigla": "BS",
@@ -579,19 +867,52 @@
       "allegati": []
     },
     {
-      "id": "BS|Pavone del Mella|2026-12-15||PUBBLICAZIONE N. 557 AFFIDAMENTO DIRETTO PER FORNITURA MATERIALE INFORMATICO PER",
-      "comune": "Pavone del Mella",
+      "id": "BS|Pian Camuno|2026-12-17|2026/758|Affidamento del servizio di manutenzione ordinaria della rete fognaria comunale ",
+      "comune": "Pian Camuno",
       "sigla": "BS",
       "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "",
-      "numero": "",
-      "oggetto": "PUBBLICAZIONE N. 557 AFFIDAMENTO DIRETTO PER FORNITURA MATERIALE INFORMATICO PER ALLESTIMENTO NUOVA POSTAZIONE DI LAVORO Mittente: UFFICIO SEGRETERIA/PROTOCOLO COMUNE DI PAVONE DEL MELLA Tipo: DETERMINA Atto n. 84 del 15-12-2026 Registro generale n. 253 del 15-12-2026 Pubblicazione dal 15-12-2026 al 30-12-2026",
+      "data": "2026-12-17",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/758",
+      "oggetto": "Affidamento del servizio di manutenzione ordinaria della rete fognaria comunale anno 2027 alla ditta Gadini s.r.l. con sede in via Puccini n°5/a a Pian Camuno (BS) - P.Iva e C.F. 03460450988 - CIG BE49910D6B",
       "parole": [
         "affidamento",
-        "lavor"
+        "manutenzione"
       ],
-      "link": "https://www.comune.pavone-del-mella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg894&freeze=1&P=",
+      "link": "https://piancamuno.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5881156?p_auth=hjAA4dRu&p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Pian Camuno|2026-12-17|2026/756|Appalto del servizio di manutenzione ordinaria della rete fognaria comunale bien",
+      "comune": "Pian Camuno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/756",
+      "oggetto": "Appalto del servizio di manutenzione ordinaria della rete fognaria comunale biennio 2026 – 2027 CIG B99E52F740 - Presa d’atto della comunicazione di recesso della ditta aggiudicataria Pe Geom. Renato & C. Snc con sede in via santa Giulia n°63 a Pian Camuno (Bs) – C.F. e P.Iva 00681730982 - Scioglimento del vincolo contrattuale per l'annualità 2027 e disimpegno delle relative somme.",
+      "parole": [
+        "appalto",
+        "manutenzione"
+      ],
+      "link": "https://piancamuno.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5881152?p_auth=hjAA4dRu&p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Poncarale|2026-12-16||PUBBLICAZIONE N. 533 ISTRUTTORIA PUBBLICA PER LA MANIFESTAZIONE DI DISPONIBILITÀ",
+      "comune": "Poncarale",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-16",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "PUBBLICAZIONE N. 533 ISTRUTTORIA PUBBLICA PER LA MANIFESTAZIONE DI DISPONIBILITÀ A CO-PROGETTARE ED A CO-GESTIRE IN PARTENARIATO IL PROGETTO PER LA GESTIONE DEL SERVIZIO DI RISTORAZIONE COMUNALE (SCOLASTICA ED ASSISTENZIALE) - ART. 18 D.LGS. N. 201/2022 E ART. 55, COMMA 3, D.LGS. N. 117/2017. NOMINA DELLA COMMISSIONE GIUDICATRICE PER LA VALUTAZIONE DELLE PROPOSTE PROGETTUALI. Mittente: Comune di Poncarale Tipo: DETERMINAZIONE Atto n. 54 del 16-12-2026 Registro generale n. 0 del Pubblicazione dal 16-12-2026 al 31-12-2026",
+      "parole": [
+        "manifestazione",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://poncarale.halleyegov.it/EG0/EGHOMEPAGE.HBL",
       "allegati": []
     },
     {
@@ -624,38 +945,6 @@
         "manutenzione"
       ],
       "link": "https://servizionline.hspromilaprod.hypersicapp.net/cmspozzolengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "allegati": []
-    },
-    {
-      "id": "BS|Quinzano d'Oglio|2026-12-15||DETERMINAZIONI DETERMINAZIONE A CONTRATTARE. AFFIDAMENTO DIRETTO AI SENSI DELL'A",
-      "comune": "Quinzano d'Oglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "",
-      "numero": "",
-      "oggetto": "DETERMINAZIONI DETERMINAZIONE A CONTRATTARE. AFFIDAMENTO DIRETTO AI SENSI DELL'ART.50 COMMA 1 LETT. B) DEL D. LGS 36/2023 PER SERVIZIO DI MANUTENZIONE DEL PATRIMONIO IMMOBILIARE DEL COMUNE DI QUINZANO D'OGLIO OPERE DA ELETTRICISTA ALLA DITTA CANAD SRL CON SEDE IN Q Unità organizzativa:SETTORE SERVIZI AL TERRITORIO Ufficio:UFFICIO TECNICO Pubblicazione dal 15-12-2026 al 30-12-2026 num. 916 Atto n. 113 del 14-12-2026",
-      "parole": [
-        "affidamento",
-        "manutenzione"
-      ],
-      "link": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL",
-      "allegati": []
-    },
-    {
-      "id": "BS|Quinzano d'Oglio|2026-12-15||DETERMINAZIONI AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO ENERGIA DEGLI STABILI COM",
-      "comune": "Quinzano d'Oglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "",
-      "numero": "",
-      "oggetto": "DETERMINAZIONI AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO ENERGIA DEGLI STABILI COMUNALI E MANUTENZIONE DEGLI IMPIANTI DI ILLUMINAZIONE PUBBLICA COMUNALE, MEDIANTE ESPLETAMENTO DELLE ATTIVITA' DI CONDUZIONE, ESERCIZIO, MANUTENZIONE, ASSUNZIONE RUOLO TERZO RESPONSABILE Unità organizzativa:SETTORE SERVIZI AL TERRITORIO Ufficio:UFFICIO TECNICO Pubblicazione dal 15-12-2026 al 30-12-2026 num. 915 Atto n. 112 del 10-12-2026",
-      "parole": [
-        "affidamento",
-        "manutenzione"
-      ],
-      "link": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL",
       "allegati": []
     },
     {
@@ -778,22 +1067,6 @@
       "allegati": []
     },
     {
-      "id": "BS|Verolanuova|2026-12-15||PUBBLICAZIONE N. 1095 AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE ED IMPAGINAZIONE",
-      "comune": "Verolanuova",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "data": "2026-12-15",
-      "tipo": "",
-      "numero": "",
-      "oggetto": "PUBBLICAZIONE N. 1095 AFFIDAMENTO DEL SERVIZIO DI PROGETTAZIONE ED IMPAGINAZIONE GRAFICA DEL NOTIZIARIO DENOMINATO \"VEROLANUOVA IN PIAZZA\". Mittente: COMUNE DI VEROLANUOVA Tipo: DETERMINAZIONE Atto n. 214 del 07-12-2026 Registro generale n. 509 del 07-12-2026 Pubblicazione dal 15-12-2026 al 30-12-2026",
-      "parole": [
-        "affidamento",
-        "progett"
-      ],
-      "link": "https://www.comune.verolanuova.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg791&freeze=1&P=",
-      "allegati": []
-    },
-    {
       "id": "BS|Villa Carcina|2026-12-16|2026/975|DETERMINA A CONTRARRE E AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50 C. 1 LETT. B) ",
       "comune": "Villa Carcina",
       "sigla": "BS",
@@ -806,7 +1079,7 @@
         "affidamento",
         "manutenzione"
       ],
-      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878024?p_auth=sIimMBVb&p_p_state=pop_up",
+      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878024?p_auth=VkurTwDu&p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -823,7 +1096,7 @@
         "manutenzione",
         "lavor"
       ],
-      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878012?p_auth=sIimMBVb&p_p_state=pop_up",
+      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878012?p_auth=VkurTwDu&p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -839,7 +1112,7 @@
         "affidamento",
         "manutenzione"
       ],
-      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878003?p_auth=sIimMBVb&p_p_state=pop_up",
+      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5878003?p_auth=VkurTwDu&p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -855,7 +1128,7 @@
         "affidamento",
         "manutenzione"
       ],
-      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5877679?p_auth=sIimMBVb&p_p_state=pop_up",
+      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5877679?p_auth=VkurTwDu&p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -871,7 +1144,7 @@
         "progetto",
         "progett"
       ],
-      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5877539?p_auth=sIimMBVb&p_p_state=pop_up",
+      "link": "https://villacarcina.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5877539?p_auth=VkurTwDu&p_p_state=pop_up",
       "allegati": []
     },
     {
@@ -921,9 +1194,124 @@
       ],
       "link": "https://villanuovasulclisi.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1485406?p_p_state=pop_up",
       "allegati": []
+    },
+    {
+      "id": "BS|Vione|2026-12-15||Affidamento diretto della fornitura di materiale espositivo/divulgativo e gadget",
+      "comune": "Vione",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Affidamento diretto della fornitura di materiale espositivo/divulgativo e gadget nell’ambito del progetto denominato “Vione Archeologica - Indagini archeologiche volte al recupero di alcuni siti longobardi e alla loro fruibilità nel Comune di Vione - Anno 2026” (CIG BE1A96C76B) a favore della Ditta Servizi & Grafica S.a.s. con sede in Edolo (BS). Determinazioni dirigenziali EMITTENTE: Ufficio Tecnico Manutentivo NUMERO ATTO/DOCUMENTO: n.87 / 2026 del 03/12/2026 NUMERO DI PUBBLICAZIONE: 448 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=448113&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Vione|2026-12-15||Affidamento diretto del servizio di somministrazione alimenti e bevande nell’amb",
+      "comune": "Vione",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Affidamento diretto del servizio di somministrazione alimenti e bevande nell’ambito del progetto denominato “Vione Archeologica - Indagini archeologiche volte al recupero di alcuni siti longobardi e alla loro fruibilità nel Comune di Vione - Anno 2026” (CIG BE1A7234AA) a favore della Ditta Alpinbar di Bonavetti Chiara con sede in Vione (BS). Determinazioni dirigenziali EMITTENTE: Ufficio Tecnico Manutentivo NUMERO ATTO/DOCUMENTO: n.86 / 2026 del 02/12/2026 NUMERO DI PUBBLICAZIONE: 447 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=448112&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Vione|2026-12-15||Affidamento diretto della fornitura di generi alimentari e del servizio di puliz",
+      "comune": "Vione",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Affidamento diretto della fornitura di generi alimentari e del servizio di pulizia dell’immobile canonica, compreso lavaggio e noleggio biancheria, nell’ambito del progetto \"Tor dei Pagà (Vione): studio e valorizzazione di un sito archeologico di alta quota\" - Vione Archeologica 2026 (CUP I19D26000190002 - CIG BDE7BCFD31) a favore della Stella Alpina Società Cooperativa dell’Alta Valle Camonica con sede in Temù (BS). Determinazioni dirigenziali EMITTENTE: Ufficio Tecnico Manutentivo NUMERO ATTO/DOCUMENTO: n.79 / 2026 del 20/11/2026 NUMERO DI PUBBLICAZIONE: 446 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "progett"
+      ],
+      "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=448111&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Vione|2026-12-15||Affidamento diretto del servizio di studio dei reperti indicatori di lavorazione",
+      "comune": "Vione",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Affidamento diretto del servizio di studio dei reperti indicatori di lavorazione metallurgica e supporto alla campagna archeologica nell’ambito del progetto \"Tor dei Pagà (Vione): studio e valorizzazione di un sito archeologico di alta quota\" - Vione Archeologica 2026 (CUP I19D26000190002 - CIG BD88BAE9FB) a favore dell’Istituto di Scienze del Patrimonio Culturale (ISPC) del Consiglio Nazionale delle Ricerche con sede in Milano. Determinazioni dirigenziali EMITTENTE: Ufficio Tecnico Manutentivo NUMERO ATTO/DOCUMENTO: n.72 / 2026 del 27/10/2026 NUMERO DI PUBBLICAZIONE: 444 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=448109&pg=0",
+      "allegati": []
+    },
+    {
+      "id": "BS|Vione|2026-12-15||Affidamento diretto del servizio di pubblicazione dell’avviso di avvio del proce",
+      "comune": "Vione",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-15",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Affidamento diretto del servizio di pubblicazione dell’avviso di avvio del procedimento per la redazione della quarta variante puntuale al P.G.T. sul quotidiano locale “Bresciaoggi” (CIG BDE4F2F9D0) a favore della Ditta PubliAdige S.r.l. con sede in Verona. Determinazioni dirigenziali EMITTENTE: Ufficio Edilizia Privata e Territorio NUMERO ATTO/DOCUMENTO: n.2 / 2026 del 12/11/2026 NUMERO DI PUBBLICAZIONE: 443 PERIODO DI PUBBLICAZIONE: dal 15/12/2026 al 30/12/2026",
+      "parole": [
+        "affidamento",
+        "edilizia"
+      ],
+      "link": "https://www.comune.vione.bs.it/Pages/Albo/?Id=448108&pg=0",
+      "allegati": []
     }
   ],
   "riepilogo": [
+    {
+      "comune": "Acquafredda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-acquafredda.jpg"
+    },
+    {
+      "comune": "Adro",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
+      "dal": "2026-11-17",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-adro.jpg"
+    },
     {
       "comune": "Agnosine",
       "sigla": "BS",
@@ -931,7 +1319,7 @@
       "albo": "https://bit.ly/alboagnosine",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 33,
+      "letti": 29,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -942,7 +1330,7 @@
       "albo": "https://alfianello.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 27,
+      "letti": 28,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -953,7 +1341,7 @@
       "albo": "https://anfo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 8,
+      "letti": 6,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -984,9 +1372,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.azzanomella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=e1609&freeze=1&P=",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 20,
+      "dal": "2026-12-16",
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -995,9 +1383,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.bagnolomella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg701&freeze=1&P=",
-      "dal": "2026-12-15",
-      "pagine": 3,
-      "letti": 30,
+      "dal": "2026-12-16",
+      "pagine": 4,
+      "letti": 40,
       "trovati": 2,
       "esito": "OK – 2 trovati"
     },
@@ -1008,7 +1396,7 @@
       "albo": "https://bagolino.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutra",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 38,
+      "letti": 36,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -1017,7 +1405,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.barbariga.bs.it/it/page/124794",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 30,
       "trovati": 0,
@@ -1030,7 +1418,7 @@
       "albo": "https://bit.ly/albobarghe",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 20,
+      "letti": 16,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1039,7 +1427,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://bassanobresciano.halleyegov.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
@@ -1061,7 +1449,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.berlingo.bs.it/Documenti-e-dati/Documenti-albo-pretorio",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 1,
       "trovati": 0,
@@ -1077,6 +1465,21 @@
       "letti": 36,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Berzo Inferiore",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-berzo-inferiore.jpg"
     },
     {
       "comune": "Bienno",
@@ -1105,7 +1508,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.borgosangiacomo.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg837&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
@@ -1116,9 +1519,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizi-borgosatollo.e-pal.it/AlboOnline",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 55,
+      "letti": 44,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1129,9 +1532,9 @@
       "albo": "https://borno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2698",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 35,
-      "trovati": 1,
-      "esito": "OK – 1 trovati"
+      "letti": 40,
+      "trovati": 2,
+      "esito": "OK – 2 trovati"
     },
     {
       "comune": "Botticino",
@@ -1149,7 +1552,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsbovegno/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 1,
       "trovati": 0,
@@ -1160,9 +1563,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://bovezzo.halleyegov.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
-      "pagine": 4,
-      "letti": 40,
+      "dal": "2026-12-16",
+      "pagine": 5,
+      "letti": 50,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -1178,13 +1581,28 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Braone",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-braone.jpg"
+    },
+    {
       "comune": "Breno",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://breno.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1193,18 +1611,18 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://albopretorio.comune.brescia.it/web/trasparenza/albo-pretorio/",
-      "dal": "2026-12-15",
-      "pagine": 8,
-      "letti": 160,
-      "trovati": 8,
-      "esito": "OK – 8 trovati"
+      "dal": "2026-12-16",
+      "pagine": 6,
+      "letti": 120,
+      "trovati": 3,
+      "esito": "OK – 3 trovati"
     },
     {
       "comune": "Brione",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "http://albo.studiok.it/brione/albo/index.php?",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -1219,7 +1637,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaino/listaservizi.aspx?U=1&S=200",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 3,
       "trovati": 0,
@@ -1241,7 +1659,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.calvagesedellariviera.bs.it/it/page/159379",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 2,
       "trovati": 0,
@@ -1254,7 +1672,7 @@
       "albo": "https://calvisano.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 29,
+      "letti": 30,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1263,7 +1681,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=cpdpnt1569",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 39,
       "trovati": 0,
@@ -1285,7 +1703,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaprianodelcolle/listaservizi.aspx?U=1&S=200",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 12,
       "trovati": 0,
@@ -1307,7 +1725,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://portale.comunecastegnato.org/openweb/albo/albo_pretorio.php",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -1333,11 +1751,26 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscastelcovati/portale/albopretorio/albopretorioconsultazione.aspx?P=600",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 30,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Castenedolo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-castenedolo.jpg"
     },
     {
       "comune": "Casto",
@@ -1366,11 +1799,12 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200468&w3cbt=S",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 3,
       "letti": 30,
       "trovati": 3,
-      "esito": "OK – 3 trovati"
+      "esito": "OK – 3 trovati",
+      "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200468&w3cbt=S"
     },
     {
       "comune": "Cedegolo",
@@ -1384,13 +1818,28 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Cellatica",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-cellatica.jpg"
+    },
+    {
       "comune": "Cerveno",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=crvn1570",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 24,
+      "letti": 16,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1399,9 +1848,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsceto/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 22,
+      "letti": 21,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -1412,7 +1861,7 @@
       "albo": "https://cevo.trasparenza-valutazione-merito.it/",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 34,
+      "letti": 35,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -1428,13 +1877,43 @@
       "esito": "OK – 1 trovati"
     },
     {
+      "comune": "Cigole",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-cigole.jpg"
+    },
+    {
+      "comune": "Cimbergo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-cimbergo.jpg"
+    },
+    {
       "comune": "Cividate Camuno",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://cividatecamuno.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 38,
+      "letti": 31,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1446,15 +1925,30 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
+    },
+    {
+      "comune": "Collebeato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
       "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-collebeato.jpg"
     },
     {
       "comune": "Collio",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscollio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 13,
       "trovati": 0,
@@ -1468,8 +1962,23 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
+    },
+    {
+      "comune": "Comezzano-Cizzago",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
       "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-comezzano-cizzago.jpg"
     },
     {
       "comune": "Concesio",
@@ -1483,41 +1992,52 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-corte-franca.jpg"
+    },
+    {
       "comune": "Corteno Golgi",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.corteno-golgi.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.corteno-golgi.bs.it/Pages/Albo/",
-      "screenshot": "BS-corteno-golgi.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Corzano",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscorzano/listaservizi.aspx?U=1&S=200",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 30,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "dal": "2026-12-16",
+      "pagine": 3,
+      "letti": 45,
+      "trovati": 4,
+      "esito": "OK – 4 trovati"
     },
     {
       "comune": "Darfo Boario Terme",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.darfoboarioterme.bs.it/it/page/albo-pretorio?albo-target-code=AP",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 78,
-      "trovati": 2,
-      "esito": "OK – 2 trovati"
+      "letti": 83,
+      "trovati": 4,
+      "esito": "OK – 4 trovati"
     },
     {
       "comune": "Dello",
@@ -1526,7 +2046,7 @@
       "albo": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 35,
+      "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1547,14 +2067,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.edolo.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.edolo.bs.it/Pages/Albo/",
-      "screenshot": "BS-edolo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Erbusco",
@@ -1579,13 +2095,28 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Fiesse",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-fiesse.jpg"
+    },
+    {
       "comune": "Flero",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://flero.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 37,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1594,23 +2125,52 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://gambara.halleyegov.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Gardone Riviera",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-gardone-riviera.jpg"
+    },
+    {
       "comune": "Gardone Val Trompia",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
-      "esito": "OK – 0 trovati",
-      "albo_lista": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373"
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Gargnano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-gargnano.jpg"
     },
     {
       "comune": "Gavardo",
@@ -1622,6 +2182,36 @@
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-ghedi.jpg"
+    },
+    {
+      "comune": "Gianico",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-gianico.jpg"
     },
     {
       "comune": "Gottolengo",
@@ -1639,9 +2229,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.gussago.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=egt61&freeze=1&P=",
-      "dal": "2026-12-15",
-      "pagine": 7,
-      "letti": 70,
+      "dal": "2026-12-16",
+      "pagine": 5,
+      "letti": 50,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1662,21 +2252,47 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.incudine.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
+      "pagine": 2,
+      "letti": 16,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Irma",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.studiok.it/irma/albo/index.php",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.incudine.bs.it/Pages/Albo/",
-      "screenshot": "BS-incudine.jpg"
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-irma.jpg"
+    },
+    {
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-iseo.jpg"
     },
     {
       "comune": "Isorella",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.isorella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg800&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
@@ -1689,7 +2305,7 @@
       "albo": "https://bit.ly/albolavenone",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 19,
+      "letti": 11,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1699,8 +2315,8 @@
       "provincia": "Brescia",
       "albo": "https://leno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=18970&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=30404",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 21,
+      "pagine": 2,
+      "letti": 41,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1720,18 +2336,33 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmslodrino/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 24,
+      "dal": "2026-12-16",
+      "pagine": 1,
+      "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Lograto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
+      "dal": "2026-11-17",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-lograto.jpg"
     },
     {
       "comune": "Lonato del Garda",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.comune.lonato.bs.it/openweb/albo/albo_pretorio.php",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -1748,7 +2379,7 @@
       "albo": "https://longhena.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 29,
+      "letti": 26,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1757,11 +2388,26 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=lsn1571",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 13,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Lozio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-lozio.jpg"
     },
     {
       "comune": "Lumezzane",
@@ -1770,7 +2416,7 @@
       "albo": "https://albopretorio.sipalinformatica.it/sipal_ap/servlet/ListPubblicazione?codfisc=00451340178",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 102,
+      "letti": 98,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1779,11 +2425,26 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.maclodio.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg667&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Magasa",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
+      "dal": "2026-11-17",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-magasa.jpg"
     },
     {
       "comune": "Mairano",
@@ -1813,23 +2474,19 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.malonno.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.malonno.bs.it/Pages/Albo/",
-      "screenshot": "BS-malonno.jpg"
+      "pagine": 3,
+      "letti": 30,
+      "trovati": 5,
+      "esito": "OK – 5 trovati"
     },
     {
       "comune": "Manerba del Garda",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200775",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 16,
+      "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1851,16 +2508,31 @@
       "albo": "https://marcheno.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 38,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Marmentino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
+      "dal": "2026-11-17",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-marmentino.jpg"
     },
     {
       "comune": "Marone",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://marone.soluzionipa.it/openweb/albo/albo_pretorio.php",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -1878,20 +2550,19 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Milzano",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200780&w3cbt=S",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 13,
       "trovati": 0,
-      "esito": "OK – 0 trovati",
-      "albo_lista": "https://asp.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200780&w3cbt=S"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Monno",
@@ -1899,14 +2570,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.monno.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 8,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.monno.bs.it/Pages/Albo/",
-      "screenshot": "BS-monno.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Monte Isola",
@@ -1924,7 +2591,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.monticellibrusati.bs.it/it/menu/349772",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 2,
       "trovati": 0,
@@ -1947,8 +2614,8 @@
       "provincia": "Brescia",
       "albo": "https://montirone.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1959,7 +2626,7 @@
       "albo": "https://bit.ly/albomura",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 14,
+      "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1970,7 +2637,7 @@
       "albo": "https://bit.ly/albomuscoline",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 32,
+      "letti": 23,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1980,8 +2647,8 @@
       "provincia": "Brescia",
       "albo": "https://nave.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -1992,7 +2659,7 @@
       "albo": "https://niardo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 14,
+      "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2025,7 +2692,7 @@
       "albo": "https://bit.ly/alboodolo",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 39,
+      "letti": 35,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2036,7 +2703,7 @@
       "albo": "https://offlaga.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 33,
+      "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2056,7 +2723,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=nsnptr1572",
-      "dal": "2026-12-14",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 27,
       "trovati": 0,
@@ -2070,8 +2737,8 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
-      "trovati": 1,
-      "esito": "OK – 1 trovati"
+      "trovati": 2,
+      "esito": "OK – 2 trovati"
     },
     {
       "comune": "Orzivecchi",
@@ -2083,6 +2750,21 @@
       "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Ospitaletto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-ospitaletto.jpg"
     },
     {
       "comune": "Ossimo",
@@ -2100,9 +2782,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspadenghesulgarda/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
-      "pagine": 3,
-      "letti": 45,
+      "dal": "2026-12-16",
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2111,7 +2793,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?Ce=pdrnfrnccrt1545",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 3,
       "trovati": 0,
@@ -2123,14 +2805,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.paisco-loveno.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 11,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.paisco-loveno.bs.it/Pages/Albo/",
-      "screenshot": "BS-paisco-loveno.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Paitone",
@@ -2144,15 +2822,75 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Palazzolo sull'Oglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-palazzolo-sull-oglio.jpg"
+    },
+    {
+      "comune": "Paratico",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-paratico.jpg"
+    },
+    {
+      "comune": "Paspardo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-paspardo.jpg"
+    },
+    {
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-passirano.jpg"
+    },
+    {
       "comune": "Pavone del Mella",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.pavone-del-mella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg894&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
-      "trovati": 1,
-      "esito": "OK – 1 trovati"
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Pertica Alta",
@@ -2160,8 +2898,8 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/alboperticaalta",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 18,
+      "pagine": 2,
+      "letti": 22,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2181,7 +2919,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspezzaze/listaservizi.aspx?U=1&S=300",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 4,
       "trovati": 0,
@@ -2193,10 +2931,10 @@
       "provincia": "Brescia",
       "albo": "https://piancamuno.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "pagine": 2,
+      "letti": 33,
+      "trovati": 2,
+      "esito": "OK – 2 trovati"
     },
     {
       "comune": "Piancogno",
@@ -2214,7 +2952,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.pisogne.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg770&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
       "trovati": 0,
@@ -2225,9 +2963,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspolaveno/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 22,
+      "letti": 21,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2236,9 +2974,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.polpenazzedelgarda.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=egt65&freeze=1&P=",
-      "dal": "2026-12-15",
-      "pagine": 3,
-      "letti": 30,
+      "dal": "2026-12-16",
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2258,11 +2996,11 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://poncarale.halleyegov.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Ponte di Legno",
@@ -2270,21 +3008,32 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.ponte-di-legno.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
+      "pagine": 2,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Pontoglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
+      "dal": "2026-12-16",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.ponte-di-legno.bs.it/Pages/Albo/",
-      "screenshot": "BS-ponte-di-legno.jpg"
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-pontoglio.jpg"
     },
     {
       "comune": "Pozzolengo",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspozzolengo/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 30,
       "trovati": 2,
@@ -2295,9 +3044,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://pralboino.halleyegov.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 20,
+      "dal": "2026-12-16",
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2328,7 +3077,7 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://provaglio.soluzionipa.it/openweb/albo/albo_pretorio.php?oggi=1",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -2344,17 +3093,21 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/alboprovagliovs",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 9,
+      "pagine": 0,
+      "letti": 0,
       "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "esito": "Nessuna riga letta: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
+      "diag_stato": 200,
+      "diag_url": "https://provagliovalsabbia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=2684",
+      "screenshot": "BS-provaglio-val-sabbia.jpg"
     },
     {
       "comune": "Puegnago del Garda",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspuegnagogarda/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 30,
       "trovati": 0,
@@ -2365,11 +3118,11 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
-      "trovati": 2,
-      "esito": "OK – 2 trovati",
+      "trovati": 0,
+      "esito": "OK – 0 trovati",
       "albo_lista": "https://www.comune.quinzanodoglio.bs.it/EG0/EGHOMEPAGE.HBL"
     },
     {
@@ -2389,8 +3142,8 @@
       "provincia": "Brescia",
       "albo": "https://roccafranca.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 22,
+      "pagine": 1,
+      "letti": 18,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2399,9 +3152,20 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrodengosaiano/listaservizi.aspx?U=1&S=200",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 3,
       "letti": 45,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Roè Volciano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboroevolciano",
+      "dal": "2026-12-16",
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2421,9 +3185,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://trasparenza.comune.rovato.bs.it/redirect.html?F=MC09",
-      "dal": "2026-12-15",
-      "pagine": 4,
-      "letti": 40,
+      "dal": "2026-12-16",
+      "pagine": 3,
+      "letti": 30,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -2434,7 +3198,7 @@
       "albo": "https://comune.rudiano.bs.it/documenti/2509241/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 30,
+      "letti": 28,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2444,19 +3208,23 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/albosabbio",
       "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 35,
+      "pagine": 0,
+      "letti": 0,
       "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "esito": "Nessuna riga letta: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
+      "diag_stato": 200,
+      "diag_url": "https://sabbio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1084",
+      "screenshot": "BS-sabbio-chiese.jpg"
     },
     {
       "comune": "Sale Marasino",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Pubblicazioni.aspx?RicCro=1&CE=slmrsn1592",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 53,
+      "letti": 52,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2477,8 +3245,8 @@
       "provincia": "Brescia",
       "albo": "https://sanfelicedelbenaco.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2505,6 +3273,21 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "San Zeno Naviglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-san-zeno-naviglio.jpg"
+    },
+    {
       "comune": "Sarezzo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2522,7 +3305,7 @@
       "albo": "https://savioredelladamello.trasparenza-valutazione-merito.it/",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 20,
+      "letti": 19,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2542,9 +3325,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsseniga/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 27,
+      "dal": "2026-12-16",
+      "pagine": 1,
+      "letti": 15,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2555,7 +3338,7 @@
       "albo": "https://serle.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 30,
+      "letti": 36,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2575,9 +3358,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmssoianodellago/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 17,
+      "letti": 18,
       "trovati": 1,
       "esito": "OK – 1 trovati"
     },
@@ -2587,21 +3370,17 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.sonico.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.sonico.bs.it/Pages/Albo/",
-      "screenshot": "BS-sonico.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Sulzano",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.servizipubblicaamministrazione.it/servizi/saturnweb/Home.aspx?CE=slzn1554",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 1,
       "letti": 8,
       "trovati": 0,
@@ -2612,9 +3391,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavernole/listaservizi.aspx?U=1&S=200",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 23,
+      "letti": 18,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2624,14 +3403,25 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.temu.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
+      "pagine": 2,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Tignale",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.temu.bs.it/Pages/Albo/",
-      "screenshot": "BS-temu.jpg"
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-tignale.jpg"
     },
     {
       "comune": "Torbole Casaglia",
@@ -2651,7 +3441,7 @@
       "albo": "https://albopretorio.sipalinformatica.it/sipal_ap/servlet/ListPubblicazione?codfisc=00581090982",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 19,
+      "letti": 9,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2660,11 +3450,26 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "http://travagliato.trasparenza-valutazione-merito.it/albo-pretorio",
-      "dal": "2026-12-14",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Tremosine sul Garda",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-tremosine-sul-garda.jpg"
     },
     {
       "comune": "Trenzano",
@@ -2693,9 +3498,9 @@
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200848",
-      "dal": "2026-12-15",
-      "pagine": 2,
-      "letti": 20,
+      "dal": "2026-12-16",
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2706,20 +3511,35 @@
       "albo": "https://vallioterme.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 38,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Valvestino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
+      "dal": "2026-12-16",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-valvestino.jpg"
     },
     {
       "comune": "Verolanuova",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://www.comune.verolanuova.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg791&freeze=1&P=",
-      "dal": "2026-12-15",
+      "dal": "2026-12-16",
       "pagine": 2,
       "letti": 20,
-      "trovati": 1,
-      "esito": "OK – 1 trovati"
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Verolavecchia",
@@ -2739,7 +3559,7 @@
       "albo": "https://bit.ly/albovestone",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 39,
+      "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2749,14 +3569,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.vezza-d-oglio.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.vezza-d-oglio.bs.it/Pages/Albo/",
-      "screenshot": "BS-vezza-d-oglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Villa Carcina",
@@ -2797,14 +3613,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.vione.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.vione.bs.it/Pages/Albo/",
-      "screenshot": "BS-vione.jpg"
+      "pagine": 3,
+      "letti": 30,
+      "trovati": 5,
+      "esito": "OK – 5 trovati"
     },
     {
       "comune": "Vobarno",
@@ -2812,8 +3624,8 @@
       "provincia": "Brescia",
       "albo": "https://vobarno.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2823,14 +3635,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.zone.bs.it/Pages/Albo/",
       "dal": "2026-12-14",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Nessuna riga letta: il sito risponde con errore 503",
-      "diagnosi": "il sito risponde con errore 503",
-      "diag_stato": 503,
-      "diag_url": "https://www.comune.zone.bs.it/Pages/Albo/",
-      "screenshot": "BS-zone.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Agordo",
@@ -2838,8 +3646,8 @@
       "provincia": "Belluno",
       "albo": "https://agordo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2855,6 +3663,36 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Alpago",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.alpago.bl.it/c025072/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-alpago.jpg"
+    },
+    {
+      "comune": "Arsiè",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.arsie.bl.it/c025004/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-arsie.jpg"
+    },
+    {
       "comune": "Auronzo di Cadore",
       "sigla": "BL",
       "provincia": "Belluno",
@@ -2862,8 +3700,8 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Belluno",
@@ -2871,10 +3709,10 @@
       "provincia": "Belluno",
       "albo": "https://alboonline.comune.belluno.it/AlboOnline/ricercaAlbo",
       "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 60,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "pagine": 3,
+      "letti": 90,
+      "trovati": 4,
+      "esito": "OK – 4 trovati"
     },
     {
       "comune": "Borca di Cadore",
@@ -2916,7 +3754,7 @@
       "albo": "https://canaledagordo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 16,
+      "letti": 9,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2937,10 +3775,25 @@
       "provincia": "Belluno",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200471&w3cbt=S",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
+      "pagine": 2,
+      "letti": 16,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Chies d'Alpago",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://www.comune.chiesdalpago.bl.it/albo_on_line",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-chies-d-alpago.jpg"
     },
     {
       "comune": "Cibiana di Cadore",
@@ -2948,8 +3801,8 @@
       "provincia": "Belluno",
       "albo": "https://cibianadicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -2980,7 +3833,7 @@
       "sigla": "BL",
       "provincia": "Belluno",
       "albo": "http://cortina.soluzionipa.it/openweb/albo/albo_pretorio.php",
-      "dal": "2026-11-16",
+      "dal": "2026-11-17",
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
@@ -3035,15 +3888,60 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Fonzaso",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.fonzaso.bl.it/c025022/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-fonzaso.jpg"
+    },
+    {
       "comune": "Gosaldo",
       "sigla": "BL",
       "provincia": "Belluno",
       "albo": "https://gosaldo.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 1,
-      "letti": 13,
+      "letti": 12,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "La Valle Agordina",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.lavalleagordina.bl.it/c025027/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-la-valle-agordina.jpg"
+    },
+    {
+      "comune": "Lamon",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.lamon.bl.it/c025026/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-lamon.jpg"
     },
     {
       "comune": "Limana",
@@ -3053,8 +3951,8 @@
       "dal": "2026-12-16",
       "pagine": 2,
       "letti": 40,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Livinallongo del CdL",
@@ -3084,8 +3982,8 @@
       "provincia": "Belluno",
       "albo": "https://lorenzagodicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3101,6 +3999,21 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Ospitale di Cadore",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.ospitaledicadore.bl.it/c025035/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-ospitale-di-cadore.jpg"
+    },
+    {
       "comune": "Pedavena",
       "sigla": "BL",
       "provincia": "Belluno",
@@ -3109,7 +4022,8 @@
       "pagine": 1,
       "letti": 10,
       "trovati": 0,
-      "esito": "OK – 0 trovati"
+      "esito": "OK – 0 trovati",
+      "albo_lista": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1200469"
     },
     {
       "comune": "Perarolo di Cadore",
@@ -3118,7 +4032,7 @@
       "albo": "https://perarolodicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 28,
+      "letti": 26,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3132,6 +4046,21 @@
       "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Ponte nelle Alpi",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizionline.comune.pontenellealpi.bl.it/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-ponte-nelle-alpi.jpg"
     },
     {
       "comune": "Rivamonte Agordino",
@@ -3150,8 +4079,8 @@
       "provincia": "Belluno",
       "albo": "https://roccapietore.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 39,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3162,7 +4091,7 @@
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1201636",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 16,
+      "letti": 18,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3183,8 +4112,8 @@
       "provincia": "Belluno",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmspietrodicadore/listaservizi.aspx?U=1&S=200",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 15,
+      "pagine": 2,
+      "letti": 25,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3195,7 +4124,7 @@
       "albo": "https://santomasoagordino.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 30,
+      "letti": 29,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3205,8 +4134,8 @@
       "provincia": "Belluno",
       "albo": "https://sanvitodicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 20,
+      "pagine": 2,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3216,8 +4145,8 @@
       "provincia": "Belluno",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200473&w3cbt=S",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3227,8 +4156,8 @@
       "provincia": "Belluno",
       "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstefanodicadore/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 15,
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3271,8 +4200,8 @@
       "provincia": "Belluno",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1241647&w3cbt=S",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
+      "pagine": 4,
+      "letti": 40,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3282,8 +4211,8 @@
       "provincia": "Belluno",
       "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?DB_NAME=n1201708",
       "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
+      "pagine": 2,
+      "letti": 12,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3316,9 +4245,39 @@
       "albo": "https://taibonagordino.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 28,
+      "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Tambre",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "http://sac5.halleysac.it/c025060/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-tambre.jpg"
+    },
+    {
+      "comune": "Val di Zoldo",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "albo": "https://servizi.comune.valdizoldo.bl.it/ServiziOnLine/Istanze/landingIstanza?Id=22",
+      "dal": "2026-11-17",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BL-val-di-zoldo.jpg"
     },
     {
       "comune": "Vallada Agordina",
@@ -3349,7 +4308,7 @@
       "albo": "https://vigodicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 29,
+      "letti": 30,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3371,7 +4330,7 @@
       "albo": "https://voltagoagordino.trasparenza-valutazione-merito.it/web/trasparenza/menu-albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 33,
+      "letti": 29,
       "trovati": 0,
       "esito": "OK – 0 trovati"
     },
@@ -3382,541 +4341,9 @@
       "albo": "https://zoppedicadore.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
       "dal": "2026-12-16",
       "pagine": 2,
-      "letti": 36,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Acquafredda",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Berzo Inferiore",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Braone",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Castenedolo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
-      "dal": "2026-12-16",
-      "pagine": 4,
       "letti": 32,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Cellatica",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Cigole",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 17,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Cimbergo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Collebeato",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 7,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Comezzano-Cizzago",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 30,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Corte Franca",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 7,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Fiesse",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 7,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Gardone Riviera",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 4,
-      "letti": 28,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Gargnano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Ghedi",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 40,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Gianico",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 10,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Iseo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Lozio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Ospitaletto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
-      "dal": "2026-12-16",
-      "pagine": 3,
-      "letti": 21,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Palazzolo sull'Oglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 3,
-      "letti": 21,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Paratico",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 7,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Paspardo",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 4,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Passirano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 49,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Pontoglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Roè Volciano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboroevolciano",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 40,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "San Zeno Naviglio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 7,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Tignale",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 2,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Tremosine sul Garda",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 15,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Valvestino",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
-      "dal": "2026-12-16",
-      "pagine": 1,
-      "letti": 2,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Adro",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
-      "diagnosi": "pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
-      "diag_stato": null,
-      "diag_url": "chrome-error://chromewebdata/",
-      "screenshot": "BS-adro.jpg"
-    },
-    {
-      "comune": "Irma",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.studiok.it/irma/albo/index.php",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-irma.jpg"
-    },
-    {
-      "comune": "Lograto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lograto.jpg"
-    },
-    {
-      "comune": "Magasa",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-magasa.jpg"
-    },
-    {
-      "comune": "Marmentino",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-marmentino.jpg"
-    },
-    {
-      "comune": "Alpago",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.alpago.bl.it/c025072/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-alpago.jpg"
-    },
-    {
-      "comune": "Arsiè",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.arsie.bl.it/c025004/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-arsie.jpg"
-    },
-    {
-      "comune": "Chies d'Alpago",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://www.comune.chiesdalpago.bl.it/albo_on_line",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-chies-d-alpago.jpg"
-    },
-    {
-      "comune": "Fonzaso",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.fonzaso.bl.it/c025022/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": ""
-    },
-    {
-      "comune": "La Valle Agordina",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.lavalleagordina.bl.it/c025027/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-la-valle-agordina.jpg"
-    },
-    {
-      "comune": "Lamon",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.lamon.bl.it/c025026/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-lamon.jpg"
-    },
-    {
-      "comune": "Ospitale di Cadore",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.ospitaledicadore.bl.it/c025035/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-ospitale-di-cadore.jpg"
-    },
-    {
-      "comune": "Ponte nelle Alpi",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizionline.comune.pontenellealpi.bl.it/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-ponte-nelle-alpi.jpg"
-    },
-    {
-      "comune": "Tambre",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "http://sac5.halleysac.it/c025060/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-tambre.jpg"
-    },
-    {
-      "comune": "Val di Zoldo",
-      "sigla": "BL",
-      "provincia": "Belluno",
-      "albo": "https://servizi.comune.valdizoldo.bl.it/ServiziOnLine/Istanze/landingIstanza?Id=22",
-      "dal": "2026-11-16",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-val-di-zoldo.jpg"
     }
   ]
 }
