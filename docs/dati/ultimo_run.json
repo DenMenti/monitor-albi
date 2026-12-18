@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-18_1019",
-  "esito": "79 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 44 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-18_1019.xlsx",
+  "quando": "2026-12-18_1058",
+  "esito": "79 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-18_1058.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3739,6 +3739,28 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Provaglio Val Sabbia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboprovagliovs",
+      "dal": "2026-12-17",
+      "pagine": 1,
+      "letti": 12,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-17",
+      "pagine": 1,
+      "letti": 13,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Acquafredda",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -3885,8 +3907,7 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-comezzano-cizzago.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Corte Franca",
@@ -3975,7 +3996,8 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BS-gianico.jpg"
     },
     {
       "comune": "Irma",
@@ -4158,28 +4180,6 @@
       "screenshot": "BS-pontoglio.jpg"
     },
     {
-      "comune": "Provaglio Val Sabbia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboprovagliovs",
-      "dal": "2026-12-17",
-      "pagine": 1,
-      "letti": 12,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-17",
-      "pagine": 1,
-      "letti": 13,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "San Zeno Naviglio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4341,7 +4341,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-ospitale-di-cadore.jpg"
     },
     {
       "comune": "Ponte nelle Alpi",
