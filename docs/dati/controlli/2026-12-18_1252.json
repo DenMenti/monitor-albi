@@ -1,0 +1,192 @@
+{
+  "quando": "2026-12-18_1252",
+  "esito": "11 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-18_1252.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Castenedolo|2026-12-18||Numero pubblicazione 1600 Mittente LAVORI PUBBLICI E SERVIZI COMUNALI Tipo Deter",
+      "comune": "Castenedolo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1600 Mittente LAVORI PUBBLICI E SERVIZI COMUNALI Tipo Determina Oggetto Affidamento diretto servizio di manutenzione straordinaria dell'impianto elevatore installato presso il Municipio Comunale. CIG BE595DEC67 N.Registro generale 995 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://halleyweb.com/c017043/mc/mc_p_dettaglio.php?id_pubbl=29655",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corte Franca|2026-12-17||Numero pubblicazione 2157 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2157 Mittente Comune di Corte Franca Tipo Determinazione Oggetto DETERMINAZIONE A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. A), DEL D.LGS. N. 36/2023, ALLA DITTA IDRAULICA BETTINZANA ANDREA, DEI LAVORI DI RIPRISTINO DELLE PERDITE IDRICHE PRESSO IL CIMITERO COMUNALE DI TIMOLINE, MEDIANTE OPERE IDRAULICHE ED EDILI - CIG: BE222E98C6 N.Registro generale 585 Data registro generale 15/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "affidamento",
+        "lavor",
+        "ripristin"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17432",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corte Franca|2026-12-17||Numero pubblicazione 2153 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2153 Mittente Comune di Corte Franca Tipo Determinazione Oggetto AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. A), DEL D.LGS. N. 36/2023, ALLA DITTA A. COSTRUZIONI DI ARCHETTI GUIDO PER INTERVENTI DI RIPRISTINO E SISTEMAZIONE DELLE TUBAZIONI DELLE ACQUE CHIARE E DEI SANITARI PRESSO LA PALESTRA COMUNALE.CIG BE133B4269 N.Registro generale 581 Data registro generale 15/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "affidamento",
+        "ripristin"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17428",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1684 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1684 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto CIG:BE593AAAFA -AFFIDAMENTO SERVIZIO DI GUARDIANIA, PULIZIA, CUSTODIA, SORVEGLIANZA E MANUTENZIONE PALESTRA COMUNALE ED ANNESSI DI VIA OLIMPIA, MANUTENZIONE AREA VERDE DEL CENTRO SPORTIVO COMUNALE DI VIA OLIMPIA, SPOGLIATOI TENNIS VIA OLIMPIA, PULIZIA PALESTRA PLESSO SCOLASTICO DI VIA OLIMPIA PER SEI MESI DAL 01/01/2027 AL 30/06/2027 Numero atto 7 Data atto 18/12/2026 N.Registro generale 983 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36644",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1683 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1683 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto CIG: BE37FC2997 - AFFIDAMENTO SERVIZIO DI GESTIONE, CUSTODIA E MANUTENZIONE DEI CAMPI DI CALCIO IN ERBA E IN SINTETICO, TRIBUNE E ANNESSI COMUNALI DI VIA OLIMPIA DAL 01/01/2027 AL 30/06/2027 ALLA SOCIETÀ ALSEA GESTIONI S.R.L Numero atto 6 Data atto 18/12/2026 N.Registro generale 982 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36643",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1682 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1682 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto ING. SPEDINI FRANCESCO - AFFIDAMENTO SERVIZI TECNICI DI REDAZIONE DEL PROGETTO DI FATTIBILITÀ TECNICO - AMMINISTRATIVA (PFTE) E DEL PROGETTO ESECUTIVO (PE) DEI LAVORI DI ALLARGAMENTO DELLA \"STRADA BAGNOLO\" IN GHEDI - CUP D34E26000200004 - CIG BE34ED8C1B Numero atto 113 Data atto 18/12/2026 N.Registro generale 981 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "esecutivo",
+        "strad",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36642",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1681 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1681 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto NEW G.ENGENEERING S.R.L. - INCARICO DI LAVORI PER INSTALLAZIONE IMPIANTO VIDEOSORVEGLIANZA E SPOSTAMENTO CITOFONO C/O ASILO NIDO L'ABBRACCIO DI VIA PALAZZO - EURO 11.055,00 - CUP D37G26000990004 - CIG BE07AB47B2 Numero atto 112 Data atto 18/12/2026 N.Registro generale 980 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "incarico",
+        "lavor"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36641",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1679 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1679 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto STUDIO AMBIENTE LAVORO E SICUREZZA DI FRIGIONE ING. MARCELLO - CIG BE49F9F6FB - AUTORIZZAZIONE A CONTRARRE E AFFIDAMENTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023 PER L'INCARICO DI PROGETTAZIONE PER LA MESSA A NORMA DELL'IMPIANTO ELETTRICO DI ALIMENTAZIONE PROVVISORIA PER LE FESTE IN PIAZZA TRENTO, IN DERIVAZIONE DAL FABBRICATO \"RINALDINI\" Numero atto 212 Data atto 18/12/2026 N.Registro generale 978 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36639",
+      "allegati": []
+    },
+    {
+      "id": "BS|Iseo|2026-12-18||Numero pubblicazione 1890 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Ap",
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1890 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Approvazione stato avanzamento lavori n. 2 (S.A.L. n. 2) inerente ai lavori relativi all'intervento \"Castello Oldofredi: intervento di restauro conservativo delle facciate degli spazi esterni e allestimento sale museali\" - CUP: F15F21002180006 - CIG B94279BB48 N.Registro generale 1052 Data registro generale 16/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "intervento",
+        "lavor"
+      ],
+      "link": "http://www.halleyweb.com/c017085/mc/mc_p_dettaglio.php?id_pubbl=21715",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ospitaletto|2026-12-17||Numero pubblicazione 1247 Mittente COMUNE DI OSPITALETTO Tipo Determine Oggetto ",
+      "comune": "Ospitaletto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1247 Mittente COMUNE DI OSPITALETTO Tipo Determine Oggetto PNRR M4 C1 I 1.1 FINANZIATO DALL'UNIONE EUROPEA NEXT GENERATION EU - APPALTO INTEGRATO PER LA \"REALIZZAZIONE DEL NUOVO POLO DELL'INFANZIA DI VIA SERLINI - DEMOLIZIONE E RICOSTRUZIONE DELLA SCUOLA DELL'INFANZIA DI VIA SERLINI NEL COMUNE DI OSPITALETTO (BS)\" - CUP C72C22000080006 - CIG 9561766AE9 - APPROVAZIONE STATO DI AVANZAMENTO DEI LAVORI N. 5 BIS E CERTIFICATO DI PAGAMENTO STRAORDINARIO PER REVISIONE PREZZI Numero atto 45 Data atto 17/12/2026 N.Registro generale 674 Data registro generale 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "appalto",
+        "lavor"
+      ],
+      "link": "https://www.halleyweb.com/c017127/mc/mc_p_dettaglio.php?id_pubbl=19223",
+      "allegati": []
+    },
+    {
+      "id": "BS|Passirano|2026-12-17||DETERMINA A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI ASSISTEN",
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "DETERMINA A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI ASSISTENZA E MANUTENZIONE SOFTWARE DEGLI APPLICATIVI HALLEY INFORMATICA S.R.L. E DEI RELATIVI WEB SERVICE PER L'ANNO 2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "http://www.halleyweb.com/c017136/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc017136%2Fhh%2Findex.php",
+      "allegati": []
+    }
+  ]
+}

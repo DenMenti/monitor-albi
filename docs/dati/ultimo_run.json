@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-18_1214",
-  "esito": "79 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 42 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-18_1214.xlsx",
+  "quando": "2026-12-18_1252",
+  "esito": "90 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 11 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-18_1252.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -1329,6 +1329,190 @@
         "progett"
       ],
       "link": "https://serle.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1487652?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Castenedolo|2026-12-18||Numero pubblicazione 1600 Mittente LAVORI PUBBLICI E SERVIZI COMUNALI Tipo Deter",
+      "comune": "Castenedolo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1600 Mittente LAVORI PUBBLICI E SERVIZI COMUNALI Tipo Determina Oggetto Affidamento diretto servizio di manutenzione straordinaria dell'impianto elevatore installato presso il Municipio Comunale. CIG BE595DEC67 N.Registro generale 995 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://halleyweb.com/c017043/mc/mc_p_dettaglio.php?id_pubbl=29655",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corte Franca|2026-12-17||Numero pubblicazione 2157 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2157 Mittente Comune di Corte Franca Tipo Determinazione Oggetto DETERMINAZIONE A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. A), DEL D.LGS. N. 36/2023, ALLA DITTA IDRAULICA BETTINZANA ANDREA, DEI LAVORI DI RIPRISTINO DELLE PERDITE IDRICHE PRESSO IL CIMITERO COMUNALE DI TIMOLINE, MEDIANTE OPERE IDRAULICHE ED EDILI - CIG: BE222E98C6 N.Registro generale 585 Data registro generale 15/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "affidamento",
+        "lavor",
+        "ripristin"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17432",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corte Franca|2026-12-17||Numero pubblicazione 2153 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2153 Mittente Comune di Corte Franca Tipo Determinazione Oggetto AFFIDAMENTO DIRETTO, AI SENSI DELL'ART. 50, COMMA 1, LETT. A), DEL D.LGS. N. 36/2023, ALLA DITTA A. COSTRUZIONI DI ARCHETTI GUIDO PER INTERVENTI DI RIPRISTINO E SISTEMAZIONE DELLE TUBAZIONI DELLE ACQUE CHIARE E DEI SANITARI PRESSO LA PALESTRA COMUNALE.CIG BE133B4269 N.Registro generale 581 Data registro generale 15/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "affidamento",
+        "ripristin"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17428",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1684 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1684 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto CIG:BE593AAAFA -AFFIDAMENTO SERVIZIO DI GUARDIANIA, PULIZIA, CUSTODIA, SORVEGLIANZA E MANUTENZIONE PALESTRA COMUNALE ED ANNESSI DI VIA OLIMPIA, MANUTENZIONE AREA VERDE DEL CENTRO SPORTIVO COMUNALE DI VIA OLIMPIA, SPOGLIATOI TENNIS VIA OLIMPIA, PULIZIA PALESTRA PLESSO SCOLASTICO DI VIA OLIMPIA PER SEI MESI DAL 01/01/2027 AL 30/06/2027 Numero atto 7 Data atto 18/12/2026 N.Registro generale 983 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36644",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1683 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1683 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto CIG: BE37FC2997 - AFFIDAMENTO SERVIZIO DI GESTIONE, CUSTODIA E MANUTENZIONE DEI CAMPI DI CALCIO IN ERBA E IN SINTETICO, TRIBUNE E ANNESSI COMUNALI DI VIA OLIMPIA DAL 01/01/2027 AL 30/06/2027 ALLA SOCIETÀ ALSEA GESTIONI S.R.L Numero atto 6 Data atto 18/12/2026 N.Registro generale 982 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36643",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1682 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1682 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto ING. SPEDINI FRANCESCO - AFFIDAMENTO SERVIZI TECNICI DI REDAZIONE DEL PROGETTO DI FATTIBILITÀ TECNICO - AMMINISTRATIVA (PFTE) E DEL PROGETTO ESECUTIVO (PE) DEI LAVORI DI ALLARGAMENTO DELLA \"STRADA BAGNOLO\" IN GHEDI - CUP D34E26000200004 - CIG BE34ED8C1B Numero atto 113 Data atto 18/12/2026 N.Registro generale 981 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "progetto",
+        "esecutivo",
+        "strad",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36642",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1681 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1681 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto NEW G.ENGENEERING S.R.L. - INCARICO DI LAVORI PER INSTALLAZIONE IMPIANTO VIDEOSORVEGLIANZA E SPOSTAMENTO CITOFONO C/O ASILO NIDO L'ABBRACCIO DI VIA PALAZZO - EURO 11.055,00 - CUP D37G26000990004 - CIG BE07AB47B2 Numero atto 112 Data atto 18/12/2026 N.Registro generale 980 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "incarico",
+        "lavor"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36641",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-18||Numero pubblicazione 1679 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1679 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto STUDIO AMBIENTE LAVORO E SICUREZZA DI FRIGIONE ING. MARCELLO - CIG BE49F9F6FB - AUTORIZZAZIONE A CONTRARRE E AFFIDAMENTO AI SENSI DELL'ART. 50, COMMA 1, LETT. B) DEL D.LGS. 36/2023 PER L'INCARICO DI PROGETTAZIONE PER LA MESSA A NORMA DELL'IMPIANTO ELETTRICO DI ALIMENTAZIONE PROVVISORIA PER LE FESTE IN PIAZZA TRENTO, IN DERIVAZIONE DAL FABBRICATO \"RINALDINI\" Numero atto 212 Data atto 18/12/2026 N.Registro generale 978 Data registro generale 18/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36639",
+      "allegati": []
+    },
+    {
+      "id": "BS|Iseo|2026-12-18||Numero pubblicazione 1890 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Ap",
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1890 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Approvazione stato avanzamento lavori n. 2 (S.A.L. n. 2) inerente ai lavori relativi all'intervento \"Castello Oldofredi: intervento di restauro conservativo delle facciate degli spazi esterni e allestimento sale museali\" - CUP: F15F21002180006 - CIG B94279BB48 N.Registro generale 1052 Data registro generale 16/12/2026 Data inizio 18/12/2026 Data fine 02/01/2027",
+      "parole": [
+        "intervento",
+        "lavor"
+      ],
+      "link": "http://www.halleyweb.com/c017085/mc/mc_p_dettaglio.php?id_pubbl=21715",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ospitaletto|2026-12-17||Numero pubblicazione 1247 Mittente COMUNE DI OSPITALETTO Tipo Determine Oggetto ",
+      "comune": "Ospitaletto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1247 Mittente COMUNE DI OSPITALETTO Tipo Determine Oggetto PNRR M4 C1 I 1.1 FINANZIATO DALL'UNIONE EUROPEA NEXT GENERATION EU - APPALTO INTEGRATO PER LA \"REALIZZAZIONE DEL NUOVO POLO DELL'INFANZIA DI VIA SERLINI - DEMOLIZIONE E RICOSTRUZIONE DELLA SCUOLA DELL'INFANZIA DI VIA SERLINI NEL COMUNE DI OSPITALETTO (BS)\" - CUP C72C22000080006 - CIG 9561766AE9 - APPROVAZIONE STATO DI AVANZAMENTO DEI LAVORI N. 5 BIS E CERTIFICATO DI PAGAMENTO STRAORDINARIO PER REVISIONE PREZZI Numero atto 45 Data atto 17/12/2026 N.Registro generale 674 Data registro generale 17/12/2026 Data inizio 17/12/2026 Data fine 01/01/2027",
+      "parole": [
+        "appalto",
+        "lavor"
+      ],
+      "link": "https://www.halleyweb.com/c017127/mc/mc_p_dettaglio.php?id_pubbl=19223",
+      "allegati": []
+    },
+    {
+      "id": "BS|Passirano|2026-12-17||DETERMINA A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI ASSISTEN",
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-17",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "DETERMINA A CONTRARRE E CONTESTUALE AFFIDAMENTO DIRETTO DEL SERVIZIO DI ASSISTENZA E MANUTENZIONE SOFTWARE DEGLI APPLICATIVI HALLEY INFORMATICA S.R.L. E DEI RELATIVI WEB SERVICE PER L'ANNO 2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "http://www.halleyweb.com/c017136/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc017136%2Fhh%2Findex.php",
       "allegati": []
     }
   ],
@@ -3766,14 +3950,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017001/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-acquafredda.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Adro",
@@ -3784,8 +3964,8 @@
       "pagine": 0,
       "letti": 0,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "esito": "Errore: pagina vuota o non caricata",
+      "diagnosi": "pagina vuota o non caricata",
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-adro.jpg"
@@ -3796,14 +3976,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017017/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-berzo-inferiore.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Braone",
@@ -3811,14 +3987,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017027/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 3,
+      "letti": 21,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-braone.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Castenedolo",
@@ -3826,14 +3998,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017043/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017043",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-castenedolo.jpg"
+      "pagine": 4,
+      "letti": 32,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Cellatica",
@@ -3841,14 +4009,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017048/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cellatica.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cigole",
@@ -3856,14 +4020,10 @@
       "provincia": "Brescia",
       "albo": "https://cigole.halleyweb.it/c017053/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cigole.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Cimbergo",
@@ -3871,14 +4031,10 @@
       "provincia": "Brescia",
       "albo": "http://halleyweb.com/c017054/index.php?servizio=304",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-cimbergo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Collebeato",
@@ -3886,14 +4042,10 @@
       "provincia": "Brescia",
       "albo": "https://collebeato.halleyweb.it/c017057/mc/mc_p_ricerca.php?noHeaderFooter=1&multiente=c017057",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-collebeato.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Comezzano-Cizzago",
@@ -3901,14 +4053,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017060/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-comezzano-cizzago.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Corte Franca",
@@ -3916,14 +4064,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017062/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-corte-franca.jpg"
+      "pagine": 5,
+      "letti": 35,
+      "trovati": 2,
+      "esito": "OK – 2 trovati"
     },
     {
       "comune": "Fiesse",
@@ -3931,14 +4075,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017071/index.php?servizio=304",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-fiesse.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Gardone Riviera",
@@ -3946,14 +4086,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017074/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gardone-riviera.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Gargnano",
@@ -3961,14 +4097,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017076/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 10,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gargnano.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Ghedi",
@@ -3976,14 +4108,10 @@
       "provincia": "Brescia",
       "albo": "https://ghedi.halleyweb.it/c017078/index.php?servizio=304",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ghedi.jpg"
+      "pagine": 3,
+      "letti": 60,
+      "trovati": 5,
+      "esito": "OK – 5 trovati"
     },
     {
       "comune": "Gianico",
@@ -3991,14 +4119,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017079/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-gianico.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Irma",
@@ -4021,14 +4145,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017085/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-iseo.jpg"
+      "pagine": 4,
+      "letti": 28,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Lograto",
@@ -4051,14 +4171,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017095/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 7,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lozio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Magasa",
@@ -4096,14 +4212,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.ospitaletto.bs.it/albo-pretorio",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ospitaletto.jpg"
+      "pagine": 2,
+      "letti": 14,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Palazzolo sull'Oglio",
@@ -4111,14 +4223,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017133/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 7,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-palazzolo-sull-oglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Paratico",
@@ -4126,14 +4234,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017134/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 14,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paratico.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Paspardo",
@@ -4141,14 +4245,10 @@
       "provincia": "Brescia",
       "albo": "https://halleyweb.com/c017135/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 3,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-paspardo.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Passirano",
@@ -4156,14 +4256,10 @@
       "provincia": "Brescia",
       "albo": "https://comune.passirano.bs.it/documenti/2389535/albo-pretorio",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-passirano.jpg"
+      "pagine": 1,
+      "letti": 49,
+      "trovati": 1,
+      "esito": "OK – 1 trovati"
     },
     {
       "comune": "Pontoglio",
@@ -4171,14 +4267,10 @@
       "provincia": "Brescia",
       "albo": "https://www.comune.pontoglio.bs.it/albo-pretorio",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 20,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-pontoglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "San Zeno Naviglio",
@@ -4186,14 +4278,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017173/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 7,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-san-zeno-naviglio.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Tignale",
@@ -4201,14 +4289,10 @@
       "provincia": "Brescia",
       "albo": "http://www.halleyweb.com/c017185/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 7,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tignale.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Tremosine sul Garda",
@@ -4216,14 +4300,10 @@
       "provincia": "Brescia",
       "albo": "https://www.halleyweb.com/c017189/mc/mc_p_ricerca.php",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 2,
+      "letti": 30,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-tremosine-sul-garda.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Valvestino",
@@ -4231,14 +4311,10 @@
       "provincia": "Brescia",
       "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
       "dal": "2026-12-17",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 1,
       "trovati": 0,
-      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-valvestino.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
@@ -4282,8 +4358,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-chies-d-alpago.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Fonzaso",
