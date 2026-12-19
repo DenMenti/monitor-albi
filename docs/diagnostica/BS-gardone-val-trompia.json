@@ -1,0 +1,14 @@
+{
+ "comune": "Gardone Val Trompia",
+ "sigla": "BS",
+ "albo": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373",
+ "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+ "diagnosi": "il sito non risponde (timeout)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
+}

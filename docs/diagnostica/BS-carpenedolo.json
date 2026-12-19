@@ -1,0 +1,14 @@
+{
+ "comune": "Carpenedolo",
+ "sigla": "BS",
+ "albo": "https://carpenedolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/grid/5654",
+ "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+ "diagnosi": "il sito non risponde (timeout)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
+}

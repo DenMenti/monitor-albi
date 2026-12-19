@@ -1,0 +1,14 @@
+{
+ "comune": "Castrezzato",
+ "sigla": "BS",
+ "albo": "https://castrezzato.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio;jsessionid=9C71B59331F395674FDCB2C0253C0924",
+ "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
+ "diagnosi": "il sito non risponde (timeout)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
+}
