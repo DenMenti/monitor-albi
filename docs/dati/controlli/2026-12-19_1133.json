@@ -1,0 +1,112 @@
+{
+  "quando": "2026-12-19_1133",
+  "esito": "6 determine trovate in 85 comuni, 0 allegati. 43 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-19_1133.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BL|Santa Giustina|2026-12-18||Ente Mittente COMUNE DI SANTA GIUSTINA Tipologia Atto Catalogo Documenti/DETERMI",
+      "comune": "Santa Giustina",
+      "sigla": "BL",
+      "provincia": "Belluno",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Ente Mittente COMUNE DI SANTA GIUSTINA Tipologia Atto Catalogo Documenti/DETERMINAZIONI/Determinazioni di Incarico ACCERTAMENTO ENTRATA MANUTENZIONE DEL FABBRICATO SITO IN VIA LASSERAI N. 20, CENSITO AL FG. 19 MAPP. 38, NEL COMUNE DI SANTA GIUSTINA (BL). (DETERMINA/2026/431/17-12-2026) in pubblicazione dal 18-12-2026 al 02-01-2027 (reg. 1078/2026)",
+      "parole": [
+        "incarico",
+        "manutenzione"
+      ],
+      "link": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200473&w3cbt=S",
+      "allegati": []
+    },
+    {
+      "id": "BS|Berzo Demo|2026-12-18|2026/568|DETERMINA A CONTRARRE, AI SENSI DELL’ART. 192 DEL D.LGS. N. 267/2000 E SS.MM.II.",
+      "comune": "Berzo Demo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI DIRIGENZIALI",
+      "numero": "2026/568",
+      "oggetto": "DETERMINA A CONTRARRE, AI SENSI DELL’ART. 192 DEL D.LGS. N. 267/2000 E SS.MM.II. E INDIZIONE DELLA GARA MEDIANTE PROCEDURA NEGOZIATA SENZA BANDO, AI SENSI DELL’ART. 50, CO. 1 LETTERA C) DEL D.LGS. N. 36/2023 E SS.MM.II., DA AGGIUDICARE CON IL CRITERIO DEL MINOR PREZZO EX ART. 108 CO. 1 DEL D.LGS. N. 36/2023 E SS.MM.II., PER L’AFFIDAMENTO DEI LAVORI DI O.C.D.P.C. N. 1026/2023 – ID 1026-2023-BS-520 – “INTERVENTI URGENTI DI RIPRISTINO DELL’ALVEO DEL CORSO D’ACQUA RIM IDENTIFICATO AL N. 15-02-BS001 IN LOC. ‘CARBUNIL’ A CAUSA DEGLI EVENTI METEOROLOGICI AVVENUTI A LUGLIO 2023” SULLA BASE DEL PROGETTO ESECUTIVO EX ART. 41 DEL D.LGS. N. 36/2023 IN COMUNE DI BERZO DEMO (BS) – CUP G48H23001030005.",
+      "parole": [
+        "affidamento",
+        "gara",
+        "progetto",
+        "esecutivo",
+        "procedura negoziata",
+        "lavor",
+        "progett",
+        "ripristin"
+      ],
+      "link": "https://berzodemo.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8591720?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Botticino|2026-12-18|2026/1534|NOMINA DEL RESPONSABILE UNICO DEL PROGETTO E COSTITUZIONE DEL GRUPPO DI LAVORO R",
+      "comune": "Botticino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI",
+      "numero": "2026/1534",
+      "oggetto": "NOMINA DEL RESPONSABILE UNICO DEL PROGETTO E COSTITUZIONE DEL GRUPPO DI LAVORO RELATIVAMENTE AI LAVORI DI RIALVEATURA DEL RETICOLO IDRICO MINORE IN VIA CAVE E ADEGUAMENTO DEL SISTEMA FOGNARIO ACQUE BIANCHE E RETICOLO IDRICO MINORE IN VIA CADUTI PIAZZA LOGGIA - CUP G28H26000900004",
+      "parole": [
+        "progetto",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://botticino.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8591287?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Botticino|2026-12-18|2026/1533|NOMINA DEL RESPONSABILE UNICO DEL PROGETTO E COSTITUZIONE DEL GRUPPO DI LAVORO R",
+      "comune": "Botticino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONI",
+      "numero": "2026/1533",
+      "oggetto": "NOMINA DEL RESPONSABILE UNICO DEL PROGETTO E COSTITUZIONE DEL GRUPPO DI LAVORO RELATIVAMENTE AI LAVORI DI \"REALIZZAZIONE DI NUOVO MURO DI CONTENIMENTO PRESSO L'IMMOBILE \"CASA DEGLI ALPINI DI BOTTICINO MATTINA” CUP G25E26000200004",
+      "parole": [
+        "progetto",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://botticino.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/8591127?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Calvisano|2026-12-18|2026/946|DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA",
+      "comune": "Calvisano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "DETERMINE / DETERMINAZIONE",
+      "numero": "2026/946",
+      "oggetto": "DETERMINAZIONE A CONTRATTARE E AFFIDAMENTO DIRETTO, AI SENSI DELL’ART. 50, COMMA 1, LETT. A) DEL DLGS N.36/2023, PER SPESE RELATIVE ALLA MANUTENZIONE ORDINARIA IMMOBILI COMUNALI CIG BE082D08DD",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://calvisano.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/4564670?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Gardone Val Trompia|2026-12-18||Ente Mittente COMUNE DI GARDONE VAL TROMPIA Tipologia Atto Catalogo Documenti/DE",
+      "comune": "Gardone Val Trompia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-18",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Ente Mittente COMUNE DI GARDONE VAL TROMPIA Tipologia Atto Catalogo Documenti/DETERMINAZIONI CONTRIBUTO STRAORDINARIO PER IL PROGETTO DI VITA (SPERIMENTAZIONE EX D. LGS.62/2024 – DGR 4794/2025), BENEFICIARI CITTADINI COD. ANPR 41865500 E COD. ANPR 342715776 - ACCERTAMENTO ENTRATA ANNO 2026 E IMPEGNI DI SPESA ANNO 2026 E 2027 (DETERMINA/2026/886/16-12-2026)(AREA SERVIZI ALLA PERSONA - 178) in pubblicazione dal 18-12-2026 al 02-01-2027 (reg. 1428/2026)",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://servizi.comune.gardonevaltrompia.bs.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200373",
+      "allegati": []
+    }
+  ]
+}
