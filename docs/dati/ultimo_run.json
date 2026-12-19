@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-19_1300",
+  "quando": "2026-12-19_1333",
   "esito": "65 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-19_1300.xlsx",
+  "excel": "risultati/determine_2026-12-19_1333.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -3999,7 +3999,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-ospitale-di-cadore.jpg"
     },
     {
       "comune": "Ponte nelle Alpi",
