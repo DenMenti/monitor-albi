@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-20_1757",
-  "esito": "372 determine trovate in 200 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 36 comuni, 0 allegati. 33 albi da controllare a mano. 33 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-20_1757.xlsx",
+  "quando": "2026-12-20_1833",
+  "esito": "372 determine trovate in 200 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 33 comuni, 0 allegati. 32 albi da controllare a mano. 32 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-20_1833.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -8098,6 +8098,39 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Collio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscollio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+      "dal": "2026-12-06",
+      "pagine": 1,
+      "letti": 11,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Provaglio Val Sabbia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboprovagliovs",
+      "dal": "2026-12-06",
+      "pagine": 1,
+      "letti": 8,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-06",
+      "pagine": 1,
+      "letti": 14,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Acquafredda",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -8233,17 +8266,6 @@
       "screenshot": "BS-collebeato.jpg"
     },
     {
-      "comune": "Collio",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscollio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
-      "dal": "2026-12-06",
-      "pagine": 1,
-      "letti": 11,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "Comezzano-Cizzago",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -8330,8 +8352,7 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-ghedi.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Gianico",
@@ -8465,8 +8486,7 @@
       "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-palazzolo-sull-oglio.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Paratico",
@@ -8529,28 +8549,6 @@
       "screenshot": "BS-pontoglio.jpg"
     },
     {
-      "comune": "Provaglio Val Sabbia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboprovagliovs",
-      "dal": "2026-12-06",
-      "pagine": 1,
-      "letti": 8,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-06",
-      "pagine": 1,
-      "letti": 14,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "San Zeno Naviglio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -8601,14 +8599,10 @@
       "provincia": "Brescia",
       "albo": "https://bit.ly/albotrevisobs",
       "dal": "2026-12-06",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 9,
       "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://trevisobresciano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=6184",
-      "screenshot": "BS-treviso-bresciano.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Valvestino",
