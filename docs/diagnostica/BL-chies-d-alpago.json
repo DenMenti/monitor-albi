@@ -1,7 +1,7 @@
 {
- "comune": "Collio",
- "sigla": "BS",
- "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscollio/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+ "comune": "Chies d'Alpago",
+ "sigla": "BL",
+ "albo": "https://www.comune.chiesdalpago.bl.it/albo_on_line",
  "motivo": "TimeoutError: Page.goto: Timeout 45000ms exceeded.",
  "diagnosi": "il sito non risponde (timeout)",
  "stato_http": null,
