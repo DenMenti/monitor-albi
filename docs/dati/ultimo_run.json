@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-22_1104",
-  "esito": "96 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 18 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-22_1104.xlsx",
+  "quando": "2026-12-22_1138",
+  "esito": "96 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-22_1138.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4326,6 +4326,39 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Malonno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.comune.malonno.bs.it/Pages/Albo/",
+      "dal": "2026-12-21",
+      "pagine": 2,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Provaglio Val Sabbia",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/alboprovagliovs",
+      "dal": "2026-12-21",
+      "pagine": 1,
+      "letti": 9,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
+      "comune": "Treviso Bresciano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albotrevisobs",
+      "dal": "2026-12-21",
+      "pagine": 1,
+      "letti": 9,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Adro",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4386,17 +4419,6 @@
       "screenshot": "BS-magasa.jpg"
     },
     {
-      "comune": "Malonno",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.comune.malonno.bs.it/Pages/Albo/",
-      "dal": "2026-12-21",
-      "pagine": 2,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "Marmentino",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4410,28 +4432,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-marmentino.jpg"
-    },
-    {
-      "comune": "Provaglio Val Sabbia",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/alboprovagliovs",
-      "dal": "2026-12-21",
-      "pagine": 1,
-      "letti": 9,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Treviso Bresciano",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albotrevisobs",
-      "dal": "2026-12-21",
-      "pagine": 1,
-      "letti": 9,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
