@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-23_1134",
-  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 16 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-23_1134.xlsx",
+  "quando": "2026-12-23_1207",
+  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-23_1207.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4900,6 +4900,17 @@
       "screenshot": "BS-valvestino.jpg"
     },
     {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-22",
+      "pagine": 2,
+      "letti": 22,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Adro",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4941,7 +4952,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BS-lograto.jpg"
     },
     {
       "comune": "Magasa",
@@ -4972,17 +4984,6 @@
       "diag_stato": null,
       "diag_url": "",
       "screenshot": "BS-marmentino.jpg"
-    },
-    {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-22",
-      "pagine": 2,
-      "letti": 22,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
