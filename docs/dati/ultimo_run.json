@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-23_1057",
-  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 13 determine trovate in 44 comuni, 0 allegati. 17 albi da controllare a mano. 16 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-23_1057.xlsx",
+  "quando": "2026-12-23_1134",
+  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 16 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-23_1134.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4599,21 +4599,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Adro",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-23",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-adro.jpg"
-    },
-    {
       "comune": "Berzo Inferiore",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4768,21 +4753,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Irma",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.studiok.it/irma/albo/index.php",
-      "dal": "2026-11-23",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-irma.jpg"
-    },
-    {
       "comune": "Iseo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4794,21 +4764,6 @@
       "esito": "OK – 6 trovati"
     },
     {
-      "comune": "Lograto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
-      "dal": "2026-11-23",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lograto.jpg"
-    },
-    {
       "comune": "Lozio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4818,36 +4773,6 @@
       "letti": 7,
       "trovati": 0,
       "esito": "OK – 0 trovati"
-    },
-    {
-      "comune": "Magasa",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
-      "dal": "2026-11-23",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-magasa.jpg"
-    },
-    {
-      "comune": "Marmentino",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
-      "dal": "2026-11-23",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-marmentino.jpg"
     },
     {
       "comune": "Ospitaletto",
@@ -4916,21 +4841,6 @@
       "esito": "OK – 2 trovati"
     },
     {
-      "comune": "Sabbio Chiese",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albosabbio",
-      "dal": "2026-12-22",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://sabbio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1084",
-      "screenshot": "BS-sabbio-chiese.jpg"
-    },
-    {
       "comune": "San Zeno Naviglio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4988,6 +4898,91 @@
       "diag_stato": 200,
       "diag_url": "http://halleyweb.com/c017194/mc/mc_p_ricerca.php",
       "screenshot": "BS-valvestino.jpg"
+    },
+    {
+      "comune": "Adro",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
+      "dal": "2026-11-23",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+      "diag_stato": null,
+      "diag_url": "chrome-error://chromewebdata/",
+      "screenshot": "BS-adro.jpg"
+    },
+    {
+      "comune": "Irma",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.studiok.it/irma/albo/index.php",
+      "dal": "2026-11-23",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-irma.jpg"
+    },
+    {
+      "comune": "Lograto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
+      "dal": "2026-11-23",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": ""
+    },
+    {
+      "comune": "Magasa",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
+      "dal": "2026-11-23",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-magasa.jpg"
+    },
+    {
+      "comune": "Marmentino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
+      "dal": "2026-11-23",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-marmentino.jpg"
+    },
+    {
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albosabbio",
+      "dal": "2026-12-22",
+      "pagine": 2,
+      "letti": 22,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
@@ -5076,7 +5071,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-lamon.jpg"
     },
     {
       "comune": "Ospitale di Cadore",
