@@ -2,13 +2,13 @@
  "comune": "Valvestino",
  "sigla": "BS",
  "albo": "http://halleyweb.com/c017194/index.php?servizio=304",
- "motivo": "nessuna riga letta",
- "diagnosi": "l'albo risulta vuoto in questo momento",
- "stato_http": 200,
- "url": "http://halleyweb.com/c017194/mc/mc_p_ricerca.php",
- "titolo": "COMUNE DI VALVESTINO (BS)",
- "testo": "Vai al Contenuto Vai alla navigazione del sito Albo pretorio Cerca Storico Numero pubblicazione Numero atto ▼Data inizio Data fine Nessuna pubblicazione estratta Per leggere i file firmati digitalmente (estensione '.p7m') è necessario aver installato il software Dike (download) Istruzioni per l'apertura di un file con firma digitale",
- "tabelle": 1,
- "link": 21,
- "frame": []
+ "motivo": "Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.halleyweb.com/c017194/index.php?servizio=304",
+ "diagnosi": "il sito rifiuta la connessione dai server online: va controllato dal PC (versione Windows)",
+ "stato_http": null,
+ "url": "",
+ "titolo": "",
+ "testo": "",
+ "frame": [],
+ "tabelle": 0,
+ "link": 0
 }
