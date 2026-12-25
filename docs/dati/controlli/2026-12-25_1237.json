@@ -1,0 +1,43 @@
+{
+  "quando": "2026-12-25_1237",
+  "esito": "2 determine trovate in 43 comuni, 0 allegati. 16 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-25_1237.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Collebeato|2026-12-24||Numero pubblicazione 797 Mittente COMUNE DI COLLEBEATO Tipo Determinazione Ogget",
+      "comune": "Collebeato",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-24",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 797 Mittente COMUNE DI COLLEBEATO Tipo Determinazione Oggetto PROGETTO SAI \"NUOVI VICINI\" CIG. CIG B28218E310. CUP D19G23001680005. PROROGA TECNICA PER IL PERIODO 01/01/2027-28/02/2027 N.Registro generale 453 Data registro generale 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://collebeato.halleyweb.it/c017057/mc/mc_p_dettaglio.php?id_pubbl=9706",
+      "allegati": []
+    },
+    {
+      "id": "BS|Gianico|2026-12-24||Numero pubblicazione 540 Mittente COMUNE DI GIANICO Tipo Determina Oggetto AGGIU",
+      "comune": "Gianico",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-24",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 540 Mittente COMUNE DI GIANICO Tipo Determina Oggetto AGGIUDICAZIONE E AFFIDAMENTO DELL' INCARICO PROFESSIONALE PER SERVIZIO REDAZIONE ATTESTATO DI PRESTAZIONE ENERGETICA \"POLO INFANZIA GIANICO. PROGETTO PER LA DEMOLIZIONE E SUCCESSIVA RICOSTRUZIONE DELLA SCUOLA DELL'INFANZIA A. MANZONI DI GIANICO\". CIG BE744D61F6 N.Registro generale 289 Data registro generale 24/12/2026 Data inizio 24/12/2026 Data fine 08/01/2027",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "progetto",
+        "aggiudicazione",
+        "progett"
+      ],
+      "link": "https://www.halleyweb.com/c017079/mc/mc_p_dettaglio.php?id_pubbl=4311",
+      "allegati": []
+    }
+  ]
+}
