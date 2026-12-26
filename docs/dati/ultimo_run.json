@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-26_2007",
+  "quando": "2026-12-26_2030",
   "esito": "135 determine trovate in 60 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 10 comuni, 0 allegati. 10 albi da controllare a mano. 10 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-26_2007.xlsx",
+  "excel": "risultati/determine_2026-12-26_2030.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -2881,8 +2881,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-arsie.jpg"
+      "diag_url": ""
     },
     {
       "comune": "Chies d'Alpago",
