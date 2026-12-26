@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-26_1037",
-  "esito": "0 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 17 comuni, 0 allegati. 16 albi da controllare a mano. 16 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-26_1037.xlsx",
+  "quando": "2026-12-26_1112",
+  "esito": "0 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 16 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-26_1112.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [],
@@ -2725,6 +2725,17 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Muscoline",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://bit.ly/albomuscoline",
+      "dal": "2026-12-25",
+      "pagine": 1,
+      "letti": 20,
+      "trovati": 0,
+      "esito": "OK – 0 trovati"
+    },
+    {
       "comune": "Brescia",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -2800,30 +2811,15 @@
       "screenshot": "BS-marmentino.jpg"
     },
     {
-      "comune": "Muscoline",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://bit.ly/albomuscoline",
-      "dal": "2026-12-25",
-      "pagine": 1,
-      "letti": 20,
-      "trovati": 0,
-      "esito": "OK – 0 trovati"
-    },
-    {
       "comune": "Sabbio Chiese",
       "sigla": "BS",
       "provincia": "Brescia",
       "albo": "https://bit.ly/albosabbio",
       "dal": "2026-12-25",
-      "pagine": 0,
-      "letti": 0,
+      "pagine": 1,
+      "letti": 18,
       "trovati": 0,
-      "esito": "Nessuna riga letta: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": 200,
-      "diag_url": "https://sabbio.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-albo-pretorio?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1084",
-      "screenshot": "BS-sabbio-chiese.jpg"
+      "esito": "OK – 0 trovati"
     },
     {
       "comune": "Alpago",
