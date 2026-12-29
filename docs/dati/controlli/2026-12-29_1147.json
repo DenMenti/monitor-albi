@@ -1,0 +1,60 @@
+{
+  "quando": "2026-12-29_1147",
+  "esito": "3 determine trovate in 43 comuni, 0 allegati. 16 albi da controllare a mano. 16 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-29_1147.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Gardone Riviera|2026-12-29||Numero pubblicazione 845 Mittente COMUNE DI GARDONE RIVIERA Tipo Determine Ogget",
+      "comune": "Gardone Riviera",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-29",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 845 Mittente COMUNE DI GARDONE RIVIERA Tipo Determine Oggetto Approvazione in linea tecnica del progetto di fattibilità tecnico-economica per lavori di ripristino muro di sostegno e ringhiera in via Portizzolo danneggiati a seguito di sinistro stradale avvenuto in data 26/09/2026. Numero atto 126 Data atto 29/12/2026 Data inizio 29/12/2026 Data fine 13/01/2027",
+      "parole": [
+        "progetto",
+        "strad",
+        "lavor",
+        "progett",
+        "ripristin"
+      ],
+      "link": "http://www.halleyweb.com/c017074/mc/mc_p_dettaglio.php?id_pubbl=13766",
+      "allegati": []
+    },
+    {
+      "id": "BS|Paspardo|2026-12-28||Numero pubblicazione 331 Mittente Comune di Paspardo Tipo Determina Oggetto Forn",
+      "comune": "Paspardo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-28",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 331 Mittente Comune di Paspardo Tipo Determina Oggetto Fornitura targa per pubblicizzazione contributo regionale \"Intervento di riqualificazione energetica edificio di proprietà comunale adibito a scuole elementari e medie in Comune di Paspardo (BS)\" - CUP: I64D23002100002 - CIG: BE4584770D Numero atto 137 Data atto 14/12/2026 Data inizio 28/12/2026 Data fine 12/01/2027",
+      "parole": [
+        "intervento",
+        "edificio"
+      ],
+      "link": "https://halleyweb.com/c017135/mc/mc_p_dettaglio.php?id_pubbl=658",
+      "allegati": []
+    },
+    {
+      "id": "BS|Valvestino|2026-12-28||Numero pubblicazione 198 Mittente Comune di Valvestino Tipo Determinazione Ogget",
+      "comune": "Valvestino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-28",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 198 Mittente Comune di Valvestino Tipo Determinazione Oggetto FORNITURA MATERIALE AD USO MANUTENZIONE STRADA (sale per disgelo). DETERMINA A CONTRARRE ED AFFIDAMENTO DIRETTO. Numero atto 32 Data atto 30/11/2026 Data inizio 28/12/2026 Data fine 12/01/2027",
+      "parole": [
+        "affidamento",
+        "strad",
+        "manutenzione"
+      ],
+      "link": "http://halleyweb.com/c017194/mc/mc_p_dettaglio.php?id_pubbl=812",
+      "allegati": []
+    }
+  ]
+}
