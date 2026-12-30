@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-30_1212",
-  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 15 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-30_1212.xlsx",
+  "quando": "2026-12-30_1249",
+  "esito": "128 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 15 comuni, 0 allegati. 15 albi da controllare a mano. 14 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-30_1249.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -4599,21 +4599,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Adro",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: pagina vuota o non caricata",
-      "diagnosi": "pagina vuota o non caricata",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-adro.jpg"
-    },
-    {
       "comune": "Berzo Inferiore",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4768,21 +4753,6 @@
       "esito": "OK – 0 trovati"
     },
     {
-      "comune": "Irma",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.studiok.it/irma/albo/index.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-irma.jpg"
-    },
-    {
       "comune": "Iseo",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4794,21 +4764,6 @@
       "esito": "OK – 7 trovati"
     },
     {
-      "comune": "Lograto",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-lograto.jpg"
-    },
-    {
       "comune": "Lozio",
       "sigla": "BS",
       "provincia": "Brescia",
@@ -4818,36 +4773,6 @@
       "letti": 14,
       "trovati": 1,
       "esito": "OK – 1 trovati"
-    },
-    {
-      "comune": "Magasa",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-magasa.jpg"
-    },
-    {
-      "comune": "Marmentino",
-      "sigla": "BS",
-      "provincia": "Brescia",
-      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
-      "dal": "2026-11-30",
-      "pagine": 0,
-      "letti": 0,
-      "trovati": 0,
-      "esito": "Errore: il sito non risponde (timeout)",
-      "diagnosi": "il sito non risponde (timeout)",
-      "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BS-marmentino.jpg"
     },
     {
       "comune": "Ospitaletto",
@@ -4960,6 +4885,80 @@
       "esito": "OK – 0 trovati"
     },
     {
+      "comune": "Adro",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://www.halleyegov.it/c017002/mc/mc_p_ricerca.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
+      "diagnosi": "pagina senza elenco: forse è un menu, serve il link alla lista degli atti",
+      "diag_stato": null,
+      "diag_url": "chrome-error://chromewebdata/",
+      "screenshot": "BS-adro.jpg"
+    },
+    {
+      "comune": "Irma",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.studiok.it/irma/albo/index.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-irma.jpg"
+    },
+    {
+      "comune": "Lograto",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/lograto/albo/index.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": ""
+    },
+    {
+      "comune": "Magasa",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "http://www.studiok.it/comuni/magasa/albo/albo_lista.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-magasa.jpg"
+    },
+    {
+      "comune": "Marmentino",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "albo": "https://albo.apkappa.it/marmentino/albo/index.php",
+      "dal": "2026-11-30",
+      "pagine": 0,
+      "letti": 0,
+      "trovati": 0,
+      "esito": "Errore: il sito non risponde (timeout)",
+      "diagnosi": "il sito non risponde (timeout)",
+      "diag_stato": null,
+      "diag_url": "",
+      "screenshot": "BS-marmentino.jpg"
+    },
+    {
       "comune": "Alpago",
       "sigla": "BL",
       "provincia": "Belluno",
@@ -5016,8 +5015,7 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": "",
-      "screenshot": "BL-fonzaso.jpg"
+      "diag_url": ""
     },
     {
       "comune": "La Valle Agordina",
