@@ -1,0 +1,25 @@
+{
+  "quando": "2026-12-30_1134",
+  "esito": "1 determine trovate in 43 comuni, 0 allegati. 42 albi da controllare a mano. 42 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2026-12-30_1134.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Sabbio Chiese|2026-12-30|2026/526|DETERMINA A CONTRARRE E DI AGGIUDICAZIONE MEDIANTE AFFIDAMENTO AI SENSI L’ART. 5",
+      "comune": "Sabbio Chiese",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-30",
+      "tipo": "ATTI AMMINISTRATIVI / DETERMINAZIONE",
+      "numero": "2026/526",
+      "oggetto": "DETERMINA A CONTRARRE E DI AGGIUDICAZIONE MEDIANTE AFFIDAMENTO AI SENSI L’ART. 50 COMMA 1 LETTERE A) E B) DEL D. LGS. N. 36 DEL 31 MARZO 2023 SERVIZIO MANUTENZIONE AREE VERDI E SERVIZI CONNESSI PRESA D'ATTO OPERATORI ECONOMICI INCARICATI STAGIONE INVERNALE 2026-2027",
+      "parole": [
+        "affidamento",
+        "aggiudicazione",
+        "manutenzione"
+      ],
+      "link": "https://sabbio.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/1496113?p_p_state=pop_up",
+      "allegati": []
+    }
+  ]
+}
