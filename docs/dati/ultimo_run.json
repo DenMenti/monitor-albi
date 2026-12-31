@@ -1,7 +1,7 @@
 {
-  "quando": "2026-12-31_1233",
+  "quando": "2026-12-31_1306",
   "esito": "134 determine trovate in 260 comuni, 0 allegati (più giri consecutivi). Questo giro: 0 determine trovate in 14 comuni, 0 allegati. 14 albi da controllare a mano. 14 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
-  "excel": "risultati/determine_2026-12-31_1233.xlsx",
+  "excel": "risultati/determine_2026-12-31_1306.xlsx",
   "zip": "",
   "cartella": "",
   "risultati": [
@@ -5109,7 +5109,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-alpago.jpg"
     },
     {
       "comune": "Arsiè",
@@ -5228,7 +5229,8 @@
       "esito": "Errore: il sito non risponde (timeout)",
       "diagnosi": "il sito non risponde (timeout)",
       "diag_stato": null,
-      "diag_url": ""
+      "diag_url": "",
+      "screenshot": "BL-tambre.jpg"
     },
     {
       "comune": "Val di Zoldo",
