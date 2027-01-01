@@ -1,0 +1,156 @@
+{
+  "quando": "2027-01-01_1158",
+  "esito": "9 determine trovate in 42 comuni, 0 allegati. 15 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2027-01-01_1158.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Corte Franca|2026-12-31||Numero pubblicazione 2225 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2225 Mittente Comune di Corte Franca Tipo Determinazione Oggetto AFFIDAMENTO DIRETTO EX ART. 50, COMMA 1, LETT. A) DEL D.LGS. N. 36/2023 ALL'OPERATORE ECONOMICO ELETTROTECNICA SEBINA SNC DEI LAVORI DI COMPLETAMENTO RECINZIONE E CANCELLO ELETTRICO PRESSO LO SKATE PARK E DI MANUTENZIONE ORDINARIA E SISTEMAZIONE DEGLI ATTRAVERSAMENTI PEDONALI LUNGO LA STRADA PROVINCIALE. PROCEDURA SINTEL ID 227951350 - CIG:BE5DCC3D6E N.Registro generale 604 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "strad",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17500",
+      "allegati": []
+    },
+    {
+      "id": "BS|Corte Franca|2026-12-31||Numero pubblicazione 2224 Mittente Comune di Corte Franca Tipo Determinazione Og",
+      "comune": "Corte Franca",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2224 Mittente Comune di Corte Franca Tipo Determinazione Oggetto AFFIDAMENTO DIRETTO EX ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 ALL'OPERATORE ECONOMICO HAPPY GARDEN DEL SERVIZIO DI MANUTENZIONE STRAORDINARIA DEL VERDE PUBBLICO SUL TERRITORIO COMUNALE (POTATURE, ABBATTIMENTI E SISTEMAZIONE AREE VERDI). PROCEDURA SINTEL ID 228193078 - CIG:BE74291281 N.Registro generale 603 Data registro generale 29/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://halleyweb.com/c017062/mc/mc_p_dettaglio.php?id_pubbl=17499",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-31||Numero pubblicazione 1794 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1794 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto ING. ZUBBI DAVIDE - CIG B08A6EF3D4 - CUP D35F20003220004 - PRESA D'ATTO E RECEPIMENTO DELLE DIMISSIONI / RINUNCIA ALL'INCARICO PROFESSIONALE PER IL COLLAUDO TECNICO AMMINISTRATIVO IN CORSO D'OPERA DEI LAVORI DI RIQUALIFICAZIONE DELLA STRADA DI COLLEGAMENTO GHEDI/BORGOSATOLLO Numero atto 228 Data atto 31/12/2026 N.Registro generale 1060 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "incarico",
+        "strad",
+        "lavor"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36754",
+      "allegati": []
+    },
+    {
+      "id": "BS|Ghedi|2026-12-31||Numero pubblicazione 1789 Mittente Città di Ghedi -Ufficio Segreteria Tipo Deter",
+      "comune": "Ghedi",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 1789 Mittente Città di Ghedi -Ufficio Segreteria Tipo Determina Oggetto ACCERTAMENTO DI ENTRATA RELATIVO AL CAPITOLO 2009/0 \"CONTRIBUTI PER MINORI INTROITI ICI/IMU I CASA E IMMOBILI COMUNALI E ALTRI CONTRIBUTI COMPRESO PROGETTO SPRAR\" - ANNO 2026. Numero atto 73 Data atto 31/12/2026 N.Registro generale 1055 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "progetto",
+        "progett"
+      ],
+      "link": "https://ghedi.halleyweb.it/c017078/mc/mc_p_dettaglio.php?id_pubbl=36749",
+      "allegati": []
+    },
+    {
+      "id": "BS|Iseo|2026-12-31||Numero pubblicazione 2033 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Af",
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2033 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Affidamento ex art. 50, co. 1 lett. b) e 49, c. 3 e 4, del D.Lgs. 36/2023 e s.m. e i. inerente il servizio di manutenzione straordinaria degli impianti di pubblica illuminazione facenti parte del patrimonio del Comune di Iseo - Codice Univoco Appalto Stazione Appaltante COMUNE_ISEO_1508_2026_0206 - CIG: BE8D72C698 N.Registro generale 1162 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "appalto",
+        "manutenzione"
+      ],
+      "link": "http://www.halleyweb.com/c017085/mc/mc_p_dettaglio.php?id_pubbl=21858",
+      "allegati": []
+    },
+    {
+      "id": "BS|Iseo|2026-12-31||Numero pubblicazione 2031 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto De",
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2031 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Decisione a contrarre e contestuale affidamento diretto, ai sensi dell'art. 50, comma 1, lett. b), del D.Lgs. 36/2023, del servizio di somministrazione di lavoro a tempo determinato di tre unità tramite piattaforma MePA - ID procedura 7052933 - CIG BE7BA2E7BF - CUP F19G26000010007 N.Registro generale 1160 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "lavor"
+      ],
+      "link": "http://www.halleyweb.com/c017085/mc/mc_p_dettaglio.php?id_pubbl=21856",
+      "allegati": []
+    },
+    {
+      "id": "BS|Iseo|2026-12-31||Numero pubblicazione 2029 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Af",
+      "comune": "Iseo",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 2029 Mittente COMUNE DI ISEO Tipo Determinazione Oggetto Affidamento contratto derivato all'interno dell'accordo quadro per il servizio di manutenzione e riparazione automezzi comunali opere da meccanico/elettrauto CIG padre: BAB7040C6D - Ordine di esecuzione n. 9 - Codice univoco stazione appaltante: COMUNE_ISEO_1508_2026_0207 - CIG figlio/derivato: BE8ECB7DB5 N.Registro generale 1158 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "http://www.halleyweb.com/c017085/mc/mc_p_dettaglio.php?id_pubbl=21854",
+      "allegati": []
+    },
+    {
+      "id": "BS|Passirano|2026-12-31||EGAF EDIZIONI S.R.L. AFFIDAMENTO DIRETTO PER LA FORNITURA DI PRONTUARI ED APP DE",
+      "comune": "Passirano",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "EGAF EDIZIONI S.R.L. AFFIDAMENTO DIRETTO PER LA FORNITURA DI PRONTUARI ED APP DELLE VIOLAZIONI ALLA CIRCOLAZIONE STRADALE PER IL COMANDO DI POLIZIA LOCALE DI PASSIRANO ANNO 2027. CIG: BE6621D901",
+      "parole": [
+        "affidamento",
+        "strad"
+      ],
+      "link": "http://www.halleyweb.com/c017136/mc/mc_gridev_messi.php?x=&servizio=&bck=http%3A%2F%2Fwww.halleyweb.com%2Fc017136%2Fhh%2Findex.php",
+      "allegati": []
+    },
+    {
+      "id": "BS|Pontoglio|2026-12-31||Numero pubblicazione 954 Mittente COMUNE DI PONTOGLIO Tipo Determinazione Oggett",
+      "comune": "Pontoglio",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2026-12-31",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "Numero pubblicazione 954 Mittente COMUNE DI PONTOGLIO Tipo Determinazione Oggetto DECISIONE A CONTRARRE E CONTESTUALE AFFIDAMENTO PER INTERVENTI DI MANUTENZIONE ELETTRICA PRESSO LA SCUOLA SECONDARIA DI PRIMO GRADO E PRESSO IL PALAZZETTO DELLO SPORT - CIG BE8EC44ECE. Numero atto 189 Data atto 31/12/2026 N.Registro generale 488 Data registro generale 31/12/2026 Data inizio 31/12/2026 Data fine 15/01/2027",
+      "parole": [
+        "affidamento",
+        "manutenzione"
+      ],
+      "link": "https://www.halleyweb.com/c017150/mc/mc_p_dettaglio.php?id_pubbl=3167",
+      "allegati": []
+    }
+  ]
+}
