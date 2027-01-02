@@ -1,0 +1,96 @@
+{
+  "quando": "2027-01-02_0955",
+  "esito": "5 determine trovate in 260 comuni, 0 allegati. 23 albi da controllare a mano. 15 siti hanno rifiutato la connessione o non hanno risposto: li riprovo da soli con un altro server.",
+  "excel": "risultati/determine_2027-01-02_0955.xlsx",
+  "zip": "",
+  "risultati": [
+    {
+      "id": "BS|Borno|2027-01-02|2027/2|RIPARAZIONE GUARD-RAIL IN VIA FUNIVIA DANNEGGIATO DA SINISTRO STARDALE MEDIANTE ",
+      "comune": "Borno",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2027-01-02",
+      "tipo": "DETERMINAZIONI / DETERMINAZIONE",
+      "numero": "2027/2",
+      "oggetto": "RIPARAZIONE GUARD-RAIL IN VIA FUNIVIA DANNEGGIATO DA SINISTRO STARDALE MEDIANTE FORNITURA E POSA IN OPERA DI BARRIERA STRADALE IN LEGNO LAMELLARE E ACCIAIO CORTEN - AFFIDAMENTO DIRETTO – CIG: BE7E550FE2",
+      "parole": [
+        "affidamento",
+        "strad"
+      ],
+      "link": "https://borno.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/2152986?p_p_state=pop_up",
+      "allegati": []
+    },
+    {
+      "id": "BS|Isorella|2027-01-02||PUBBLICAZIONE N. 24 BONELLI GEOM CHIARA - AFFIDAMENTO INCARICO PER PROGETTAZION ",
+      "comune": "Isorella",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2027-01-02",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "PUBBLICAZIONE N. 24 BONELLI GEOM CHIARA - AFFIDAMENTO INCARICO PER PROGETTAZION E SVOLGIMENTO FUNZIONE DI RUP LAVORI DI MANUTENZIONE STRAORDINARIA AIUOLA DI VIA CORVIONE SP 24 ALL'INTERNO DEL CENTRO ABITATO Mittente: COMUNE DI ISORELLA Tipo: DETERMINAZIONI Atto n. 10 del 31-12-2026 Registro generale n. 438 del 31-12-2026 Pubblicazione dal 02-01-2027 al 17-01-2027",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "manutenzione",
+        "lavor",
+        "progett"
+      ],
+      "link": "https://www.comune.isorella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg800&freeze=1&P=",
+      "allegati": []
+    },
+    {
+      "id": "BS|Isorella|2027-01-02||PUBBLICAZIONE N. 20 STUDIO TECNICO CIVIESSE PROGETTAZIONI. Aggiudicazione proced",
+      "comune": "Isorella",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2027-01-02",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "PUBBLICAZIONE N. 20 STUDIO TECNICO CIVIESSE PROGETTAZIONI. Aggiudicazione procedura affidamento diretto ai sensi dell'art. 50, comma 1, lett. b) del D.Lgs. n.36/2023 dell'incarico per la progettazione esecutiva (edilizia, strutture e impianti). Riqualificazione del Centro Sportivo esistente Don Battista Colosio. Sintel n. 228712434 Mittente: COMUNE DI ISORELLA Tipo: DETERMINAZIONI Atto n. 179 del 31-12-2026 Registro generale n. 434 del 31-12-2026 Pubblicazione dal 02-01-2027 al 17-01-2027",
+      "parole": [
+        "affidamento",
+        "incarico",
+        "aggiudicazione",
+        "edilizia",
+        "progett"
+      ],
+      "link": "https://www.comune.isorella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg800&freeze=1&P=",
+      "allegati": []
+    },
+    {
+      "id": "BS|Isorella|2027-01-02||PUBBLICAZIONE N. 19 HOBBYVERDE DI CAVAGLIERI CHIARA E NICOLA S.S.. Affidamento d",
+      "comune": "Isorella",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2027-01-02",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "PUBBLICAZIONE N. 19 HOBBYVERDE DI CAVAGLIERI CHIARA E NICOLA S.S.. Affidamento diretto ai sensi dell'articolo 50, comma 1, lett. a), d.lgs. n.36/2023, LAVORI DI MANUTENZIONE STRAORDINARIA ALL'AIUOLA DI VIA CORVIONE - LAVORI DA GIARDINIERE. SINTEL 228645243 Mittente: COMUNE DI ISORELLA Tipo: DETERMINAZIONI Atto n. 178 del 31-12-2026 Registro generale n. 433 del 31-12-2026 Pubblicazione dal 02-01-2027 al 17-01-2027",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://www.comune.isorella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg800&freeze=1&P=",
+      "allegati": []
+    },
+    {
+      "id": "BS|Isorella|2027-01-02||PUBBLICAZIONE N. 14 V-F COSTRUZIONI SRL. Affidamento diretto ai sensi dell'artic",
+      "comune": "Isorella",
+      "sigla": "BS",
+      "provincia": "Brescia",
+      "data": "2027-01-02",
+      "tipo": "",
+      "numero": "",
+      "oggetto": "PUBBLICAZIONE N. 14 V-F COSTRUZIONI SRL. Affidamento diretto ai sensi dell'articolo 50, comma 1, lett. a), d.lgs. n.36/2023, LAVORI DI MANUTENZIONE STRAORDINARIA ALL'AIUOLA DI VIA CORVIONE - LAVORI EDILI. SINTEL 228644621 Mittente: COMUNE DI ISORELLA Tipo: DETERMINAZIONI Atto n. 175 del 31-12-2026 Registro generale n. 428 del 31-12-2026 Pubblicazione dal 02-01-2027 al 17-01-2027",
+      "parole": [
+        "affidamento",
+        "manutenzione",
+        "lavor"
+      ],
+      "link": "https://www.comune.isorella.bs.it/EG0/EGHOMEPAGE.HBL?ss=1&F=MC09&en=eg800&freeze=1&P=",
+      "allegati": []
+    }
+  ]
+}
